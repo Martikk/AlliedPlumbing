@@ -90,6 +90,34 @@ Insurance, Bonding Folder, License, Red Seal and Corporate Organization and
 Management Structure. Say the word and those get read the same way the
 licences were.
 
+### Answered 30 November 2026 — and now on the site
+
+Allied's reply to the folder read: the documents exist, they are simply
+filed elsewhere or produced on demand. Published on that basis:
+
+| Question | Answer | Where it shows |
+|---|---|---|
+| 1.2 buildings maintained | **150+** | Trust strip |
+| 1.4 Red Seal | **15+** | Trust strip, About, and the procurement page's Trade staff row |
+| 2.3 insurance | Renewed continuously; the limit on the last certificate read is $5,000,000 | Procurement page, Insurance row, with "renewed annually" rather than a date |
+| 2.4 bonding | Available, arranged per project through the surety | Procurement page, Bonding row |
+| 2.5 municipal licences | All four current, filed elsewhere | Procurement page, named by municipality |
+
+The trust strip is six cells now: 26+ years, 250+ projects, 150+ buildings,
+15+ Red Seal, 5 school districts, 3 Technical Safety BC licences. Three
+columns on a desktop, two on a phone.
+
+**One thing is deliberately not published: COR.** The reply read "да есть",
+which could mean the certificate exists or could mean yes to the sentence
+offered just before it, which was the written-safety-programme wording. COR
+is scored in public tenders and verified through BCCSA, so it is the one
+claim on this page that must not be guessed. Two words settle it: either
+"COR certified, through BCCSA since YYYY" or "no COR, written programme
+only".
+
+If the insurance limit changed on renewal, say so — $5,000,000 is read off
+certificate 25-016 and carried forward on the word that cover is continuous.
+
 ### Read out of `7- Projects - All Projects Information`, 29 November 2026
 
 Allied asked for these folders to be read. The short version: **nothing in

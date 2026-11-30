@@ -2,6 +2,7 @@ import { Link } from '../lib/navigation';
 import TeamSection from '../components/TeamSection';
 import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
+import { redSealOnStaff } from '../lib/evidence';
 import projects from '../data/projects.json';
 import { RESPONSE_PROMISE, yearsInBusiness } from '../config';
 
@@ -79,7 +80,7 @@ export default function About() {
 
     <section className="mt-12 max-w-3xl">
       <h2 className="text-3xl font-bold">The people who do the work</h2>
-      <p className="mt-4 leading-relaxed text-neutral-700">Every Allied field technician is a journeyperson or an apprentice registered with SkilledTradesBC. Between them the crews hold Red Seal plumber tickets, Gasfitter Class A and Class B certificates and cross-connection control certification — and it is those individual certificates, not the company licence, that set what a given job may be carried out by whom.</p>
+      <p className="mt-4 leading-relaxed text-neutral-700">Every Allied field technician is a journeyperson or an apprentice registered with SkilledTradesBC. More than {redSealOnStaff()} of them hold Red Seal tickets, and between them the crews hold Gasfitter Class A and Class B certificates and cross-connection control certification — and it is those individual certificates, not the company licence, that set what a given job may be carried out by whom.</p>
       <p className="mt-4 leading-relaxed text-neutral-700">We train our own trades, and most of our site supervisors started with Allied as apprentices. The qualifications held by the people who run the work are listed against each name below.</p>
       <p className="mt-6"><Link to="/careers" className="font-semibold text-red-800 underline underline-offset-4">Working at Allied</Link></p>
     </section>

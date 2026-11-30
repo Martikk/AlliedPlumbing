@@ -65,3 +65,27 @@ export function buildingsMaintained(): number {
 export function figuresStatedOn(): string {
   return figures.statedOn;
 }
+
+/** Red Seal journeypersons on staff, as Allied states it. The plan asked for
+ *  "[10+] Red Seal plumbers and gasfitters"; gasfitter is a provincial
+ *  certificate rather than a Red Seal trade, so the figure is published as
+ *  Red Seal tradespeople and the gasfitter classes stay on `/team`, against
+ *  the people who hold them. */
+export function redSealOnStaff(): number {
+  return figures.redSealOnStaff;
+}
+
+/** Commercial general liability limit, in dollars. */
+export function insuranceCGL(): number {
+  return figures.insuranceCGL;
+}
+
+/** How bonding is arranged, in Allied's own words. */
+export function bondingNote(): string {
+  return figures.bonding;
+}
+
+/** Municipal business licences held, as the copies on file name them. */
+export function municipalLicences(): string[] {
+  return figures.municipalLicences;
+}

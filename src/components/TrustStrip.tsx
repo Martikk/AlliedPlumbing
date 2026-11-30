@@ -1,6 +1,12 @@
 import { yearsInBusiness } from '../config';
 import { currentLicences, licensedSummary } from '../lib/credentials';
-import { buildingsMaintained, projectsDelivered } from '../lib/evidence';
+import {
+  buildingsMaintained,
+  districtSentence,
+  projectsDelivered,
+  redSealOnStaff,
+  schoolDistricts,
+} from '../lib/evidence';
 
 /** Section 1 of the November 2026 page-copy plan: the band of figures under
  *  the hero, on the homepage, the About page and every service page.
@@ -19,11 +25,13 @@ import { buildingsMaintained, projectsDelivered } from '../lib/evidence';
  *  provenance. Projects delivered is the rate multiplied by the years and
  *  then rounded down, so it reads as the estimate it is.
  *
- *  The school districts cell went to make room. It is derived, and it still
- *  appears — in full, with the district numbers — in the sector cards on the
- *  homepage, which is where a school district reader is going anyway. Red
- *  Seal and gasfitter head count is still open, and is the figure that would
- *  earn a fifth cell.
+ *  Six cells rather than four, in three columns on a desktop and two on a
+ *  phone, so the grid stays even either way. The Red Seal count arrived on
+ *  30 November and is the cell a procurement reader looks for first: it says
+ *  the work is done by journeypersons rather than by subcontracted labour.
+ *  Gasfitter is a provincial certificate rather than a Red Seal trade, so
+ *  the plan's "Red Seal plumbers and gasfitters" is split — the classes stay
+ *  on `/team`, against the people who hold them.
  *
  *  The licence cell disappears entirely once no licence is current, which is
  *  the behaviour that makes the band safe to put on nine pages at once:
@@ -52,6 +60,16 @@ export default function TrustStrip({ className = '' }: { className?: string }) {
       label: 'buildings on scheduled maintenance',
       note: 'from century-old walk-ups to district energy',
     },
+    {
+      figure: `${redSealOnStaff()}+`,
+      label: 'Red Seal tradespeople on staff',
+      note: 'journeypersons, not subcontracted labour',
+    },
+    {
+      figure: String(schoolDistricts().length),
+      label: 'BC school districts',
+      note: districtSentence(),
+    },
     ...(licences.length > 0
       ? [
           {
@@ -65,7 +83,7 @@ export default function TrustStrip({ className = '' }: { className?: string }) {
 
   return (
     <section aria-label="Allied in numbers" className={className}>
-      <div className="project-metrics">
+      <div className="project-metrics trust-strip">
         {items.map(item => (
           <div key={item.label}>
             <strong>{item.figure}</strong>

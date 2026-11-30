@@ -1,6 +1,15 @@
 {
   "source": "Allied, answering docs/questions-for-allied.md",
-  "statedOn": "2026-11-29",
+  "statedOn": "2026-11-30",
   "projectsPerYear": 10,
-  "buildingsMaintained": 100
+  "buildingsMaintained": 150,
+  "redSealOnStaff": 15,
+  "insuranceCGL": 5000000,
+  "bonding": "Arranged per project through our surety.",
+  "municipalLicences": [
+    "City of Burnaby — contractor's shop and yard",
+    "City of Burnaby — inter-municipal business licence",
+    "Resort Municipality of Whistler — plumbing contractor",
+    "District of West Vancouver — HVAC and refrigeration contractor"
+  ]
 }

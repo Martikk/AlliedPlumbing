@@ -124,6 +124,7 @@ body { margin: 0; }
 .contact-photo-section { padding-inline:1rem; overflow:hidden; }
 
 .project-metrics.company-experience { grid-template-columns: 1fr; padding-block: 2.5rem; }
+@media (min-width:768px) { .project-metrics.trust-strip { grid-template-columns: repeat(3,minmax(0,1fr)); } }
 
 /* Photo-page navigation floats over the hero, without a separate pale band. */
 .page-photo-hero > img, .page-photo-hero > div:first-child > img { height:100%; }
