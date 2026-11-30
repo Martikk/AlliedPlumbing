@@ -203,13 +203,13 @@ These sit under four claims, so the frame should show the claim happening.
 **P8 — Call-to-action band** `--ar 16:9` · `src/components/CallToAction.tsx`
 > dusk exterior of a low-rise institutional building, warm light in the ground-floor windows, rooftop mechanical equipment in silhouette against a deep blue-grey sky, wet parking lot reflecting the light, bare maple branches at the edge of frame, no people, dark and even so white type reads over it
 
-### 3.5 Project covers — ten subjects for thirty-one cases
+### 3.5 Project covers — eleven subjects for thirty-two cases
 
 `--ar 5:4` · `src/data/projects.json` → `cover`
 
 **Updated 30 November 2026.** The site has grown from nineteen projects to
 thirty-one, and the image problem has grown with it: **eight images now cover
-thirty-one projects**, one of them repeated six times. On `/projects` that is
+thirty-two projects**, one of them repeated six times. On `/projects` that is
 thirty-one cards showing eight pictures, which tells a visitor plainly that
 there are no photographs of the work.
 
@@ -229,6 +229,7 @@ assigned.
 | PC8 domestic hot water plant | `haro`, `haro-1175`, `belgravia` |
 | PC9 riser replacement in an occupied building | `chesterfield` |
 | PC10 stainless well-water distribution | `signal-hill` |
+| PC11 acid waste neutralising tanks | `west-van-secondary` |
 | PC1 or its own frame | `capilano-alder`, `dunbar` |
 
 `capilano-alder` and `dunbar` both describe a boiler plant in a public
@@ -264,6 +265,9 @@ converted to DDC, a tendered municipal plant, welded stainless — is visible.
 
 **PC9 — riser replacement in an occupied building**
 > a opened service wall in the corridor of a 1970s low-rise apartment building during a domestic water repipe, new copper hot, cold and recirculation risers clamped in place beside the stubs of the old galvanised lines, a temporary dust barrier of plastic sheeting and zippered doorway, floor protection taped down, a work light on a stand, drywall cut back to the studs with the edges scored for patching, no people
+
+**PC11 — acid waste neutralising tanks**
+> three polypropylene acid neutralising tanks on a new concrete housekeeping pad in the service crawl space of a high school, seismic restraint straps to the wall, acid-resistant waste piping entering each tank and a vent line rising to a roof penetration, a small sump pump in a pit with its discharge line, a removable wall access panel open to show a vacuum hose connection, bare earth and gravel beyond the pad, work lighting, no people
 
 **PC10 — stainless well-water distribution**
 > welded stainless steel schedule 40 water mains in the service room of a rural elementary school, six-inch and four-inch lines with slip-on flanges and flanged gate valves, small threaded instrument outlets with gauges, insulated sections with aluminium jacketing, seismic swivel supports and clevis hangers from a steel deck, a pressure tank and well pump controller on the end wall, bare concrete floor, no people

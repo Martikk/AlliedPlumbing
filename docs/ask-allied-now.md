@@ -723,3 +723,34 @@ again.
 
 **What this does not fix:** twelve articles still show an SVG placeholder
 instead of a header image, which is the photography item.
+
+---
+
+## West Vancouver Secondary published — acid waste
+
+`/projects/west-van-secondary`. Three acid neutralising tanks for the science
+labs, with new acid waste piping from the existing tie-in points, venting to
+atmosphere, a sump pump, a concrete pad, seismic restraint, crawl space
+trenching and remediation, coring and firestopping, the air compressor moved,
+and the old tank emptied by vacuum truck and sealed.
+
+**It is the only project on the site about lab waste**, which is work most
+mechanical contractors do not touch and a school district has to have done by
+somebody.
+
+The page turns on one small detail from the quote that is worth copying: wall
+access panels, so the tanks can be reached with a vacuum hose without anyone
+entering the crawl space. The limestone media that neutralises the acid is a
+consumable — it is consumed doing the job and has to be topped up — and a
+neutraliser that is awkward to service is one that stops being serviced. A
+school that has stopped recharging its media is discharging lab waste to the
+sewer untreated, and nothing alarms, nothing backs up, and the only way to
+know is to test the pH or to look.
+
+Not published: the price, the quote and purchase order numbers, the district
+contact's name, the subtrades, or the street address.
+
+**No year**, like Dunbar and the repipe.
+
+Also added: **PC11** to the photography shot list, a prompt for the
+neutralising tanks, since the test caught that the new project had no slot.

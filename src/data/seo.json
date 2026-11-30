@@ -322,5 +322,9 @@
   "/projects/signal-hill": {
     "title": "Signal Hill Elementary Well Water System",
     "description": "Welded stainless steel distribution for a school supplied from its own wells, isolatable by section and seismically restrained. Pemberton, BC."
+  },
+  "/projects/west-van-secondary": {
+    "title": "West Vancouver Secondary Acid Waste System",
+    "description": "Three acid neutralising tanks for a high school’s science labs, with new acid waste piping, venting and a sump pump. West Vancouver, BC."
   }
 }
