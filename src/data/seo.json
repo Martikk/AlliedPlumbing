@@ -278,5 +278,17 @@
   "/projects/capilano-alder": {
     "title": "Capilano University Alder Building Boiler and Controls",
     "description": "An atmospheric boiler replaced by an IBC condensing boiler, and pneumatic controls converted to DDC on the campus BMS. North Vancouver, 2026."
+  },
+  "/projects/haro-1175": {
+    "title": "1175 Haro Street Boilers and Heat Pumps — Allied",
+    "description": "Two Viessmann Vitocrossal 200 condensing boilers at ten-to-one turndown, with gas absorption heat pumps, commissioned February 2025. Vancouver, BC."
+  },
+  "/projects/maple-creek": {
+    "title": "Maple Creek Middle School Boiler Plant Upgrade",
+    "description": "An IBC condensing boiler package with Grundfos pumping, a Caleffi low loss header and new venting. School District No. 43, Coquitlam, BC."
+  },
+  "/projects/stoney-creek": {
+    "title": "Stoney Creek School Heating Plant Replacement",
+    "description": "A four boiler heating plant with new pumping, venting, chimney cap and gas piping, abated and seismically restrained. Burnaby, BC."
   }
 }

@@ -495,3 +495,67 @@ developer twice: `src/data/projects.json` for project facts,
 `src/data/credentials.json` for licences, `src/data/team.json` for people,
 `src/config.ts` for service area and response promises. The audit's own list
 of open items, with more technical detail, is in `docs/audit/open-items.md`.
+
+## Read from the project folders, 30 November 2026
+
+Three completed projects were written up from the documents in
+`7 - PROJECTS / 5-Projects - Complete`. Nothing below is published unless this
+section says it is.
+
+**Published.**
+
+- **1175 Haro Street** (Villa Esto Apartments), `/projects/haro-1175`. From the
+  two Technical Safety BC gas equipment and boiler commissioning forms: two
+  Viessmann Vitocrossal 200 CI2-1000 boilers, MatriX cylinder premix burners,
+  1,000,000 BTU/h high fire and 100,000 BTU/h low fire, commissioned
+  10 February 2025, with combustion recorded at both fires. The gas absorption
+  heat pumps come from the schedule of values. Published as "private rental
+  housing owner" — the building name and the owner entity are not published.
+- **Maple Creek Middle School**, `/projects/maple-creek`. School District
+  No. 43 (Coquitlam), confirmed by the district holding the hazardous materials
+  scope in the estimate. Equipment from the estimate: IBC boiler package,
+  Grundfos pumping package, Caleffi NA548 low loss header, Amtrol expansion and
+  air separation.
+- **Stoney Creek Community School**, `/projects/stoney-creek`. School District
+  No. 41 (Burnaby), 2740 Beaverbrook Crescent, verified against the district's
+  own listing. Four boilers pre-purchased by the district, boiler rack with
+  Grundfos circulators, five Armstrong system pumps, 400 L Amtrol expansion
+  tank, new pad, venting, chimney cap and gas piping, abatement and seismic
+  restraint. **This is the first SD41 project page**, which upgrades the
+  Burnaby entry in `company-figures.json` from folder evidence to a page a
+  reader can click.
+
+**Deliberately not published.**
+
+- **All prices.** Every one of these folders holds a schedule of values or an
+  estimate with subtrade pricing. No figure from any of them is on the site.
+- **All subcontractor names.** The estimates name the controls, electrical,
+  insulation, seismic, abatement, sheet metal, welding, water treatment and
+  TAB subtrades. The pages describe the trades and name none of them, which is
+  the same treatment the Alder page gave the BMS subcontractor.
+- **Site contact names, phone numbers and the gasfitter's personal
+  certificate number**, all of which appear on the commissioning forms.
+- **Completion years for the two schools.** The folders file them under a year,
+  but 1501 Haro proves that is not reliable — its work agreement is dated
+  April 2026 while the folder files it under 2025. Both school pages publish no
+  year rather than a guessed one.
+- **The site photographs.** Both school folders hold real site photography,
+  which is what the image shot list has been waiting for. Not published:
+  publishing a client's plant room needs their consent, and that consent has
+  not been asked for. **This is worth asking** — it would replace the
+  illustrative imagery on the three pages and on `/services/maintenance`,
+  which is audit item D-01.
+
+### Now open, from this reading
+
+1. May we publish site photographs from Maple Creek, Stoney Creek and
+   1175 Haro? If the districts need to approve, which contact asks them?
+2. What were the completion dates for Maple Creek Middle School and Stoney
+   Creek Community School?
+3. 1501 Haro Street: what boiler went in, and may Starlight be named on a new
+   page? Both are needed before that page can be published — see audit Q10.
+4. The folders hold roughly twenty more completed projects not yet written up,
+   including Dominion 500 Royal Avenue, Belgravia Stage 2, Lougheed Village,
+   2264 Birch Street, the four SD48 jobs, SD63 Saanichton and Kumsheen School
+   (SD74, which would upgrade the Gold Trail entry the same way Stoney Creek
+   upgraded Burnaby). Which should be written up next?

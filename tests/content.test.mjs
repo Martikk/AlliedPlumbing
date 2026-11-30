@@ -453,3 +453,69 @@ test('the HVAC page corrects the CO2 misreading and asserts no CO2 limit', () =>
     '1,000 ppm must never be published as a limit',
   );
 });
+
+/** The sidebar's related-service link is a label, not a search result.
+ *
+ *  It used to render the service page's SEO title with ' — Allied Plumbing'
+ *  stripped, which matched exactly one of the seven titles. Every other
+ *  project page showed its city name and '| Allied' in the sidebar. The label
+ *  now reads `serviceType` from services-content.json, which is the one place
+ *  the human name of a service is written down. */
+test('every project page labels its related service by name, not by search title', () => {
+  const content = JSON.parse(readFileSync('src/data/services-content.json', 'utf8'));
+  for (const project of projects) {
+    const html = readFileSync(`dist/projects/${project.id}/index.html`, 'utf8');
+    const label = html.match(/Related service<\/h3><a[^>]*>([^<]+)</)?.[1];
+    assert.ok(label, `${project.id} renders no related-service link`);
+    assert.equal(
+      label,
+      content[project.relatedService].serviceType,
+      `${project.id} must label the service by its own name`,
+    );
+    assert.ok(!/\||Allied/.test(label), `${project.id} shows a search title, not a label`);
+  }
+});
+
+/** The three projects read out of Allied's own project folders on
+ *  30 November 2026. Each assertion is a fact from a document in that folder,
+ *  and the negative assertions are the things those documents also contain
+ *  and the site must never carry: contract values, subtrade names, site
+ *  contacts and a gasfitter's personal certificate number.
+ *
+ *  The two school pages carry no year on purpose. The folders file projects
+ *  under a year, but 1501 Haro's work agreement is dated April 2026 while its
+ *  folder says 2025, so folder year is not evidence of completion. */
+test('the projects read from the folders publish the facts and none of the private detail', () => {
+  const byId = id => projects.find(project => project.id === id);
+
+  const haro1175 = byId('haro-1175');
+  assert.equal(haro1175.year, 2025, 'commissioned 10 February 2025 on the TSBC form');
+  assert.equal(haro1175.client, 'Private rental housing owner', 'the owner is not named');
+  assert.ok(/Vitocrossal 200 CI2-1000/.test(JSON.stringify(haro1175)));
+  assert.ok(/gas absorption heat pump/i.test(JSON.stringify(haro1175)));
+
+  assert.equal(byId('maple-creek').client, 'School District No. 43 (Coquitlam)');
+  assert.equal(byId('maple-creek').year, undefined, 'no completion year is evidenced');
+  assert.equal(byId('stoney-creek').client, 'School District No. 41 (Burnaby)');
+  assert.equal(byId('stoney-creek').year, undefined, 'no completion year is evidenced');
+
+  // Stoney Creek is the first SD41 page, so Burnaby stops resting on a folder.
+  const districts = [
+    ...new Set(
+      projects
+        .map(project => project.client)
+        .filter(client => client.includes('School District'))
+        .map(client => client.match(/No\. (\d+)/)?.[1])
+        .filter(Boolean),
+    ),
+  ];
+  assert.ok(districts.includes('41'), 'Burnaby must now have a project page, not just a folder');
+
+  const published = JSON.stringify(projects.filter(p =>
+    ['haro-1175', 'maple-creek', 'stoney-creek'].includes(p.id)));
+  for (const secret of ['375,983', '150,000', '544,933', '85,575', '211,609',
+    'Scott Wilson', 'Lance Clarke', 'CGA000', 'Villa Esto',
+    'Ainsworth', 'Control Solutions', 'Tight 5', 'KD Eng', 'Proactive']) {
+    assert.ok(!published.includes(secret), `${secret} must never be published`);
+  }
+});

@@ -3,6 +3,7 @@ import { projects, relatedProjects } from '../lib/projects';
 import posts from '../data/posts-index.json';
 import NotFound from './NotFound';
 import servicesSEO from '../data/seo.json';
+import servicesContent from '../data/services-content.json';
 import JsonLd from '../components/JsonLd';
 import { breadcrumbSchema, ORG_ID } from '../lib/schema';
 import { canonicalURL } from '../lib/site-url';
@@ -14,6 +15,17 @@ export default function ProjectDetail() {
   // longer means remembering to extend a list of ids here.
   const service = project.relatedService;
   const servicePath = `/services/${service}` as keyof typeof servicesSEO;
+  // The link label used to be the service page's *search* title with one
+  // suffix stripped — ' — Allied Plumbing', which matched exactly one of the
+  // seven. The other six rendered in the sidebar complete with their city
+  // name and '| Allied', because a title written for a search result is not a
+  // label. `serviceType` in services-content.json is the human name of the
+  // service and the one place it is written down, so the label reads from
+  // there and a renamed service follows automatically.
+  const serviceEntry = (servicesContent as Record<string, { serviceType?: string } | undefined>)[
+    service as string
+  ];
+  const serviceLabel = serviceEntry?.serviceType ?? servicesSEO[servicePath].title;
   // Seven projects are written about more than once; the page used to link
   // only the first article and strand the rest.
   const related=posts.filter(post=>post.project===project.id).slice(0,3);
@@ -38,8 +50,8 @@ export default function ProjectDetail() {
       <figure><img src={project.cover} alt="" width={1000} height={800} fetchPriority="high" className="clip-tilt rounded-2xl w-full h-72 md:h-96 object-cover" /><figcaption className="mt-3 px-3 text-xs text-slate-600">{project.imageCaption}</figcaption></figure>
     </div>
     <div className="mt-12 grid lg:grid-cols-[1fr_300px] gap-10">
-      <div className="article-copy"><section><h2 className="!mt-0">{project.heading}</h2><p>{project.overview}</p></section><section><h2>Scope of work</h2><ul className="mt-5 space-y-3 list-disc pl-5 text-neutral-700 leading-relaxed">{project.scope.map(item=><li key={item}>{item}</li>)}</ul></section><section><h2>Allied’s role and coordination</h2><p>{project.approach}</p>{project.delivery && <p>{project.delivery}</p>}</section>{project.challenges.length>0 && <section><h2>Challenges and solutions</h2><dl className="mt-5 space-y-5">{project.challenges.map(item=><div key={item.title}><dt className="font-bold text-neutral-900">{item.title}</dt><dd className="mt-2 text-neutral-700 leading-relaxed">{item.text}</dd></div>)}</dl></section>}<section><h2>{project.status ? 'Project status' : 'Completed work'}</h2>{/* Five projects carry a quantified one-liner that no page has ever shown. */}{project.outcomeLine && <p className="!mt-0 font-semibold text-neutral-900">{project.outcomeLine}</p>}<p>{project.outcome}</p></section>{related.length>0 && <section><h2>Related articles</h2><ul className="mt-5 space-y-3 list-disc pl-5 text-neutral-700">{related.map(item=><li key={item.slug}><Link to={`/blog/${item.slug}`} className="font-semibold text-[#315cb4] underline underline-offset-4">{item.title}</Link></li>)}</ul></section>}</div>
-      <aside className="self-start rounded-2xl bg-[#eff6fb] p-6"><h2 className="text-xl font-bold">Planning a similar upgrade?</h2><p className="mt-3 text-sm text-slate-700 leading-relaxed">Bring these points into the scope discussion for your building.</p><ul className="mt-5 space-y-4 list-disc pl-4 text-sm text-slate-700 leading-relaxed">{project.planning.map(item=><li key={item}>{item}</li>)}</ul><h3 className="mt-6 font-bold">Related service</h3><Link to={servicePath} className="block mt-3 text-sm font-semibold underline underline-offset-4">{servicesSEO[servicePath].title.replace(' — Allied Plumbing','')}</Link><Link to="/quote" className="btn-brand mt-6 w-full">Discuss your project</Link><a href="tel:+16047311000" className="block text-center mt-4 font-semibold underline underline-offset-4">604-731-1000</a></aside>
+      <div className="article-copy"><section><h2 className="!mt-0">{project.heading}</h2><p>{project.overview}</p></section><section><h2>Scope of work</h2><ul className="mt-5 space-y-3 list-disc pl-5 text-neutral-700 leading-relaxed">{project.scope.map(item=><li key={item}>{item}</li>)}</ul></section><section><h2>Allied’s role and coordination</h2><p>{project.approach}</p>{project.delivery && <p>{project.delivery}</p>}</section>{(project.challenges?.length ?? 0)>0 && <section><h2>Challenges and solutions</h2><dl className="mt-5 space-y-5">{project.challenges!.map(item=><div key={item.title}><dt className="font-bold text-neutral-900">{item.title}</dt><dd className="mt-2 text-neutral-700 leading-relaxed">{item.text}</dd></div>)}</dl></section>}<section><h2>{project.status ? 'Project status' : 'Completed work'}</h2>{/* Five projects carry a quantified one-liner that no page has ever shown. */}{project.outcomeLine && <p className="!mt-0 font-semibold text-neutral-900">{project.outcomeLine}</p>}<p>{project.outcome}</p></section>{related.length>0 && <section><h2>Related articles</h2><ul className="mt-5 space-y-3 list-disc pl-5 text-neutral-700">{related.map(item=><li key={item.slug}><Link to={`/blog/${item.slug}`} className="font-semibold text-[#315cb4] underline underline-offset-4">{item.title}</Link></li>)}</ul></section>}</div>
+      <aside className="self-start rounded-2xl bg-[#eff6fb] p-6"><h2 className="text-xl font-bold">Planning a similar upgrade?</h2><p className="mt-3 text-sm text-slate-700 leading-relaxed">Bring these points into the scope discussion for your building.</p><ul className="mt-5 space-y-4 list-disc pl-4 text-sm text-slate-700 leading-relaxed">{project.planning.map(item=><li key={item}>{item}</li>)}</ul><h3 className="mt-6 font-bold">Related service</h3><Link to={servicePath} className="block mt-3 text-sm font-semibold underline underline-offset-4">{serviceLabel}</Link><Link to="/quote" className="btn-brand mt-6 w-full">Discuss your project</Link><a href="tel:+16047311000" className="block text-center mt-4 font-semibold underline underline-offset-4">604-731-1000</a></aside>
     </div>
     <section className="mt-14 border-t border-slate-200 pt-8"><h2 className="text-2xl font-bold">More from our projects</h2><div className="mt-6 grid sm:grid-cols-2 gap-5">{relatedProjects(project).map(item=><Link key={item.id} to={`/projects/${item.id}`} className="rounded-xl bg-slate-50 p-5 hover:bg-slate-100"><h3 className="font-bold">{item.title}</h3><p className="mt-2 text-sm text-slate-700 leading-relaxed">{item.summary}</p></Link>)}</div></section>
   </article>;
