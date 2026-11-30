@@ -15,6 +15,15 @@ export const ESTIMATING = {
   email: 'l.dillon@allied-plumbing.ca',
 } as const;
 
+/** The named maintenance contact, given by Allied on 30 November 2026.
+ *  No job title is published with it, because none was given and inventing
+ *  one would be the only false thing on the page. Liam carries a title
+ *  because a commissioning report in the project folder states it. */
+export const MAINTENANCE = {
+  name: 'Nick Fedele',
+  email: 'NickF@allied-plumbing.ca',
+} as const;
+
 /** Profiles the structured data points at with `sameAs`. The LinkedIn company
  *  page was supplied on 30 November 2026. The Google Business Profile exists
  *  — it carries the Burnaby address and the phone number — but nobody has

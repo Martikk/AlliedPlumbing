@@ -151,6 +151,19 @@ export function corCertified(): boolean {
   return figures.corCertified;
 }
 
+/** The year through which Allied states its prequalification documents are
+ *  current: the certificate of insurance, the WorkSafeBC clearance letter,
+ *  the surety letter and the municipal business licences.
+ *
+ *  Stated on 30 November 2026, and stated rather than evidenced — the copies
+ *  were not supplied. The site says what that means: these are sent with a
+ *  submission or on request, and the year is the year Allied says they run
+ *  to. A reader who needs them asks for them, which is how prequalification
+ *  works anyway. */
+export function documentsCurrentFor(): number {
+  return figures.documentsCurrentFor;
+}
+
 /** Commercial general liability limit, in dollars. */
 export function insuranceCGL(): number {
   return figures.insuranceCGL;

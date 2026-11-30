@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 const projects = JSON.parse(readFileSync('src/data/projects.json','utf8'));
 const seo = JSON.parse(readFileSync('src/data/seo.json','utf8'));
 
@@ -988,5 +988,43 @@ test('the district-energy passage states public facts and claims no scope', () =
   assert.ok(
     !/we (?:hold|maintain)[^.]{0,60}(?:\d+ parcels|\d+ suites|1,100)/i.test(strata),
     'the size of Allied’s own scope there is still unconfirmed and unstated',
+  );
+});
+
+/** The prequalification pack is this page printed, not a separate PDF.
+ *
+ *  A PDF is a copy of the facts that goes stale the day it is made; the page
+ *  is generated from the licence register and the figures file every build,
+ *  so a licence that lapses leaves the printed pack with it. The print rules
+ *  hide the furniture and stop a fact row splitting across two pages. */
+test('the procurement page carries the pack and its print rules', () => {
+  const rfp = readFileSync('dist/rfp/index.html', 'utf8');
+  assert.ok(rfp.includes('prequal-pack'), 'the page is marked for the print rules');
+  assert.ok(rfp.includes('prints as a prequalification pack'), 'and says so to the reader');
+  const css = readdirSync('dist/assets').find(file => file.endsWith('.css'));
+  const styles = readFileSync(`dist/assets/${css}`, 'utf8');
+  const print = styles.slice(styles.indexOf('@media print'));
+  assert.ok(print.includes('.prequal-pack'), 'print rules target the pack');
+  assert.ok(/break-inside:\s*avoid/.test(print), 'a fact row must not split across pages');
+});
+
+/** Allied states the prequalification documents current for 2026 without
+ *  supplying copies, so the pages say the year and say the documents go out
+ *  with a submission. The named contacts are published because a bidders list
+ *  and a building manager both want a person. */
+test('the 2026 document currency and the two named contacts are published', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  assert.equal(figures.documentsCurrentFor, 2026);
+  const rfp = readFileSync('dist/rfp/index.html', 'utf8');
+  for (const line of ['current for 2026', 'Liam Dillon']) {
+    assert.ok(rfp.includes(line), `/rfp must state ${line}`);
+  }
+  const maintenance = readFileSync('dist/services/maintenance/index.html', 'utf8');
+  assert.ok(maintenance.includes('Nick Fedele'));
+  assert.ok(maintenance.includes('NickF@allied-plumbing.ca'));
+  // No job title was given for Nick, so none is invented.
+  assert.ok(
+    !/Nick Fedele,\s*[A-Z]/.test(maintenance.replace(/<[^>]+>/g, '')),
+    'no title is invented for a contact who was given without one',
   );
 });

@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import Credentials from '../components/Credentials';
-import { associations, bondingNote, boilerPlantsReplaced, corCertified, insuranceCGL, municipalLicences, tickets, workSafeBCClearance, workSafeBCCoveredSince } from '../lib/evidence';
+import { associations, bondingNote, boilerPlantsReplaced, corCertified, documentsCurrentFor, insuranceCGL, municipalLicences, tickets, workSafeBCClearance, workSafeBCCoveredSince } from '../lib/evidence';
 import { licensedSummary } from '../lib/credentials';
 import { ADDRESS, EMAIL_QUOTE, ESTIMATING, LEGAL_NAME, PHONE, PHONE_HREF, yearsInBusiness } from '../config';
 
@@ -24,7 +24,7 @@ import { ADDRESS, EMAIL_QUOTE, ESTIMATING, LEGAL_NAME, PHONE, PHONE_HREF, yearsI
  *  December 2025), and the prequalification pack PDF, which does not exist
  *  yet. What is here is what can be checked today. */
 export default function RFP() {
-  return <div className="page-shell py-12 md:py-16">
+  return <div className="page-shell prequal-pack py-12 md:py-16">
     {/* Two pages on the site used a narrower container than the other
         sixty-two, which is the inconsistency a wide display shows up. This
         one takes the shell, keeps the prose at a reading measure, and puts
@@ -34,6 +34,7 @@ export default function RFP() {
     <h1 className="text-4xl md:text-5xl font-extrabold">For procurement teams and consultants</h1>
     <p className="mt-6 text-lg leading-relaxed text-neutral-700">If you are prequalifying mechanical contractors, building a bidders list or checking a bid, this page holds what that normally takes an email to get. Send us the scope, the drawings, the site constraints and the closing date, and our estimating team will review the project. We work on school, institutional, strata and commercial mechanical work across Metro Vancouver and the Sea to Sky corridor.</p>
     <p className="mt-4 text-neutral-700 leading-relaxed">Anything not published here — insurance certificate, WorkSafeBC clearance letter, safety programme, municipal business licences, organisation chart, references — is sent with a submission or on request. Ask <a href={`mailto:${EMAIL_QUOTE}`} className="font-semibold text-red-800 underline underline-offset-4">{EMAIL_QUOTE}</a> or call {PHONE}.</p>
+    <p className="mt-4 text-neutral-700 leading-relaxed">This page prints as a prequalification pack. There is no separate PDF on purpose: a PDF is a copy of these facts that starts going out of date the day it is made, and this page is generated from the licence register and our own figures on every build — a licence that lapses disappears from the printed pack too. Print it, attach it, and ask us for the certificates to go with it.</p>
 
     <h2 className="mt-12 text-2xl font-bold">Company facts</h2>
     <dl className="mt-5 divide-y divide-neutral-200 border-y border-neutral-200">
@@ -45,10 +46,10 @@ export default function RFP() {
         ['Sectors', 'Public school districts, post-secondary campuses, independent schools, public-safety facilities, strata and rental housing, commercial buildings.'],
         ['Area served', 'Metro Vancouver, the North Shore and the Sea to Sky corridor.'],
         ['Trade certificates', `${tickets().map(ticket => `${ticket.name} × ${ticket.count}`).join('; ')}. These are tickets held across the crews rather than a head count — one technician may hold several. Apprentices are registered with SkilledTradesBC.`],
-        ['Insurance', `Commercial general liability of $${(insuranceCGL() / 1000000).toFixed(0)},000,000 per occurrence. The certificate is renewed annually and is sent with a submission or on request.`],
-        ['Bonding', bondingNote()],
+        ['Insurance', `Commercial general liability of $${(insuranceCGL() / 1000000).toFixed(0)},000,000 per occurrence, current for ${documentsCurrentFor()}. The certificate is sent with a submission or on request.`],
+        ['Bonding', `${bondingNote()} A surety letter stating the limits is current for ${documentsCurrentFor()} and is sent with a submission or on request.`],
         ['Safety', `${corCertified() ? 'Certificate of Recognition (COR) certified. ' : ''}Prime contractor under the Workers Compensation Act on institutional sites, with a site-specific safety plan per project.${workSafeBCClearance() ? ` Registered with WorkSafeBC, with continuous coverage since ${new Date(workSafeBCCoveredSince()).toLocaleDateString('en-CA', { month: 'long', year: 'numeric', timeZone: 'UTC' })}. A clearance letter names a prime contractor and a period, so we send a current one with a submission rather than publishing one here.` : ''} The safety programme, the exposure control plan and site safety records are sent with a submission or on request.`],
-        ['Municipal licences', `${municipalLicences().join('; ')}.`],
+        ['Municipal licences', `${municipalLicences().join('; ')}. All current for ${documentsCurrentFor()}.`],
         ['Industry membership', `${associations().join('; ')}.`],
         ['Estimating contact', `${ESTIMATING.name}, ${ESTIMATING.role} — ${ESTIMATING.email}. A bidders list wants a person rather than a shared inbox; the general address below reaches the same desk.`],
         ['Plant replacement volume', `About ${boilerPlantsReplaced()} boiler plants in the last ten years, at a rate of one every two months.`],

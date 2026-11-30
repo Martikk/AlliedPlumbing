@@ -264,6 +264,37 @@ a.rounded-xl.font-semibold:active,
 }
 
 /* -------------------------------------------------------------------
+   The prequalification pack.
+
+   The last unbuilt piece of the content plan was a prequalification PDF.
+   It is this page printed, rather than a separate document, and that is the
+   whole decision: a PDF is a copy of the facts that starts going stale the
+   day it is made, while this page is generated from `credentials.json` and
+   `company-figures.json` every build. A licence that lapses leaves the
+   printed pack too.
+
+   What the certificates themselves do is go out with a submission. Allied
+   states them current for the year the page prints; nobody has to take that
+   on trust, because a prequalification process asks for the documents
+   anyway. The page says exactly that rather than implying the pack is a
+   substitute for them.
+
+   Printing hides the furniture — navigation, footer, call-to-action buttons,
+   the analytics notice — keeps the facts, and stops a row being split across
+   two pages, which is the one thing that makes a printed fact sheet look
+   careless. ------------------------------------------------------------- */
+@media print {
+  .site-header, .site-footer, footer, .quote-nav, .btn-brand,
+  .prequal-pack aside, .analytics-notice { display: none !important; }
+  .prequal-pack { max-width: none; padding: 0; }
+  .prequal-pack dl > div { break-inside: avoid; page-break-inside: avoid; }
+  .prequal-pack h2, .prequal-pack h3 { break-after: avoid; page-break-after: avoid; }
+  .prequal-pack a { text-decoration: none; color: inherit; }
+  .prequal-pack a[href^="mailto:"]::after { content: ""; }
+  body { background: white; }
+}
+
+/* -------------------------------------------------------------------
    The navigation pill.
 
    Three things were rejected before anything was written.

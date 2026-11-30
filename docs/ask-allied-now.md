@@ -510,3 +510,56 @@ date until you said so.
 Pemberton Secondary, Squamish Elementary and the Howe Sound library hold only
 blank templates — warranty letters, attendance sheets, valve tag templates and
 an empty estimate. They cannot be written up without you.
+
+---
+
+## Closed out, 30 November 2026 — the prequalification pack is built
+
+**The five documents are current for 2026**, stated without copies. The site
+says exactly that: the insurance limit, the surety letter and the municipal
+licences each carry "current for 2026" on `/rfp`, and all of them go out with
+a submission. Nobody has to take the year on trust, because a prequalification
+process asks for the documents anyway.
+
+**The prequalification pack — the last unbuilt piece of the plan — is built,
+and it is not a PDF.** `/rfp` now prints as the pack: the furniture drops
+away, the facts stay, and a fact row cannot split across two pages. The
+reason is in the page itself. A PDF is a copy of these facts that starts going
+out of date the day it is made; this page is generated from the licence
+register and the figures file on every build, so a licence that lapses leaves
+the printed pack with it. Print it, attach it, ask for the certificates.
+
+**Two named contacts are live.** Liam Dillon on `/rfp` for bidders lists, Nick
+Fedele on `/services/maintenance` for programmes. Nick is published without a
+job title because none was given, and inventing one would have been the only
+false thing on the page.
+
+### Skipped, as instructed
+
+No information, no page, no further asking:
+
+- Hillcrest Phase 2 scope
+- Pemberton Secondary, Squamish Elementary, the Howe Sound library
+- The Howe Sound boiler plant documents
+
+### One thing I did not publish, and why
+
+**The Olympic Village — "all".** That would mean Allied holds scheduled
+maintenance on every strata parcel in Southeast False Creek, around 1,100
+homes. It is a strong claim and an easy one for a reader to check, and the
+difference between "all the parcels we hold" and "all the parcels there are"
+is the difference between a true sentence and an overclaim on a page a
+procurement officer reads.
+
+So nothing changed: `/strata` still describes the work without a count. Say
+the word and it goes in — ideally with the year the first contract started,
+which is still missing.
+
+### Still open
+
+- The five maintenance contract numbers: response target per level,
+  after-hours rate, notice period, invoicing schedule, pre-approval threshold.
+  Nick has them.
+- The Google Business Profile link, which also carries the short review link
+  the outreach templates need.
+- A year for `/projects/chesterfield`.

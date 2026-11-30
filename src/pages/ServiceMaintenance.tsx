@@ -5,6 +5,7 @@ import FaqItem from "../components/FaqItem";
 import JsonLd from "../components/JsonLd";
 import { canonicalURL } from "../lib/site-url";
 import { ticketCount } from "../lib/evidence";
+import { MAINTENANCE } from "../config";
 
 /** No project page carries `relatedService: 'maintenance'`, so this page
  *  shows no case list — a programme is not a project, and inventing one
@@ -189,6 +190,19 @@ export default function ServiceMaintenance() {
             twenty-minute fix does not wait a fortnight for a signature. The notice period, the
             invoicing schedule and that threshold are the three numbers to settle when the
             programme is written.
+          </p>
+          <h3 className="pt-2 text-xl font-bold">Who to ask</h3>
+          <p className="text-neutral-700 leading-relaxed">
+            Maintenance programmes are written by {MAINTENANCE.name} —{' '}
+            <a
+              href={`mailto:${MAINTENANCE.email}`}
+              className="font-semibold text-red-800 underline underline-offset-4"
+            >
+              {MAINTENANCE.email}
+            </a>
+            . Send the equipment list if you have one and the building&rsquo;s age if you do
+            not, and the first conversation is about what is in the building rather than
+            about us.
           </p>
           <h3 className="pt-2 text-xl font-bold">The records belong to the building</h3>
           <p className="text-neutral-700 leading-relaxed">
