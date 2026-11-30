@@ -265,11 +265,42 @@ certificate, a WorkSafeBC clearance letter, a surety letter with the bonding
 limits, the 2026 municipal licences, and either a COR certificate or a line
 saying there is none.
 
-Still open and still worth five minutes: **1.3** which school districts (the
-site can prove five), **1.4** staff and ticket counts, **2.1–2.6** COR,
-WorkSafeBC, bonding and memberships, **4.1–4.3** response times and contract
-terms, **5.2–5.4** inboxes and the estimating contact, and the Google
-Business Profile.
+### What is still open, as of 30 November 2026
+
+Everything above this line is settled. What remains:
+
+**Five minutes each.** 1.1 how many boiler plants in ten years. 1.4 total
+head count, split field and office, and how many apprentices are registered
+with SkilledTradesBC. 2.6 membership of MCABC, BOMA BC or CCI BC, or none.
+5.2 which inbox takes which enquiry. 5.3 who the estimating contact is for
+bidders lists. 4.2 the maintenance contract terms — response target per
+level, after-hours rate, notice period, invoicing, the pre-approval
+threshold.
+
+**Five documents in a folder.** The 2026 insurance certificate (the limit is
+published from the 2025 one on your word that cover is continuous), a
+WorkSafeBC clearance letter, a surety letter with the bonding limits, the
+2026 municipal licences, and the COR certificate itself. These also unblock
+the prequalification pack PDF, which is the last unbuilt piece of the plan.
+
+**Project facts.** Completion years for Leigh, Howe Sound, Miller Park and
+1755 Haro Street. Crew sizes for the projects that lack them. Herbert
+Spencer phase 2: heat pump make and capacity, and whether the engineer may
+be named. Whether the Burnaby Centre building may be named. Olympic Village
+parcel and suite counts and the year the first contract started. 1501 Haro:
+the client and the boiler.
+
+**One sentence and one photograph per project**, from owners who agree — the
+two things worth asking for now that values are off the table.
+
+**Outside this site.** The Google Business Profile and the LinkedIn company
+URL, both referenced in the structured data and left empty rather than
+guessed.
+
+**Time-sensitive.** Licence LBP0208185 expires 14 December 2026. You have
+said it is renewed; the public register still showed the old term on 29
+November. Nothing needs doing until it posts, and the page drops the licence
+by itself if it does not.
 
 ---
 
