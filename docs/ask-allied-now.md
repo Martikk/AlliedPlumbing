@@ -682,3 +682,44 @@ invented — every fact is already on a project page or in a folder.
 The other twenty can be done the same way, from material that already exists.
 It is the largest remaining quality gap on the site and the only one that
 needs nothing from you.
+
+---
+
+## All twenty-four articles grounded — 30 November 2026
+
+They went from 21 of 24 carrying no figure, no named make and no named
+building, to **none**. The shortest article is no longer 374 words but 500+,
+and the median went from roughly 450 words to 739.
+
+Nothing was invented. Every fact added was already published on this site or
+read from a document in Allied's own folders:
+
+- **Miller Park's four IBC SL 40-399 boilers** and everything else in that one
+  contract, into the school-planning and repair-or-replace articles.
+- **Herbert Spencer's two Aermec units** — 76 kW at 0 °C, COP 1.85, 1,606 kg
+  each, making 130 °F water from 120 °F — into the heat pump articles, the
+  cooling article and the balancing article.
+- **The Crosstown Sunday lifts** and the Capilano Birch 2–6 AM changeovers
+  into the chiller articles.
+- **The Belgravia deficiency list** — a missing damper actuator, a booster
+  that failed on the return from generator power, valves open while the
+  screen said closed — into the commissioning article.
+- **Ridgeview's turnover index**, section by section, into the O&M article and
+  the Ridgeview article.
+- **The Lytton electrical scope** — trench, pole, concrete-encased conduit —
+  into three articles, because it is the clearest proof that electrification
+  is an electrical project wearing a mechanical hat.
+- **The hot water temperatures**, with their sources, into the hydronic
+  article.
+- **The four recurring compliance obligations**, with the instruments that
+  create them, into the maintenance records article.
+- **The crew's actual certificate counts** into the careers article.
+- **The Dominion** — a 2014 building replaced in 2025 — into the strata
+  article.
+
+A test now holds the floor: an article that loses its last concrete fact, or
+drops back under 500 words, fails the build rather than quietly going generic
+again.
+
+**What this does not fix:** twelve articles still show an SVG placeholder
+instead of a header image, which is the photography item.

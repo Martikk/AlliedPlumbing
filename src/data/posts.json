@@ -35,6 +35,14 @@
           "Include the building name, the equipment or rooms involved, available drawings and known access restrictions. Where timing is important, describe the school calendar and any windows proposed for disruptive work.",
           "Leigh’s scope is one example of Allied’s school mechanical experience. Every site has its own equipment, programme and operating requirements. Reviewing those details together is the next step toward defining an appropriate installation and coordination plan."
         ]
+      },
+      {
+        "heading": "What a summer window really contains",
+        "paragraphs": [
+          "It helps to see the size of what fits inside one. At Miller Park Community School the summer scope was not a boiler replacement with extras attached — it was four IBC SL 40-399 condensing boilers, two Navien instantaneous domestic hot water heaters, a packaged rooftop heat pump, classroom unit ventilators, a new chimney, new gas piping, domestic water and sanitary drainage work, and a control system commissioned against a written sequence. All of it in one stipulated-price contract, in a building that had to open in September.",
+          "That is why the first question on a school project is not what equipment you want. It is how many systems the work actually touches, because a scope that names only the boilers will be re-priced once somebody opens the mechanical room.",
+          "Ask for staging rather than capacity while you are at it. Four modulating boilers follow a school’s load — which collapses in July and peaks on one January morning — where a single large boiler cycles against it, and four units mean the building keeps heat when one is down for service."
+        ]
       }
     ],
     "date": "2026-10-31",
@@ -89,6 +97,15 @@
         "paragraphs": [
           "For an initial discussion, share the property location, existing equipment information, any drawings and the changes under consideration. Include access restrictions and the proposed timing of the work.",
           "Ridgeview provides a concrete example of a coordinated school heating and ventilation upgrade. A new project starts with reviewing the building’s own scope, not with assuming the same equipment count or installation sequence will apply."
+        ]
+      },
+      {
+        "heading": "What else came with the plant",
+        "paragraphs": [
+          "A plant upgrade in a school rarely arrives alone, and Ridgeview is a clear case. Alongside the six IBC boilers, twelve classrooms were converted from convectors and radiators to unit ventilators — which is a ventilation change as much as a heating one. A convector moves room air past a hot surface; a unit ventilator brings outdoor air in, filters it and tempers it. In a classroom that is the difference between warm stale air and warm fresh air.",
+          "It also changes the plant. Twelve ventilators drawing outdoor air is a different load profile from twelve radiators, which is part of why the heating plant was renewed in the same programme rather than left to be discovered later.",
+          "The gymnasium was handled separately, with its own air handling and reheat, because its occupancy swings from nobody to a full assembly inside an hour and no classroom unit is built for that.",
+          "What closed the project is worth asking for by name on any school job: the turnover package came indexed section by section — warranty and WorkSafeBC clearance letters, the design team and supplier list, maintenance and lubrication guidelines, a written description of the mechanical systems, the air and water balance report, commissioning and controls reports, hydrostatic test and start-up reports, the valve schedule, the seismic schedules, approved shop drawings and the equipment manuals. A district with that on a shelf can maintain and re-tender the building from records."
         ]
       }
     ],
@@ -145,6 +162,14 @@
           "Share your property address, the equipment currently installed, the service concerns you are seeing and any available drawings. Add the proposed timing and known access restrictions. Photos of the plant room can support that first conversation.",
           "Allied can review the requirements with your team and discuss the mechanical work and trade coordination involved. The next step is a scope review that reflects your building’s heating and hot water systems."
         ]
+      },
+      {
+        "heading": "What the hybrid answered",
+        "paragraphs": [
+          "An owner facing a plant replacement in an apartment building has a decision underneath the obvious one: another twenty years of gas, or something else. At 1175 Haro Street that question was paid for properly, with a feasibility study and a mechanical and electrical engineering design before any equipment was selected, and the answer was a hybrid.",
+          "Two Viessmann Vitocrossal 200 CI2-1000 condensing boilers carry the design day and the domestic hot water, with gas absorption heat pumps ahead of them taking the long mild shoulder seasons that make up most of a Vancouver heating year. Gas-driven heat pumps raise seasonal efficiency without the electrical service upgrade a full electric conversion would have needed in that building.",
+          "The boilers turn down ten to one, from 1,000,000 BTU/h to 100,000, which is what lets a plant that size follow a small load rather than short-cycle against it. Both were commissioned with combustion recorded at low and high fire — and the efficiency figure on those records is worth reading correctly: a condensing boiler measures in the high eighties when it is working hard, and the seasonal gain comes from the low-fire hours at low return-water temperature."
+        ]
       }
     ],
     "date": "2026-10-31",
@@ -192,6 +217,14 @@
         "paragraphs": [
           "Before construction begins, agree how startup, controls checks, outstanding items and operating information will be recorded. Completion should be based on the project’s actual acceptance and closeout requirements. A target date alone does not confirm that work has finished.",
           "If you are preparing a boiler plant enquiry, include the building location, existing plant details, available drawings, access constraints and the reason for considering replacement. This gives the team a practical basis for reviewing your site and defining the next steps."
+        ]
+      },
+      {
+        "heading": "Specify the points list, not the brand",
+        "paragraphs": [
+          "The single most useful thing an owner can put in a controls scope is a points list and a written sequence of operation for the plant. At Myrtle Philip Community School the specification did exactly that, and it is the difference between commissioning a control system against a document and accepting whatever was programmed.",
+          "It also decides whether the building can be maintained by somebody who was not there. A control system handed over with a sequence can be checked, argued with and corrected. One handed over as installed can only be guessed at.",
+          "Ask for the operator-facing parts to be visible on the screen rather than buried in a programmer’s configuration. On a Burnaby tower we put the Legionella control schedule and the domestic hot water tank stratification control where an operator can find and adjust them, and brought the domestic water boosters onto BACnet with setpoints and status on the graphics — they had no presence on the building system at all before that. Plant that reports nothing is plant nobody notices failing."
         ]
       }
     ],
@@ -241,6 +274,14 @@
           "Room readiness should be assessed against the tasks about to take place. Agree what must be complete before equipment placement, connections, testing or inspections. This helps distinguish physical progress from readiness for the next trade. Documentation should follow the same sequence.",
           "When requesting a similar upgrade, provide the room location, drawings if available, known access limitations and the systems involved. Include school calendar restrictions and any proposed work windows. Those details help the team develop a coordinated scope and identify questions that require a site review or engineering input."
         ]
+      },
+      {
+        "heading": "Who is actually on site",
+        "paragraphs": [
+          "One number changes how this is planned. On a school plant replacement with ventilation work attached, six to ten of our own people are on site at peak — and fifteen to twenty subtrade are there alongside them. The mechanical crew is outnumbered two or three to one by sheet metal, electrical, controls, insulation, seismic, roofing and balancing.",
+          "That ratio is the argument for settling the sequence in the scope meeting rather than in August. What decides the date a school gets its heat back is coordination, not pipefitting.",
+          "The same is true of the work that is not mechanical at all. Hazardous materials, structural support, roofing around new curbs and the electrical capacity for new equipment each sit with somebody else and each can be the long pole. On a school in Lytton the electrical scope — a trench for power and telecommunications, a pole removed, electrical encased in concrete through the crawlspace — carried the whole programme, and none of it was mechanical."
+        ]
       }
     ],
     "date": "2026-10-31",
@@ -288,6 +329,13 @@
         "paragraphs": [
           "Mechanical installation, electrical readiness, controls coordination, startup and testing and balancing are linked activities. A project programme should identify how they depend on one another. Installing the equipment does not by itself establish that all operational checks have been completed.",
           "For turnover, discuss the operating information, startup records and outstanding-item process the building team will receive. If you are planning a school cooling upgrade, provide the location, areas served, existing equipment and calendar constraints. These details support a more useful scope discussion and help identify the specialist input needed next."
+        ]
+      },
+      {
+        "heading": "The gymnasium is its own problem",
+        "paragraphs": [
+          "A classroom and a gymnasium are not the same cooling problem and should not share a solution. A gym is a single large volume whose occupancy goes from nobody to a full assembly and back inside an hour, which is a load no classroom unit is built for. At Ridgeview Elementary the gym got its own air handling and its own reheat for exactly that reason, while the classrooms were served by unit ventilators.",
+          "The other thing worth settling early is water temperature, because it decides whether your existing emitters can still do their job. A heat pump scheduled to make 54.4°C water from 48.9°C entering — 130°F from 120°F, which is what we installed at Herbert Spencer Elementary — is a different machine from one sized for 82°C, and the radiators and coils already in your building were sized for one of those two."
         ]
       }
     ],
@@ -339,6 +387,14 @@
         "paragraphs": [
           "Check that a reader unfamiliar with the site can identify where the work is, what prompted the enquiry, which records exist and what decision comes next. A concise, well-labelled brief is easier to clarify than a long message that mixes observations, proposed solutions and unconfirmed deadlines.",
           "You do not need to fill every gap before contacting Allied. Mark unknown information clearly and describe who may hold the relevant records. The next step can then focus on gathering the missing details and defining a scope appropriate to the building, rather than assuming that the first message is a complete specification."
+        ]
+      },
+      {
+        "heading": "What a good reply looks like, and why",
+        "paragraphs": [
+          "A request with enough in it gets priced rather than surveyed. The difference shows in the first reply: a contractor who has the drawings, the equipment schedule and the constraints writes back about sequencing, and one who does not writes back asking what is in the building.",
+          "Name the constraints that are not mechanical, because they are usually the ones that move the date. Hazardous materials, structural support, roofing around new curbs, electrical capacity and crane access each sit with somebody other than the mechanical contractor. Say which of them you already know about — a known asbestos finding is a scope item, where one discovered mid-job is a schedule.",
+          "If you want prices you can compare, give every bidder the same count. On a domestic water repipe we priced from a fixture count worked out suite by suite from the drawings — 104 fixtures across 19 suites and an amenities room — and any two quotes built from that count compare line for line. A repipe quote with no fixture count behind it cannot be compared with anything."
         ]
       }
     ],
@@ -398,6 +454,14 @@
           "Plan how the building team will receive operating information, contact details and any follow-up actions. Record questions that remain open at handover, with an owner and the next agreed step. Do not treat a general description of commissioning or turnover as proof that every possible check is included in a particular contract.",
           "Bring these questions to the first planning meeting, alongside your building records and operating constraints. Allied can discuss the project requirements and the information needed for the next review. For an active loss of service or urgent assistance, use the telephone contact rather than waiting for a planned-project response."
         ]
+      },
+      {
+        "heading": "The valves decide the shutdown",
+        "paragraphs": [
+          "The constraint that catches buildings out is not the plant, it is the isolation. A planned four-hour shutdown becomes an unplanned twelve-hour one when the valve does not seat, and in a building where nothing has been operated for twenty years the honest way to find out is to try them before the date is promised to residents.",
+          "Where the building cannot be without heat or hot water for the length of the changeover, the usual answer is to build the new plant alongside the old one and cut over in a single planned shutdown, overnight or across a weekend, with temporary heat or a temporary water heater where one shift is not enough. In a Vancouver rental high-rise we renewed heating, domestic hot water and make-up air with residents living in the building throughout.",
+          "One risk belongs in the plan explicitly. Recommissioning a hot water plant or changing a mixing valve changes delivered temperature, so scald protection has to be verified at the fixtures before the system is handed back rather than after a complaint."
+        ]
       }
     ],
     "checklist": [
@@ -456,6 +520,15 @@
           "Ask the proposed service provider to explain what their programme includes, what is excluded and how findings and follow-up work are communicated. Maintenance frequency and tasks should reflect the actual equipment, manufacturer guidance, applicable requirements and agreed scope. Do not infer a suitable interval from another building’s programme.",
           "Allied can discuss maintenance requirements when you provide the building location, equipment information and the records already available. If you want a sample report, request an appropriate anonymised example from the team. This article does not present an invented report as Allied’s established company standard."
         ]
+      },
+      {
+        "heading": "The obligations a programme has to carry",
+        "paragraphs": [
+          "Some of what a maintenance visit covers is good practice and some is a legal duty that sits with the owner whether or not anyone scheduled it. Four of them recur in a typical British Columbia building, and the second kind is where buildings get caught, because nothing fails — the first sign of a problem is a letter from the city.",
+          "Backflow prevention assemblies are tested on installation and annually after it, by a certified tester, with the report filed with the municipality; cross-connection control is municipal rather than provincial, so the governing document is your own city’s bylaw. Refrigeration and air conditioning containing halocarbons need a leak test at least once each calendar year and no more than 15 months after the previous one, and a detected leak has seven days to be repaired, isolated and recovered from, or the charge recovered — that is the Federal Halocarbon Regulations, 2022.",
+          "Boilers and pressure vessels run on a declaration to Technical Safety BC, after which a safety officer waives the inspection, schedules a remote one, or attends where a high hazard is suspected. And a written water management plan for Legionella is guidance rather than BC regulation, which does not make the duty of care any less the owner’s.",
+          "Those four are the ones to name in a programme, with the certificates kept where they can be produced. A contractor can schedule them and hold the certifications; the obligation does not transfer by signing a maintenance contract."
+        ]
       }
     ],
     "checklist": [
@@ -513,6 +586,14 @@
           "A handover package can contain open questions or documents awaiting review. Use an outstanding-items list with a description, responsible party and next agreed action. Distinguish installation completion, document submission, review and final closeout so that one milestone is not mistaken for all the others.",
           "Make it clear how revisions will be issued and where the accepted version will be stored. Building teams need to know whether a replacement file supersedes an earlier one, and contractors need a clear route for responding to review comments. Keep the index and the action list consistent with the current package.",
           "When planning an upgrade with Allied, raise your turnover requirements alongside the installation scope. Explain who will use the documentation, what records are already available and any consultant or owner requirements. Defining these expectations early gives the project team a better basis for discussing responsibilities, programme and the final handover."
+        ]
+      },
+      {
+        "heading": "What a complete package actually contains",
+        "paragraphs": [
+          "Rather than ask for \"O&M manuals\", ask for the index. Here is a real one, from the turnover package at Ridgeview Elementary, section by section: the letter of warranty and the WorkSafeBC clearance letter; the list of the design team, contractors and suppliers; maintenance and lubrication guidelines and a written description of the mechanical systems; the air and water balance report, the commissioning reports, the controls report, the hydrostatic test reports and the start-up reports; the valve schedule and the seismic schedules; approved shop drawings for the air handling units, unit ventilators, fans, sheet metal, reheat coils, pumps and expansion tanks; and the equipment manuals.",
+          "Two of those are worth insisting on by name. The valve schedule and the seismic schedules are the documents a later contractor cannot reconstruct without opening ceilings, and they are the two most often missing.",
+          "The difference this makes is financial rather than administrative. A building with that index on a shelf can be maintained and re-tendered from records; a building without one gets surveyed again by whoever comes next, and pays for the survey."
         ]
       }
     ],
@@ -574,6 +655,14 @@
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
         ]
+      },
+      {
+        "heading": "What replacement actually brings with it",
+        "paragraphs": [
+          "If the answer turns out to be replacement, price the things that come with it rather than the boilers alone. A condensing appliance needs venting and combustion air it probably does not have, condensate drainage and neutralisation, gas and electrical capacity confirmed, and often a chimney. At Miller Park Community School the same contract carried four boilers, two instantaneous domestic hot water heaters, a rooftop heat pump, unit ventilators, a new chimney, gas piping, plumbing work and the controls.",
+          "Ask about staging as well as capacity. Several modulating boilers follow a building’s load and keep the heat on when one is out for service; a single large boiler does neither. A school whose load collapses in July and peaks on one January morning is the clearest case, but a strata building is not far behind.",
+          "And settle hydraulic separation before the boilers are selected rather than after the pumps arrive. A condensing boiler wants its own flow rate through its heat exchanger and the building wants a different one; connect them directly and the boiler side either starves or pushes hot supply water straight back into its own return. A low loss header is cheap relative to the plant it protects, and leaving it out is one of the four reasons a new condensing boiler never condenses."
+        ]
       }
     ],
     "date": "2026-11-01",
@@ -633,6 +722,14 @@
         "heading": "Keep a useful decision record",
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
+        ]
+      },
+      {
+        "heading": "Controls decide the equipment more often than you expect",
+        "paragraphs": [
+          "Sometimes the control problem reaches back and changes what gets bought. At École Glenayre Elementary the site had single-phase power, so the new plant’s three-phase pump motors run from variable frequency drives that make the phases — a constraint that changed the equipment selection rather than the schedule, and one found by looking in the electrical room rather than at the drawings.",
+          "The lesson generalises. Ask what the building can actually supply before the plant is selected, and name the controls contractor in the sequence discussion while the mechanical work is still being planned rather than after the equipment is ordered.",
+          "Where a building has no direct digital control at all, that is its own scope with its own lead time, and it is the item most often discovered late. Converting pneumatic controls to DDC, as we did alongside a boiler replacement at Capilano University’s Alder Building, is a project in itself rather than a line on somebody else’s."
         ]
       }
     ],
@@ -694,6 +791,15 @@
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
         ]
+      },
+      {
+        "heading": "Two requirements that point in opposite directions",
+        "paragraphs": [
+          "Domestic hot water has a constraint space heating does not, and it is the source of a great many complaints. The water has to be stored hot enough to suppress Legionella and delivered cool enough not to scald, and those are different temperatures.",
+          "On the bacterial side the CDC’s guidance for potable water systems is to store above 60°C and keep circulating water above 49°C, and the National Academies’ 2020 review found the strongest evidence above 55°C at the far end of the system. The BC Plumbing Code aligns with the storage half: a storage-type service water heater operates at not less than 60°C.",
+          "On the scald side, the code’s own commentary makes the case in two numbers — water at 60°C causes a serious burn in one to five seconds, while at 49°C a full-thickness burn takes about ten minutes. In healthcare facilities and seniors’ residences the 2024 BC Plumbing Code caps water from shower heads and into bathtubs at 43°C.",
+          "The equipment that reconciles them is a master mixing valve rated for the duty, a recirculation loop that keeps the whole distribution above the growth range rather than only the top of the tank, and point-of-use protection where it is needed. When a building has scalding and lukewarm complaints at the same time, the cause is usually one of those three rather than the heater — and it is found by measuring at the fixtures, not at the tank."
+        ]
       }
     ],
     "date": "2026-11-01",
@@ -753,6 +859,14 @@
         "heading": "Keep your application useful",
         "paragraphs": [
           "Check that the contact details on your application and resume agree. Explain the kind of position you are asking about, and avoid attaching unnecessary personal documents. If the team asks for further information, clarify what is needed and how it should be provided. Keep a copy of the role description you used so that questions about duties and requirements have a shared reference. Your experience may be relevant to more than one kind of work, but the hiring team needs an accurate account to assess that fit."
+        ]
+      },
+      {
+        "heading": "What the tickets actually are, and how they stack",
+        "paragraphs": [
+          "It helps to see a real crew’s certificates rather than a list of trades. Across ours there are 15 Red Seal plumber tickets, 5 Red Seal refrigeration and air conditioning mechanic tickets and 1 Red Seal sprinkler fitter; 3 Gasfitter Class A and 10 Class B; 5 backflow assembly tester certifications and 3 for refrigerant handling.",
+          "Those are tickets and not people. One technician can hold a Red Seal plumber ticket, a Gasfitter Class B and a backflow tester certification at once, and in this trade many do — which is exactly how a career here grows. You add certificates to the one you started with.",
+          "The distinction between them matters for planning. Red Seal is an interprovincial trade qualification. Gasfitter is not a Red Seal trade in British Columbia at all — it is a Technical Safety BC certificate of qualification, and the class is what legally decides which gas appliances you may work on. The two are earned differently and they are never added together."
         ]
       }
     ],
@@ -814,6 +928,14 @@
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
         ]
+      },
+      {
+        "heading": "The lift is a logistics scope, not a mechanical one",
+        "paragraphs": [
+          "Landing a chiller is where a mechanical project stops being mechanical. It needs a structural review of what the roof can carry, a crane position that exists on a real street, a street-use closure from the City, a roofing trade to open and close the membrane, and a day when the space below can be kept clear. At an occupied downtown school that worked out as two Sunday lifts, permitted separately.",
+          "None of that appears in an equipment schedule, which is why it belongs in the scope discussion rather than after award. Each of those items is held by somebody other than the mechanical contractor, and any one of them can be the item that moves the date.",
+          "Where the building cannot lose its cooling at all, the changeover is planned around that first. Two end-of-life chillers at Capilano University’s Birch Building were changed over inside 2–6 AM campus shutdowns so the academic timetable was never interrupted — the equipment was the straightforward part."
+        ]
       }
     ],
     "date": "2026-11-01",
@@ -873,6 +995,15 @@
         "heading": "Keep a useful decision record",
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
+        ]
+      },
+      {
+        "heading": "The three questions that decide it",
+        "paragraphs": [
+          "A heat pump conversion in an existing school turns on three questions, and the equipment is none of them.",
+          "First, what water temperature can the building heat its rooms on? Units scheduled to make 54.4°C from 48.9°C entering — 130°F from 120°F, as at Herbert Spencer Elementary — are a different machine from a boiler making 82°C, and the radiators and coils already in the building were sized for one of those. The coldest rooms answer this, not the mechanical room.",
+          "Second, what does the equipment give at your coldest morning rather than at 7°C? Those units are rated 76 kW with a coefficient of performance of 1.85 at 0°C outdoor air, which is an honest figure and the reason the gas plant stayed as backup.",
+          "Third, what will the electrical service carry? This is the item that most often sets the programme. At a school in Lytton the conversion required a trench for power and telecommunications, a pole removed and electrical encased in concrete through the crawlspace before a single fan coil could be energised — work with no mechanical content at all, on the critical path of a mechanical contract."
         ]
       }
     ],
@@ -934,6 +1065,14 @@
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
         ]
+      },
+      {
+        "heading": "What the report is for, after handover",
+        "paragraphs": [
+          "A balance report is not a closing formality, it is the baseline every later argument is measured against. Without it, a complaint about a cold room in year three has nothing to be compared with, and the investigation starts from zero.",
+          "Ask for the figures that describe what the room actually gets rather than what the unit is. The rooftop heat pump at Leigh Elementary is scheduled at 1,050 cfm of supply, of which 545 cfm is outdoor air — that second number is what a classroom feels, and it is the one worth having on record.",
+          "Where equipment heats and cools, ask for the balance and commissioning to cover both seasons. A single-season handover proves half the machine, which is why a specification can reasonably require commissioning across winter and summer operation over a two-year warranty period."
+        ]
       }
     ],
     "date": "2026-11-01",
@@ -993,6 +1132,14 @@
         "heading": "Keep a useful decision record",
         "paragraphs": [
           "After the discussion, keep a brief record of the scope being considered, the information still needed and the person responsible for each next step. Separate an initial enquiry from an agreed proposal: neither a conversation nor a related project example establishes the scope for your building. If new information changes the assumptions, bring it back to the responsible team before work proceeds. This gives owner representatives a clear reference when comparing proposals or handing the enquiry to another colleague, without turning planning notes into technical instructions or approval."
+        ]
+      },
+      {
+        "heading": "The scale of what follows the mechanical crew",
+        "paragraphs": [
+          "It is worth knowing how many people a school project actually puts in the building. On a plant replacement with ventilation work attached, six to ten of our own are on site at peak with fifteen to twenty subtrade alongside — sheet metal, electrical, controls, insulation, seismic, roofing and balancing.",
+          "At Garibaldi Highlands Elementary the scope ran to more than twenty furnaces and heating coils removed, with unit ventilators, rooftop units and make-up air units installed in their place and a new mechanical room built. A programme of that size in an operating school is a coordination problem first and a mechanical one second.",
+          "That is also the honest answer to why the first site meeting is about access, notice and sequencing rather than about equipment. The equipment is the part everyone already agrees on."
         ]
       }
     ],
@@ -1121,6 +1268,14 @@
           "A conversion is judged on the first genuinely cold week, not on the commissioning report. Decide in advance what the plant is expected to do at design temperature, how much of the load the boilers may pick up, and who checks the result.",
           "Write that down with the operators. A district that knows the heat pumps are meant to cover most of the season, with gas on the coldest days, reads a February boiler run as the design working rather than as a fault."
         ]
+      },
+      {
+        "heading": "Ask for the capacity at your coldest morning",
+        "paragraphs": [
+          "The number that matters is not the one on the brochure. Heat pump capacity is often quoted at 7°C outdoor air, where any unit looks good. The two Aermec air-to-water units we installed at Herbert Spencer Elementary are scheduled at 76 kW — 258 MBH — of heating each at 0°C, with a coefficient of performance of 1.85. That is an honest figure for a cold morning, and it is the reason the gas plant stayed in place as backup rather than being removed.",
+          "The second number is water temperature. Those units make 54.4°C from 48.9°C entering — 130°F from 120°F. A heat pump sized for that is a different machine from a boiler making 82°C, and whether your existing radiators and coils can heat the rooms on 130°F water is the question the whole conversion turns on. It is answered by looking at the coldest rooms in the building, not by looking at the plant.",
+          "Then the practical arithmetic. Each of those units weighs 1,606 kg, which is a structural question and a crane question before it is a mechanical one, and the electrical capacity to run them is frequently the longest item on the programme — on a school in Lytton the conversion needed a trench for power and telecommunications, a pole removed and electrical encased in concrete through the crawlspace before a single fan coil could be energised."
+        ]
       }
     ],
     "date": "2026-11-27",
@@ -1188,6 +1343,14 @@
         "paragraphs": [
           "Agree what \"finished for the night\" means before the first shift: ceilings closed or screened, routes clear, heat and ventilation running, and a short note to the operator saying what was done and what is still open.",
           "It costs twenty minutes at the end of a shift and it is most of what the occupants will remember about the project. It is also how the operator answers the first question of the morning without having to find anyone from the crew, and it is the habit that keeps a long night-shift programme from slowly wearing out the goodwill it depends on."
+        ]
+      },
+      {
+        "heading": "What an overnight shift actually buys",
+        "paragraphs": [
+          "The clearest case for working at night is a classroom that has to be usable the next morning. At École Nestor Elementary the unit ventilator fans, damper actuators and freeze protection were renewed overnight for precisely that reason — the constraint decided how the work was sequenced, not the equipment.",
+          "At Leigh Elementary the same problem produced a different answer: afternoon and weekend shifts through the pandemic, with sheet metal, electrical, controls and balancing trades sequenced around a building that was never empty for long. Both are more expensive per hour than a summer shutdown and cheaper than a school that cannot use its rooms.",
+          "Whichever you choose, the decision belongs in the scope rather than in the schedule. Night and weekend work changes the price, the crew and the notice period, and a programme that assumes it without pricing it is a programme that will be re-priced."
         ]
       }
     ],
@@ -1257,6 +1420,14 @@
         "paragraphs": [
           "Warranty is a period, not a document. Decide who logs a fault, who attends, and what counts as a warranty item rather than a maintenance one, while everyone is still on good terms.",
           "A short review after the first heating or cooling season is worth scheduling at handover. It catches the settings that drifted, the alarms nobody understood and the spare parts that were never ordered, at a point where all of it is still easy to put right."
+        ]
+      },
+      {
+        "heading": "A deficiency list is the real handover",
+        "paragraphs": [
+          "What closes a project is not a certificate, it is a list worked to zero. On a staged upgrade in a thirty-storey Burnaby tower an independent commissioning engineer kept the list, and the items on it are the shape of what commissioning actually finds: a damper actuator missing from a fire alarm interlock; a booster that behaved correctly when the building transferred to generator power but not on the return to normal; graphics and trends that had not been set up; valves that opened while the screen said closed.",
+          "None of those would have shown up on a handover walk, and every one of them would have become a service call in the following winter. That is the argument for budgeting an independent commissioning engineer on any staged project: the fee buys a list that someone else is obliged to close.",
+          "Ask too for commissioning that spans the seasons where the equipment works in both. A heat pump heats and cools, and a single-season handover proves half the machine — which is why the specification at Herbert Spencer Elementary required commissioning across winter and summer operation over a two-year warranty period, with two manufacturer visits in the first year on top of the start-up."
         ]
       }
     ],
@@ -1398,6 +1569,15 @@
         "paragraphs": [
           "Insist on a commissioning report, combustion test results, equipment warranties registered in the strata's name, and an operation and maintenance manual. These belong in the building's maintenance records, and they feed the next depreciation report update.",
           "Warranties registered in the strata's name rather than the contractor's are the ones that survive a change of contractor, and the commissioning report is what a future council will use to tell whether the plant was ever set up correctly. Both are easier to obtain at closeout than a year afterwards."
+        ]
+      },
+      {
+        "heading": "Stage it so a council can fund it",
+        "paragraphs": [
+          "A council rarely has to choose between doing everything and doing nothing, and a contractor who offers only those two is not being helpful. Stage the work with separate pricing for each stage, so what can be funded this year is approved this year without losing the sequence — that is how a mechanical upgrade in a thirty-storey Burnaby tower was delivered, with the air handlers and the hallway grilles and dampers priced as their own stages alongside the boilers.",
+          "Ask for the things an owner cannot reconstruct later while the work is being priced. On that project the valves were tagged, record drawings produced and an independent commissioning engineer’s deficiency list taken to closure item by item — which is what converts working equipment into a building that performs.",
+          "The Dominion at 500 Royal Avenue in New Westminster is the case in point: a six-storey, 118-home strata from 2014 whose plant was replaced in 2025 with two Laars NeoTherm XTR condensing boilers, with the pressure piping kept inside the same boiler permit so one inspector saw the whole installation. Eleven years is early for a boiler plant, and that is the part a council should read twice.",
+          "And if your plant is being replaced well before its expected life, find out why before you buy the replacement. A building from 2014 replacing its boilers in 2025 is early, and the four places to look are water treatment, return temperature, turndown and what the maintenance programme actually checked. A new plant installed into unchanged conditions has the same future as the one it replaced."
         ]
       }
     ],

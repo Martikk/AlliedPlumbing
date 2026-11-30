@@ -1084,3 +1084,31 @@ test('every project has a slot in the photography shot list', () => {
     );
   }
 });
+
+/** No article is pure abstraction any more.
+ *
+ *  On 30 November 2026, 21 of the 24 articles carried no figure, no named
+ *  make and no named building — 374 to 535 words of "owners should provide
+ *  available system drawings" sitting beside service pages that run to 2,700
+ *  words of measured data. They read like a different, blander website.
+ *
+ *  Every one is now grounded in work published elsewhere on this site. The
+ *  floor is a regression guard, not a target: an article that loses its last
+ *  concrete fact fails here rather than quietly going generic again. */
+test('every article carries something concrete', () => {
+  const posts = JSON.parse(readFileSync('src/data/posts.json', 'utf8'));
+  const CONCRETE = new RegExp(
+    String.raw`\b\d[\d,.]*\s*(?:°C|°F|kW|MBH|BTU|cfm|L/s|psi|kPa|mm|kg|inch|%|months|fixtures|suites)` +
+      String.raw`|\b(?:Viessmann|IBC|Laars|Aermec|Navien|Grundfos|Armstrong|Klimor|Wessels|Samsung` +
+      String.raw`|York|Trane|Caleffi|Amtrol|BACnet|Vitocrossal|WorkSafeBC|Technical Safety BC` +
+      String.raw`|Halocarbon|Red Seal|Gasfitter)` +
+      String.raw`|\b(?:Ridgeview|Leigh|Miller Park|Garibaldi|Nestor|Glenayre|Herbert Spencer` +
+      String.raw`|Crosstown|Capilano|Myrtle Philip|Haro|Belgravia|Lytton|Hillcrest)`,
+    'i',
+  );
+  for (const post of posts) {
+    const text = [post.intro, ...post.sections.flatMap(section => section.paragraphs)].join(' ');
+    assert.ok(CONCRETE.test(text), `${post.slug} has no figure, make or named building in it`);
+    assert.ok(text.split(/\s+/).length >= 500, `${post.slug} is back under 500 words`);
+  }
+});
