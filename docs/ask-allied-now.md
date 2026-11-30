@@ -754,3 +754,40 @@ contact's name, the subtrades, or the street address.
 
 Also added: **PC11** to the photography shot list, a prompt for the
 neutralising tanks, since the test caught that the new project had no slot.
+
+---
+
+## Five thin project pages deepened — 30 November 2026
+
+| Page | Was | Now |
+|---|---|---|
+| `/projects/herbert-spencer` | 351 words | 724 |
+| `/projects/capilano-birch` | 340 | 517 |
+| `/projects/west-5th` | 305 | 508 |
+| `/projects/halifax-7360` | 290 | 495 |
+| `/projects/jervis` | 279 | 477 |
+
+The scope lists on these were already right; what was missing was any
+explanation of why the equipment is what it is. That is now there, and in one
+case there was a new fact to add as well.
+
+**Herbert Spencer gained a low loss header**, found in the submittal
+transmittals: it was submitted and reviewed alongside the boilers and the
+water heaters rather than treated as a fitting. The page now explains the
+chain — five boilers for staging, nine pumps because each boiler wants its own
+flow, and the header between them because the building wants a different flow
+altogether. Leave it out and the boiler side either starves or pushes hot
+supply straight back into its own return, which is one of the four reasons a
+new condensing boiler never condenses. The page also records the tender
+sequence: specification April 2019, addendum May, then three equipment
+packages reviewed through June and July, with the district's own hazardous
+materials assessment attached to the tender so the abatement was priced rather
+than discovered. The consulting engineer is credited, as on the other pages.
+
+Not published from those documents: the project number, the reviewers' names
+and the controls subcontractor.
+
+**Two pages were left alone and will stay thin.** `/projects/hillcrest` (296
+words) and `/projects/howe-sound` (287) have nothing behind them — Hillcrest's
+estimate workbooks are blank templates and Howe Sound's boiler plant has no
+folder at all. Writing more about either would mean writing it from nothing.
