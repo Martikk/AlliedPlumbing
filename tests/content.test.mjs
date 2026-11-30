@@ -56,10 +56,14 @@ test('published articles have complete content and indexed routes', () => {
  *  status IS a completion claim — which is why the in-progress four are
  *  checked by their status rather than by their wording. */
 test('unfinished projects claim no completion, and withheld client names stay out', () => {
-  // Glenayre and Nestor were running until Allied confirmed both finished on
-  // 30 November 2026. Their pages now describe completed work, so they moved
-  // out of this list rather than the list being relaxed.
-  const running = ['crosstown', 'crosstown-phase-2'];
+  // Glenayre was confirmed finished on 30 November 2026 and left this list.
+  // Nestor went back into it the same day: an internal thread dated
+  // 25 November shows its gas permit not yet issued, the Technical Safety BC
+  // gas and boiler inspections not yet booked and the commissioning reports
+  // not on file. Allied gives December 2026 for completion, so the page says
+  // that rather than claiming a finished plant — a boiler plant is not
+  // complete before its inspections, and this is a page a bidders list reads.
+  const running = ['crosstown', 'crosstown-phase-2', 'nestor'];
   for (const id of running) {
     const project = projects.find(item => item.id === id);
     assert.equal(project.status, 'In progress', `${id} must not read as finished`);
@@ -723,17 +727,26 @@ test('the answers of 30 November are published as derived figures, not typed one
     assert.ok(about.includes(association), `${association} must be on /about`);
   }
 
+  // The clearance letter itself arrived on 30 November 2026 and said more
+  // than Allied had: continuous coverage since 8 October 2012. That is the
+  // durable half and the half published. The letter's own clearance ran to
+  // 1 July 2025 and named one school district, which is why no page claims
+  // to hold a current one — a clearance letter has a shelf life.
   assert.equal(figures.workSafeBCClearance, true);
-  assert.ok(rfp.includes('WorkSafeBC clearance letter is held'));
+  assert.equal(figures.workSafeBCCoveredSince, '2012-10-08');
+  assert.ok(rfp.includes('continuous coverage since October 2012'));
+  // React brackets the interpolated date with comment markers.
+  const aboutText = about.replace(/<!-- -->/g, '');
+  assert.ok(aboutText.includes('continuous WorkSafeBC coverage since October 8, 2012'));
   assert.ok(
-    about.includes('registered with WorkSafeBC'),
-    'registration was unstated until Allied confirmed it',
-  );
-  // A clearance letter is point-in-time, so neither page may claim a standing.
-  assert.ok(
-    !/in good standing with WorkSafeBC/i.test(rfp + about),
+    !/holds a current clearance letter|in good standing with WorkSafeBC/i.test(rfp + about),
     'a clearance letter is not a standing, and must not be published as one',
   );
+  // The account and clearance reference numbers on that letter are
+  // identifiers, and identifiers stay off the pages, like the licence numbers.
+  for (const identifier of ['901439', 'C135800534']) {
+    assert.ok(!(rfp + about).includes(identifier), `${identifier} must not be published`);
+  }
 
   // Six municipal licences now, and the page reads all of them from the data.
   assert.equal(figures.municipalLicences.length, 6);

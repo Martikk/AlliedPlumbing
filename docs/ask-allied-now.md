@@ -282,3 +282,62 @@ hiring, a credential), with the rules that keep them from backfiring.
 
 To use the email templates you need **the short review link** from the Google
 Business Profile dashboard — Read reviews, then Get more reviews.
+
+---
+
+## 30 November 2026, later the same day
+
+### Nestor is back to in progress
+
+Your internal thread of 25 November shows the gas permit not yet issued, the
+Technical Safety BC gas and boiler inspections not yet booked, and the
+commissioning reports not on file. A boiler plant is not complete before its
+inspections, so the page now says the work is **due to complete in December
+2026** and names those three items as what is left. The plant table shows "In
+progress" rather than a year.
+
+**Worth checking: does the same apply to Glenayre?** It was confirmed finished
+in the same answer. Its DDC submittal is dated 15 September 2026 and nothing
+contradicts 2026, so it is published as complete — but if its permits and
+inspections are in the same state as Nestor's, say so and it goes back too.
+
+### The WorkSafeBC letter said more than you did
+
+Read, and it changed what the site claims — for the better.
+
+The letter is dated 12 June 2025, addressed to School District No. 40, and
+its clearance ran to **1 July 2025**. So "we hold a current clearance letter"
+is not something the document supports: a clearance letter names one prime
+contractor and one period, then runs out.
+
+What it does state is durable and checkable: **"This firm has had continuous
+coverage with us since October 08, 2012."** That is now what `/about` and
+`/rfp` say, and it is stronger than the claim it replaced. The account number
+and the clearance reference are identifiers, so they stay off the pages like
+the licence numbers do, and a test holds that.
+
+### Herbert Spencer ASHP — answered from the folder, 351 words to 921
+
+Two **Aermec NYG05000XGJ** air-to-water heat pumps on the roof. Each 76 kW
+(258 MBH) heating at 0 °C outdoor air with a **COP of 1.85**, 106 kW (363 MBH)
+cooling, 1,606 kg apiece.
+
+The two things the page now leads on, both from the specification:
+
+- They make **54.4 °C (130 °F) leaving water from 48.9 °C (120 °F) entering**.
+  That is a different machine from a heat pump sized for 180 °F, and it is the
+  number that decides whether the school's existing emitters can still heat
+  the rooms.
+- The specification requires commissioning across **both winter and summer
+  over a two-year warranty period**, with five years of parts and labour and
+  two manufacturer visits in the first year. A heat pump cannot be proved in
+  one season, because half of what it does only happens in the other.
+
+**Its folder is also under "on going."** The same question as Nestor: is Phase
+1 finished? It is published as complete, with no year.
+
+### Still not done
+
+- **Dominion 500 Royal Avenue** — still needs a client and a building type.
+- **Hillcrest Phase 2** — the pre-2022 quote has not been read yet.
+- **Olympic Village** and **crew sizes** — no documents found for either.

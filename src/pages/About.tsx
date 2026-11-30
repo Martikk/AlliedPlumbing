@@ -3,7 +3,7 @@ import TeamSection from '../components/TeamSection';
 import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
 import TicketGrid from '../components/TicketGrid';
-import { associations, corCertified, redSealTickets, workSafeBCClearance } from '../lib/evidence';
+import { associations, corCertified, redSealTickets, workSafeBCClearance, workSafeBCCoveredSince } from '../lib/evidence';
 import projects from '../data/projects.json';
 import { LABEL, PHONE, PHONE_HREF, RESPONSE_PROMISE, SERVICE_AREA_SENTENCE, yearsInBusiness } from '../config';
 import { licensedSummary } from '../lib/credentials';
@@ -90,7 +90,7 @@ export default function About() {
     <div className="mt-12 max-w-3xl"><Credentials /></div>
 
     {corCertified() && <p className="mt-6 max-w-3xl leading-relaxed text-neutral-700">Allied also holds a Certificate of Recognition, the safety certification British Columbia owners and public tenders ask about by name. It sits alongside the written safety programme the crews work to on site: a site-specific plan per project, an exposure control plan, and the site safety records that go with them. Those documents are sent with a submission or on request.</p>}
-    {workSafeBCClearance() && <p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">Allied is registered with WorkSafeBC and holds a current clearance letter. A clearance letter is a point-in-time document rather than a standing status, so rather than claim one here we send the current letter with a submission or whenever you ask for it.</p>}
+    {workSafeBCClearance() && <p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">Allied has had continuous WorkSafeBC coverage since {new Date(workSafeBCCoveredSince()).toLocaleDateString('en-CA', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}, which is what the clearance letter on file states. A clearance letter itself names one prime contractor and one period and then runs out, so there is no useful version of it to publish — we send a current one with a submission or whenever you ask.</p>}
     <p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">We belong to {associations().join(', ').replace(/, ([^,]*)$/, ' and $1')}. Those three are not decoration: MCABC is the trade&rsquo;s own association, BOMA is where commercial property managers organise, and CCI is the strata world. A contractor who is in the room when those groups set expectations is a contractor who already knows what your building&rsquo;s owners are being told.</p>
 
     <section className="mt-12 max-w-3xl">

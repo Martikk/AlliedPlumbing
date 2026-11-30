@@ -201,6 +201,24 @@ export function workSafeBCClearance(): boolean {
   return figures.workSafeBCClearance;
 }
 
+/** The date WorkSafeBC coverage began, read from the clearance letter itself
+ *  rather than taken on anyone's word: "This firm has had continuous coverage
+ *  with us since October 08, 2012."
+ *
+ *  This is the durable half of that letter and the half worth publishing. A
+ *  clearance letter is issued to a named prime contractor for a stated period
+ *  — the one on file was issued to a school district and ran to 1 July 2025 —
+ *  so "we hold a current clearance letter" is a claim with a shelf life,
+ *  while continuous coverage since a date is a fact that only grows.
+ *
+ *  It is the Air Conditioning entity, the one that holds the boiler and
+ *  refrigeration licences and the insurance certificate. The older Plumbing
+ *  and Heating company is why the site says more than 26 years in business
+ *  and WorkSafeBC coverage since 2012 without contradicting itself. */
+export function workSafeBCCoveredSince(): string {
+  return figures.workSafeBCCoveredSince;
+}
+
 /** Municipal business licences held. The first four are quoted from the
  *  copies in the credentials folder, which name the trade each licence
  *  covers. Surrey and the City of North Vancouver were added on Allied's

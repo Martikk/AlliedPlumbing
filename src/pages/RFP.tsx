@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import Credentials from '../components/Credentials';
-import { associations, bondingNote, boilerPlantsReplaced, corCertified, insuranceCGL, municipalLicences, tickets, workSafeBCClearance } from '../lib/evidence';
+import { associations, bondingNote, boilerPlantsReplaced, corCertified, insuranceCGL, municipalLicences, tickets, workSafeBCClearance, workSafeBCCoveredSince } from '../lib/evidence';
 import { licensedSummary } from '../lib/credentials';
 import { ADDRESS, EMAIL_QUOTE, ESTIMATING, LEGAL_NAME, PHONE, PHONE_HREF, yearsInBusiness } from '../config';
 
@@ -47,7 +47,7 @@ export default function RFP() {
         ['Trade certificates', `${tickets().map(ticket => `${ticket.name} × ${ticket.count}`).join('; ')}. These are tickets held across the crews rather than a head count — one technician may hold several. Apprentices are registered with SkilledTradesBC.`],
         ['Insurance', `Commercial general liability of $${(insuranceCGL() / 1000000).toFixed(0)},000,000 per occurrence. The certificate is renewed annually and is sent with a submission or on request.`],
         ['Bonding', bondingNote()],
-        ['Safety', `${corCertified() ? 'Certificate of Recognition (COR) certified. ' : ''}Prime contractor under the Workers Compensation Act on institutional sites, with a site-specific safety plan per project.${workSafeBCClearance() ? ' A current WorkSafeBC clearance letter is held.' : ''} The safety programme, the exposure control plan and site safety records are sent with a submission or on request.`],
+        ['Safety', `${corCertified() ? 'Certificate of Recognition (COR) certified. ' : ''}Prime contractor under the Workers Compensation Act on institutional sites, with a site-specific safety plan per project.${workSafeBCClearance() ? ` Registered with WorkSafeBC, with continuous coverage since ${new Date(workSafeBCCoveredSince()).toLocaleDateString('en-CA', { month: 'long', year: 'numeric', timeZone: 'UTC' })}. A clearance letter names a prime contractor and a period, so we send a current one with a submission rather than publishing one here.` : ''} The safety programme, the exposure control plan and site safety records are sent with a submission or on request.`],
         ['Municipal licences', `${municipalLicences().join('; ')}.`],
         ['Industry membership', `${associations().join('; ')}.`],
         ['Estimating contact', `${ESTIMATING.name}, ${ESTIMATING.role} — ${ESTIMATING.email}. A bidders list wants a person rather than a shared inbox; the general address below reaches the same desk.`],

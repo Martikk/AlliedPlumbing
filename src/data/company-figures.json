@@ -110,5 +110,6 @@
     "CCI British Columbia"
   ],
   "workSafeBCClearance": true,
-  "insuranceCertificateCurrent": true
+  "insuranceCertificateCurrent": true,
+  "workSafeBCCoveredSince": "2012-10-08"
 }
