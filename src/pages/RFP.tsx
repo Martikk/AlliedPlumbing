@@ -25,7 +25,7 @@ export default function RFP() {
   return <section className="max-w-4xl mx-auto px-4 md:px-6 py-12 md:py-16">
     <h1 className="text-4xl md:text-5xl font-extrabold">For procurement teams and consultants</h1>
     <p className="mt-6 text-lg leading-relaxed text-neutral-700">If you are prequalifying mechanical contractors, building a bidders list or checking a bid, this page holds what that normally takes an email to get. Send us the scope, the drawings, the site constraints and the closing date, and our estimating team will review the project. We work on school, institutional, strata and commercial mechanical work across Metro Vancouver and the Sea to Sky corridor.</p>
-    <p className="mt-4 text-neutral-700 leading-relaxed">Anything not published here — insurance certificate, WorkSafeBC clearance letter, safety programme, organisation chart, references — is sent with a submission or on request. Ask <a href={`mailto:${EMAIL_QUOTE}`} className="font-semibold text-red-800 underline underline-offset-4">{EMAIL_QUOTE}</a> or call {PHONE}.</p>
+    <p className="mt-4 text-neutral-700 leading-relaxed">Anything not published here — insurance certificate, WorkSafeBC clearance letter, safety programme, municipal business licences, organisation chart, references — is sent with a submission or on request. Ask <a href={`mailto:${EMAIL_QUOTE}`} className="font-semibold text-red-800 underline underline-offset-4">{EMAIL_QUOTE}</a> or call {PHONE}.</p>
 
     <h2 className="mt-12 text-2xl font-bold">Company facts</h2>
     <dl className="mt-5 divide-y divide-neutral-200 border-y border-neutral-200">

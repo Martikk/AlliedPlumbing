@@ -90,6 +90,46 @@ Insurance, Bonding Folder, License, Red Seal and Corporate Organization and
 Management Structure. Say the word and those get read the same way the
 licences were.
 
+### Read out of `7- Projects - All Projects Information`, 29 November 2026
+
+Allied asked for these folders to be read. The short version: **nothing in
+them is publishable today**, and that is itself the answer. Every document
+is either expired, a blank template, or a single certificate where a roster
+was needed. Here is exactly what is on file and exactly what to replace it
+with.
+
+| Folder | What is there | Why it cannot go on the site |
+|---|---|---|
+| Insurance | The same certificate 25-016, $5,000,000 CGL, and a blank bond request form | The policy period ended **22 December 2025**. The renewal Allied mentions is not filed here. Drop the 2026 certificate into this folder and the procurement page can state the limit |
+| Bonding Folder | A **blank** Totten Group contractor questionnaire, plus financial statements and work-on-hand reports | A blank form is not a bonding facility. What is needed is the surety's letter naming the single-job and aggregate limits. The financials stay private either way |
+| Read Seal | One plumbing certificate, 4360-PL-88, and a folder for one person | A roster is what fills "Red Seal plumbers on staff". One certificate cannot |
+| Safety Guidline Templates | Exposure Control Plan, confined space entry procedure, site safety log templates | **There is no COR certificate anywhere in the folder.** What is there supports "a written safety programme meeting WorkSafeBC requirements" — say the word and the procurement page can carry that sentence |
+| License | Four municipal licences, all issued January 2025 and all **expired 31 December 2025** | See below |
+
+**The four municipal licences**, which answer question 2.5 as soon as the
+2026 copies exist:
+
+- **City of Burnaby** — Contractor's Shop and Yard: plumbing, heating, air conditioning
+- **City of Burnaby** — Inter-Municipal Business Licence (IMBL)
+- **Resort Municipality of Whistler** — Contractor, plumbing (non-resident)
+- **District of West Vancouver** — Contractor, HVAC and refrigeration
+
+So the plan's guess of "Burnaby; Tri-Cities Intermunicipal; Metro West
+Intermunicipal" was wrong in its particulars: it is Burnaby's own IMBL, plus
+two licences held directly in Whistler and West Vancouver. Those two are
+worth saying out loud, because they are the two ends of the service area the
+site claims.
+
+Meanwhile the procurement page now lists municipal business licences among
+the documents sent on request, which is true whatever year the copies carry.
+
+### What to put in the folders
+
+Five documents, and most of section 2 closes: the 2026 insurance
+certificate, a WorkSafeBC clearance letter, a surety letter with the bonding
+limits, the 2026 municipal licences, and either a COR certificate or a line
+saying there is none.
+
 Still open and still worth five minutes: **1.3** which school districts (the
 site can prove five), **1.4** staff and ticket counts, **2.1–2.6** COR,
 WorkSafeBC, bonding and memberships, **4.1–4.3** response times and contract
