@@ -255,6 +255,7 @@ const PLANT_SCOPES: { id: string; plant: string }[] = [
   { id: 'capilano-alder', plant: 'IBC SL40-399 condensing boiler replacing an atmospheric unit, with pneumatic controls converted to DDC' },
   { id: 'west-5th', plant: 'High-efficiency boilers, pressure-reducing valve and emergency stop upgrades' },
   { id: 'jervis', plant: 'Heating boilers and primary pumping, with domestic hot water and make-up air' },
+  { id: 'dominion', plant: 'Two Laars NeoTherm XTR condensing boilers, with the pressure piping inside the same permit' },
   { id: 'halifax-7360', plant: 'Failed boiler replaced, new venting and valves, reprogrammed into the existing BMS' },
 ];
 

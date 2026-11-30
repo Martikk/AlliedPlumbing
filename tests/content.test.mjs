@@ -909,3 +909,33 @@ test('the outreach templates ask for nothing they should not', () => {
     assert.ok(!templates.toLowerCase().includes(bad), `${bad} must not appear`);
   }
 });
+
+/** The Dominion, published after Allied confirmed the documents over their
+ *  own first answer: the boilers are Laars, not Viessmann.
+ *
+ *  Two job-specific documents agreed — the Technical Safety BC inspection
+ *  declaration under its own permit, and the manufacturers' data report under
+ *  the same registration — and Allied accepted them. What is pinned here is
+ *  the make, the owner described rather than named, and that none of the
+ *  identifiers on those documents reached the page: the permit number, the
+ *  registration, the serials and the strata plan are all the kind of thing
+ *  this site keeps off, like the licence numbers. */
+test('the Dominion publishes the documented make and none of the identifiers', () => {
+  const dominion = projects.find(project => project.id === 'dominion');
+  assert.ok(dominion, 'the page is published');
+  assert.equal(dominion.client, 'Strata corporation', 'the owner is described, not named');
+  assert.equal(dominion.location, 'New Westminster, BC');
+  assert.equal(dominion.year, 2025, 'the declaration closed as final in February 2025');
+  const text = JSON.stringify(dominion);
+  assert.ok(/Laars NeoTherm XTR/.test(text));
+  assert.ok(!/Viessmann/i.test(text), 'the first answer was corrected by the documents');
+  for (const identifier of ['BPV-1823619', 'R5430.5C', '612931', 'G24612938', 'EPS1880', 'NT2V0500']) {
+    assert.ok(!text.includes(identifier), `${identifier} must not be published`);
+  }
+  // The page makes a general point about early failure and does not diagnose
+  // this building, which Allied did not install the first plant in.
+  assert.ok(
+    /We do not publish a diagnosis of this building/.test(text),
+    'the page says plainly that it is not diagnosing this building',
+  );
+});

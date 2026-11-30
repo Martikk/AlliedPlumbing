@@ -302,5 +302,9 @@
   "/projects/haro-1501": {
     "title": "1501 Haro Street Boiler Replacement — Allied",
     "description": "A Viessmann Vitocrossal 200 condensing boiler replacing the heating plant at Paul Plaza, for Starlight Investments. Vancouver, BC."
+  },
+  "/projects/dominion": {
+    "title": "The Dominion Boiler Replacement, New Westminster",
+    "description": "Two Laars NeoTherm XTR condensing boilers replacing the plant in a 118-home strata building from 2014. New Westminster, BC, 2025."
   }
 }
