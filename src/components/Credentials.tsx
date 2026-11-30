@@ -13,13 +13,13 @@ import {
  *  checks, so it is the thing the page quotes — the register's own wording
  *  for the scope, with the date the register was read.
  *
- *  Licence numbers and terms are printed on the card. They were held back
- *  at first, on the view that "Active" was the only part a visitor needed;
- *  what that left was an intro sentence promising that the register shows
- *  numbers and dates above cards that showed neither, which reads as a page
- *  withholding something. They are public data on a public register, and a
- *  procurement officer checking the register wants the number to search by.
- *  The card still says "Active" and the section still says
+ *  Licence numbers and terms are held in `credentials.json` and deliberately
+ *  not rendered: Allied's call, twice, and a defensible one — a number on a
+ *  page is a number that can be quoted after it has changed, while the
+ *  register is always current. The intro says the register is searchable by
+ *  company name rather than implying the numbers are here, which is the
+ *  version of that sentence that stays true. The card says "Active" and the
+ *  section says
  *  when the register was last read, which together are the honest claim; a
  *  printed expiry invites a reader to check the arithmetic on a page that
  *  was built weeks earlier. They are what the page is checked against, not what it has to
@@ -35,17 +35,6 @@ import {
  *
  *  Nothing here is typed: a licence past its term is dropped by
  *  `currentLicences`, and the whole section disappears if none is current. */
-const TERM = new Intl.DateTimeFormat('en-CA', {
-  day: 'numeric',
-  month: 'short',
-  year: 'numeric',
-  timeZone: 'UTC',
-});
-
-function term(date: string): string {
-  return TERM.format(new Date(date));
-}
-
 export default function Credentials() {
   const groups = licensedEntities();
   if (groups.length === 0) return null;
@@ -61,10 +50,11 @@ export default function Credentials() {
     <section id="credentials" className="scroll-mt-24">
       <h2 className="text-3xl font-bold">Licences and safety record</h2>
       <p className="mt-4 leading-relaxed text-neutral-700">
-        Regulated mechanical work in British Columbia is licensed by Technical Safety BC, and its
-        register is public: anyone can look Allied up and read the same entries, licence numbers
-        and dates included. Each licence below is active, and the scope wording is the register&rsquo;s
-        own rather than ours. Last checked on {checked}.
+        Regulated mechanical work in British Columbia is licensed by Technical Safety BC. Every
+        licence below is active, and the scope wording is the register&rsquo;s own rather than ours.
+        The register is public and searchable by company name, so the numbers, the terms and the
+        enforcement history are a click away and do not have to be taken on our word. Last checked
+        on {checked}.
       </p>
 
       {groups.map(({ entity, licences }) => (
@@ -101,12 +91,6 @@ export default function Credentials() {
                 </dt>
                 <dd className="relative mt-3 border-t border-neutral-100 pt-3 text-neutral-700 leading-relaxed">
                   {licence.scope}
-                </dd>
-                <dd className="relative mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-slate-600">
-                  <span className="font-semibold tracking-tight text-neutral-900">{licence.number}</span>
-                  <span>
-                    {term(licence.issued)} &ndash; {term(licence.expires)}
-                  </span>
                 </dd>
               </div>
             ))}

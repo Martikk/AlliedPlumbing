@@ -224,6 +224,22 @@ body { margin: 0; }
   .enquiry-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
+/* The certificate tiles on /about. They fade up once, when the section
+   first comes into view, 40ms apart, which reads as "these are a set".
+   The transition lives on the tile rather than on a keyframe so it can be
+   interrupted, and the tiles start visible: if the observer never fires,
+   or JavaScript never runs, the credentials are still on the page. */
+.ticket-grid[data-enter="pending"] .ticket-tile { opacity: 0; transform: translateY(8px); }
+.ticket-grid[data-enter] .ticket-tile {
+  transition: opacity 320ms var(--ease-out) var(--ticket-step, 0ms),
+              transform 320ms var(--ease-out) var(--ticket-step, 0ms);
+}
+.ticket-grid[data-enter="in"] .ticket-tile { opacity: 1; transform: none; }
+@media (hover: hover) and (pointer: fine) {
+  .ticket-tile { transition: box-shadow 200ms var(--ease-out), border-color 200ms var(--ease-out); }
+  .ticket-tile:hover { box-shadow: 0 8px 20px -14px #0f172a66; }
+}
+
 /* Press feedback. Every button and every call to action on the site had a
    hover state and nothing at all on press, which reads as a dead control on
    a phone, where there is no hover to begin with. 0.97 and 160ms is enough
@@ -259,6 +275,7 @@ a.rounded-xl.font-semibold:active,
   .mobile-dropdown[data-motion="pointer"][hidden] { transform: none; }
   @starting-style { .mobile-dropdown[data-motion="pointer"]:not([hidden]) { transform: none; } }
   .faq-item[data-motion="pointer"] .faq-plus { transition: none; }
+  .ticket-grid .ticket-tile { opacity: 1; transform: none; transition: none; }
   button:not(:disabled), summary, .btn-brand, .quote-nav,
   a.rounded-lg.font-semibold, a.rounded-xl.font-semibold { transition: none; }
   button:not(:disabled):active, summary:active, .btn-brand:active, .quote-nav:active,

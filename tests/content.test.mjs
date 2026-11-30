@@ -313,11 +313,13 @@ test('no licence is published past its term, and each is shown under its own hol
   const fingerprint = licence => licence.scope.slice(0, 60).replaceAll('&', '&amp;');
   const shown = credentials.licences.filter(licence => html.includes(fingerprint(licence)));
   assert.ok(shown.length > 0, '/about must publish the current licences');
-  // The numbers are printed so a reader can search the register with them,
-  // and a lapsed licence takes its number off the page with it.
-  for (const licence of shown) {
-    assert.ok(html.includes(licence.number), `${licence.number} must be on /about`);
-  }
+  // Numbers stay off the page at Allied's request: the register is searchable
+  // by company name, and a number in HTML is a number that can be quoted
+  // after it has been renewed under a different one.
+  assert.ok(
+    credentials.licences.every(licence => !html.includes(licence.number)),
+    'licence numbers are deliberately not rendered',
+  );
   const today = new Date().toISOString().slice(0, 10);
   for (const licence of credentials.licences) {
     const current = licence.issued <= today && today < licence.expires;
