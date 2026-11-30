@@ -263,6 +263,61 @@ a.rounded-xl.font-semibold:active,
   transform: scale(0.97);
 }
 
+/* -------------------------------------------------------------------
+   The navigation pill.
+
+   Three things were rejected before anything was written.
+
+   A sliding indicator that travels between links is the obvious move and
+   the wrong one here: `SiteNav` remounts on every route change (`key={pathname}`),
+   so there is no previous position to travel from. It would animate out of
+   nowhere on each page, which is motion that says something untrue.
+
+   An entrance animation on the pill is worse. This sits above the fold on
+   every page of the site, so a visitor sees it on every navigation, and it
+   delays the one element they may have come to click.
+
+   An elevation change on scroll would be real state indication, but the
+   shell is absolutely positioned and scrolls away with the header rather
+   than sticking, so there is no state to indicate.
+
+   What is left is hover feedback, which the nav had none of: the link colour
+   and the button background both snapped. Tens of uses a day puts this in
+   the near-imperceptible tier, so it is 150ms and nothing moves position.
+
+   The hover pill is per link rather than shared, drawn on `::before` with
+   `isolation` keeping its negative z-index inside the link. Opacity and
+   transform only, no layout, no measurement, no JavaScript.
+
+   `:hover` here is raw CSS rather than a Tailwind `hover:` utility, so it is
+   gated by hand — ungated, a tap on a phone leaves the pill stuck on until
+   the next tap elsewhere. ------------------------------------------------ */
+.nav-pill-link { position: relative; isolation: isolate; }
+.nav-pill-link::before {
+  content: "";
+  position: absolute;
+  inset: -0.4rem -0.7rem;
+  z-index: -1;
+  border-radius: 999px;
+  background: #315cb414;
+  opacity: 0;
+}
+.quote-nav > span { display: inline-block; }
+
+@media (hover:hover) and (pointer:fine) {
+  .nav-pill-link { transition: color 150ms ease; }
+  .nav-pill-link::before { transition: opacity 150ms ease, transform 150ms var(--ease-out); transform: scale(0.92); }
+  .nav-pill-link:hover::before { opacity: 1; transform: scale(1); }
+  /* The quote button carries the one piece of movement in the bar: the
+     arrow leans the way the link goes. 2px is the whole effect. */
+  .quote-nav { transition: transform 160ms var(--ease-out), background-color 150ms ease, box-shadow 150ms ease; }
+  .quote-nav:hover { box-shadow: 0 6px 18px #0f172a1f; }
+  .quote-nav > span { transition: transform 150ms var(--ease-out); }
+  .quote-nav:hover > span { transform: translateX(2px); }
+}
+/* Keyboard users get the pill too, and it is not gated by pointer. */
+.nav-pill-link:focus-visible::before { opacity: 1; transform: none; }
+
 .faq-item[open] .faq-plus { transform: rotate(45deg); }
 .faq-item[data-motion="pointer"] .faq-plus { transition: transform 160ms var(--ease-out); }
 @media (hover:hover) and (pointer:fine) {
@@ -282,6 +337,12 @@ a.rounded-xl.font-semibold:active,
   a.rounded-lg.font-semibold:active, a.rounded-xl.font-semibold:active,
   .emergency-phone, .emergency-phone:active { transition: none; transform: none; }
   .project-photo-card:hover { transform: none; outline: 2px solid #315cb4; outline-offset: 2px; }
+  /* The nav keeps its hover feedback — a colour change and a pill fading in
+     aid comprehension — and loses the two things that move: the pill's
+     scale and the arrow's lean. */
+  .nav-pill-link::before { transform: none; transition: opacity 120ms ease; }
+  .nav-pill-link:hover::before { transform: none; }
+  .quote-nav > span, .quote-nav:hover > span { transition: none; transform: none; }
 }
 
 /* ===================================================================
