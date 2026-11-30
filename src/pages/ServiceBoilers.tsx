@@ -1,73 +1,292 @@
 // src/pages/ServiceBoilers.tsx
-import ServiceTemplate from "./ServiceTemplate";
-import ServiceSections from "../components/ServiceSections";
+import ServiceTemplate from './ServiceTemplate';
+import ServiceSections from '../components/ServiceSections';
+import FaqItem from '../components/FaqItem';
+import JsonLd from '../components/JsonLd';
+import { Link } from '../lib/navigation';
+import { canonicalURL } from '../lib/site-url';
+import projects from '../data/projects.json';
 
-/** Boiler plant replacement is the scope with the most evidence behind it —
- *  eight project pages — and it shipped as five bullets and 179 words. The
- *  body below says nothing the project pages do not already describe. */
+/** Section 4 of the November 2026 page-copy plan: the page with the most
+ *  evidence behind it — ten project pages describe a plant Allied replaced —
+ *  and, until this rewrite, the thinnest treatment of it.
+ *
+ *  The plant table is derived from `projects.json` rather than typed out, so
+ *  a project that gains a completion year gains it here too, and a project
+ *  page that is renamed cannot leave a dead row behind. The years are blank
+ *  where the project file has none; an invented year on the page a bidders
+ *  list reads is worse than an empty cell.
+ *
+ *  Four of the plan's items are not published. It claimed "[50+]
+ *  high-efficiency boiler plants" and "[5 MMBtu] central plants" as figures
+ *  to confirm, and neither is evidenced in the repo. It named four controls
+ *  manufacturers Allied has integrated with, marked "confirm the list", so
+ *  this page describes the controls handoff without naming vendors. And it
+ *  cited a pneumatic-to-DDC conversion at Capilano University's Alder
+ *  Building; the only Capilano project on file is the Birch Building chiller
+ *  replacement, so that claim is left out rather than repaired by guesswork.
+ *  The central-plant paragraph describes the equipment precisely and does not
+ *  name the building, which is still an open question with the owner. */
 export default function ServiceBoiler() {
   return (
     <ServiceTemplate
-      title="Boiler Plants & Controls"
+      title="Commercial Boiler Plant Replacement"
       subtitle="05 / Heating Systems"
-      description="Design, installation, and optimization of condensing boiler plants — integrating pumps, HX, tanks, and smart controls to maximize performance and efficiency."
+      description="Condensing boiler plants for schools, strata and commercial buildings — replaced while the building stays occupied, integrated with the controls the site already runs, and proved before we leave."
       heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png"
       highlights={[]}
       bullets={[
-        "Condensing boiler design and retrofits (IBC, Viessmann, Rheem)",
-        "VFD pumps, expansion tanks, and heat exchangers",
-        "Combustion analysis, tuning, and safety verification",
-        "DDC and BAS integration for trend and alarm control",
-        "Boiler sequencing and energy optimization upgrades",
+        'Condensing plants from single-boiler hot water duty to multi-boiler central plants',
+        'Venting, combustion air, gas supply and electrical capacity confirmed before selection',
+        'Pumping, buffer tanks, heat exchangers and variable-speed drives',
+        'DDC integrated with the building system already on site, sequences written and tested',
+        'Permits, Technical Safety BC inspections, combustion analysis and a commissioned handover',
       ]}
     >
       <ServiceSections
         sections={[
           {
-            title: 'Replacing a plant inside a building that already exists',
+            title: 'What a plant replacement includes',
             paragraphs: [
               'A boiler replacement is rarely only boilers. The new plant has to meet distribution that was sized for different equipment, often decades ago: existing mains and risers, radiation or unit ventilators at the far end of the building, a mechanical room with a door narrower than the units that are coming out. Condensing boilers also want return water cold enough to condense, which is a question about the distribution rather than about the boilers.',
-              'So the scope usually reaches past the appliances — pumps and variable-speed drives, expansion and air separation, heat exchangers where systems have to stay apart, gas supply and venting, the electrical service feeding it all, and a flush of a system carrying years of debris before anything new is commissioned. Each of those can be the item that sets the schedule.',
+              'So the scope reaches past the appliances, and any one of these items can turn out to be the thing that sets the schedule and the price.',
             ],
             list: [
-              'Load and sizing checked against the building as it is operated now, not against the plant being replaced.',
-              'Venting and combustion air routed for a condensing appliance, including condensate drainage and neutralisation.',
-              'Gas supply and metering confirmed for the new input, and the electrical service confirmed for pumps and controls.',
-              'Rigging and access planned early — how the old plant leaves the room and the new one gets in.',
-              'System cleaning and water treatment before commissioning, then combustion analysis and safety verification after it.',
+              'Survey of the existing plant, the distribution, the venting, the gas service and the electrical capacity.',
+              'Boilers selected for the return-water temperatures the building actually runs, not for catalogue efficiency.',
+              'Venting and combustion air redesigned for a condensing appliance, with condensate drainage and neutralisation, chimney liners or new stacks.',
+              'Pumping: primary/secondary or variable primary, variable-speed drives, buffer tanks and plate heat exchangers where the systems have to stay apart.',
+              'Pre-operational flushing, chemical cleaning and water treatment of the system the new plant inherits.',
+              'Domestic hot water where it belongs in the scope — indirect tanks, instantaneous heaters, or a separate plant.',
+              'DDC controls integrated with the building system already on site, with the sequences written and tested rather than assumed.',
+              'Gas piping, permits, Technical Safety BC inspections, start-up and combustion analysis.',
+              'Demolition and removal of the redundant plant, including hazardous-materials coordination.',
+              'Balancing, commissioning, operator training and an O&M manual at closeout.',
             ],
           },
           {
-            title: 'Keeping the building warm while you change what heats it',
+            title: 'Keeping the building warm while the plant changes',
             paragraphs: [
-              'Almost every plant we replace is in a building that cannot go cold. In schools that usually means the work is cut to fit the summer, with a hard date when classrooms have to be warm again. In residential buildings it means a planned shutdown with notice to residents, and often temporary heat or temporary domestic hot water while the changeover happens.',
-              'One of our current school plants is being built around single-phase site power, which changed the equipment selection rather than the schedule. Another was installed overnight so unit ventilator fans and controls could be renewed without taking classrooms out of use. These are the constraints that decide a mechanical schedule, and they belong in the conversation before a price does.',
+              'Almost every plant we replace is in a building that cannot go cold. In schools that usually means the work is cut to fit the summer, with a hard date when classrooms have to be warm again. In residential buildings it means a planned shutdown with notice to residents, and often temporary heat or temporary domestic hot water while the changeover happens. The new boilers are set and piped while the old plant still runs; the tie-in is cut over in one planned shutdown, normally overnight or across a weekend.',
+              'On one central plant we replaced three 6.5 million BTU/h atmospheric boilers with three 5 million BTU/h De Dietrich boilers on Weishaupt burners, welding new 8-inch heating mains and 6-inch branches as part of the same scope. Two residential towers and an office tower kept their heat and hot water throughout, which is the constraint that decided the sequence — not the equipment, which was the easy part of that job.',
+              'Two of our current school plants show the same thing from the other direction. One is being built around single-phase site power, which changed the equipment selection rather than the schedule. On the other, unit ventilator fans and controls were renewed overnight so classrooms stayed in use the next morning. These are the constraints that decide a mechanical schedule, and they belong in the conversation before a price does.',
+            ],
+          },
+          {
+            title: 'Why condensing boilers underperform in older buildings',
+            paragraphs: [
+              'A boiler rated at 95% is 95% efficient only when the water coming back to it is cool enough to condense the water vapour in its flue gas. On natural gas that happens below roughly 54°C — about 130°F. Above it, a condensing boiler runs like a good non-condensing boiler, in the mid-80s, and the efficiency on the quotation never arrives.',
+              'Most Metro Vancouver schools, rental towers and older strata buildings were designed around 82°C supply and 71°C return. Put a condensing boiler on that system and change nothing else, and it may never condense at all. Four things keep return water too hot, and we look for all four before sizing anything.',
+            ],
+            list: [
+              'No outdoor reset, or a curve so flat it makes the same water in October as in January. Vancouver spends most of the heating season between 3°C and 12°C, which is exactly where a reset curve pays for itself.',
+              'Three-way valves, mixing valves and open bypasses, each of which sends hot supply water straight back to the boiler.',
+              'Primary/secondary piping where boiler-side flow exceeds system flow, so the excess crosses the common pipe and returns hot. The fix is matching the flows, or variable-primary pumping under the boiler’s own control.',
+              'Emitters that cannot cope with lower water. Radiators and fin-tube sized for 82°C lose output at 60°C, and the coldest rooms in the building are the ones that decide how far the supply temperature can come down. This is the real limit, and it is why we check those rooms before promising any saving.',
+            ],
+          },
+          {
+            title: 'What we log before we size a new plant',
+            paragraphs: [
+              'The answer to all of the above is measurement, not opinion, and most of it is a week of data rather than a study.',
+            ],
+            list: [
+              'Supply and return temperatures logged across at least a week of heating weather, from the building system or from temporary loggers.',
+              'The room-by-room complaint history, because the coldest rooms set the lowest supply temperature the building can actually run.',
+              'Control valve types through the building, and where the bypasses are.',
+              'Pump curves against measured flow, rather than design flow on a drawing.',
+              'Where the building cannot run low-temperature water, we say so before you buy, and the efficiency figures we give you reflect that. Fixing the controls and the piping often costs a fraction of the boilers, and it belongs in the same project rather than the next one.',
             ],
           },
           {
             title: 'Controls are part of the plant, not an afterthought',
             paragraphs: [
-              'A new plant that the building operator cannot see is a plant that will be run badly. Boiler sequencing, outdoor reset, pump control, alarms and trends have to land in the system the site already uses, and the controls contractor has to be in the sequence discussion while the mechanical work is still being planned. Where a building has no DDC yet, that is its own scope with its own lead time.',
-              'We hand over the sequence of operation along with the equipment, and the startup, balancing and commissioning records that show the plant met it.',
+              'A new plant fails most often at the controls handoff. Boiler staging, outdoor reset, pump control, alarms and trends have to land in the system the site already uses, and the controls contractor has to be in the sequence discussion while the mechanical work is still being planned — not after the equipment is ordered. Where a building has no DDC yet, that is its own scope with its own lead time.',
+              'In practice that has meant a building-wide controls upgrade delivered alongside a new plant, with variable-speed drives running three-phase pump motors from a single-phase supply; a DDC upgrade and a verification of HVAC operation handed over with a five-boiler plant; and, on a single failed boiler, reprogramming the building management system that was already there so the replacement behaved like the rest of the building. We hand over the sequence of operation with the equipment, and the start-up, balancing and commissioning records that show the plant met it.',
+            ],
+          },
+          {
+            title: 'Equipment we install',
+            paragraphs: [
+              'Viessmann, IBC, Lochinvar, Triangle Tube, De Dietrich, Weil-McLain, A.O. Smith, Rheem, Rinnai and Navien. We are not tied to one manufacturer. Equipment is chosen for the building, and in practice that means service support in BC, turndown ratio, and whether the unit fits the venting the building already has.',
             ],
           },
         ]}
-        cases={[
-          { to: '/projects/ridgeview', label: 'Ridgeview Elementary', note: 'a six-boiler heating plant upgrade alongside a classroom ventilation conversion.' },
-          { to: '/projects/herbert-spencer', label: 'Herbert Spencer Elementary', note: 'condensing boilers, hydronic pumping and digital controls in one scope.' },
-          { to: '/projects/west-5th', label: '456 West 5th Avenue', note: 'a heating boiler replacement inside an operating public-safety facility.' },
-          { to: '/projects/glenayre', label: 'École Glenayre Elementary', note: 'a new plant and building-wide controls designed around single-phase site power.' },
-          { to: '/projects/nestor', label: 'École Nestor Elementary', note: 'a high-efficiency plant with unit ventilator fans and controls renewed overnight.' },
-          { to: '/projects/jervis', label: '945 Jervis Street', note: 'heating, domestic hot water and make-up air renewed with residents at home.' },
-          { to: '/projects/halifax-7360', label: '7360 Halifax Street', note: 'a failed boiler replaced and tied back into the building’s controls.' },
-        ]}
+      />
+
+      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-10">
+        <div className="max-w-3xl">
+          <h2 className="text-2xl md:text-3xl font-bold">Plants we have replaced</h2>
+          <p className="mt-4 text-neutral-700 leading-relaxed">
+            Every one of these has a page describing the scope, the coordination it needed and the
+            problems that came up on the way. Years are shown where the project file records one.
+          </p>
+          <p className="mt-2 text-sm text-slate-600 md:hidden">
+            The table scrolls sideways on a narrow screen.
+          </p>
+        </div>
+        <div className="mt-6 overflow-x-auto">
+          <table className="w-full min-w-[46rem] border-collapse text-left text-sm">
+            <thead>
+              <tr className="border-b border-neutral-300">
+                <th scope="col" className="py-3 pr-4 font-bold">Project</th>
+                <th scope="col" className="py-3 pr-4 font-bold">Owner</th>
+                <th scope="col" className="py-3 pr-4 font-bold">Plant</th>
+                <th scope="col" className="py-3 font-bold">When</th>
+              </tr>
+            </thead>
+            <tbody>
+              {PLANTS.map(row => (
+                <tr key={row.id} className="border-b border-neutral-200 align-top">
+                  <td className="py-3 pr-4 font-semibold">
+                    <Link
+                      to={`/projects/${row.id}`}
+                      className="text-[#315cb4] underline underline-offset-4"
+                    >
+                      {row.name}
+                    </Link>
+                  </td>
+                  <td className="py-3 pr-4 text-neutral-700">{row.owner}</td>
+                  <td className="py-3 pr-4 text-neutral-700">{row.plant}</td>
+                  <td className="py-3 text-neutral-700">{row.when}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Not a rich-result play — Google stopped showing FAQ results outside
+          government and health in 2023. Bing and the answer engines read it,
+          the questions are already on the page, and no answer here states a
+          licence number, a response time or an incentive amount. */}
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          '@id': `${canonicalURL('/services/boilers')}#faq`,
+          mainEntity: FAQ.map(item => ({
+            '@type': 'Question',
+            name: item.q,
+            acceptedAnswer: { '@type': 'Answer', text: item.a },
+          })),
+        }}
+      />
+      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-4">
+        <div className="mb-6">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+            FAQ
+          </span>
+          <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">
+            Questions owners and councils ask first
+          </h2>
+        </div>
+        <div className="divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+          {FAQ.map(item => (
+            <FaqItem key={item.q} question={item.q}>
+              {item.a}
+            </FaqItem>
+          ))}
+        </div>
+      </section>
+
+      <ServiceSections
+        sections={[]}
         reading={[
-          { to: '/blog/boiler-replacement-or-repair', label: 'Boiler replacement or repair', note: 'the information a contractor needs before answering that question.' },
-          { to: '/blog/boiler-plant-upgrade-ridgeview', label: 'What goes into a school boiler plant upgrade', note: 'the sequence from survey to handover.' },
-          { to: '/blog/controls-boiler-plant-coordination', label: 'Coordinating controls during a boiler plant upgrade', note: 'who owns which part of the sequence.' },
-          { to: '/blog/planning-heating-shutdown-occupied-building', label: 'Planning a heating shutdown in an occupied building', note: 'notice, temporary heat and the restart.' },
+          {
+            to: '/blog/condensing-boiler-efficiency-older-buildings',
+            label: 'Why your new condensing boiler isn’t condensing',
+            note: 'the return-temperature problem above, with the four fixes set out in full.',
+          },
+          {
+            to: '/blog/boiler-replacement-or-repair',
+            label: 'Boiler replacement or repair',
+            note: 'the information a contractor needs before answering that question.',
+          },
+          {
+            to: '/blog/strata-boiler-replacement-planning',
+            label: 'Replacing a strata boiler before it fails',
+            note: 'the twelve-month sequence a council works through, from the depreciation report to the vote.',
+          },
+          {
+            to: '/blog/controls-boiler-plant-coordination',
+            label: 'Coordinating controls during a boiler plant upgrade',
+            note: 'who owns which part of the sequence.',
+          },
+          {
+            to: '/blog/planning-heating-shutdown-occupied-building',
+            label: 'Planning a heating shutdown in an occupied building',
+            note: 'notice, temporary heat and the restart.',
+          },
         ]}
       />
     </ServiceTemplate>
   );
 }
+
+/* ========= data ========= */
+
+/** The plant each project page describes, in the order a reader should meet
+ *  them: the plants with a recorded year first, then the ones in progress,
+ *  then the single-boiler work. Everything except this one line per project
+ *  — the name, the owner and the year — is read from `projects.json`. */
+const PLANT_SCOPES: { id: string; plant: string }[] = [
+  { id: 'ridgeview', plant: 'Six IBC condensing boilers, new plant, 12 classrooms converted to unit ventilators' },
+  { id: 'herbert-spencer', plant: 'Five condensing boilers, nine hydronic pumps, DDC, two instantaneous hot water heaters' },
+  { id: 'garibaldi', plant: 'New plant in a new mechanical room, with unit ventilators, rooftop and make-up air units' },
+  { id: 'howe-sound', plant: 'Five gas-fired boilers, buffer tank, plate-and-frame heat exchanger, DDC' },
+  { id: 'haro', plant: 'Viessmann CA3 condensing plant, 2.5 million BTU/h, serving heating and domestic hot water' },
+  { id: 'glenayre', plant: 'New plant and building-wide DDC, with drives running three-phase pumps from single-phase power' },
+  { id: 'nestor', plant: 'Condensing boilers, pumps and variable-speed drives, unit ventilator fans renewed overnight' },
+  { id: 'west-5th', plant: 'High-efficiency boilers, pressure-reducing valve and emergency stop upgrades' },
+  { id: 'jervis', plant: 'Heating boilers and primary pumping, with domestic hot water and make-up air' },
+  { id: 'halifax-7360', plant: 'Failed boiler replaced, new venting and valves, reprogrammed into the existing BMS' },
+];
+
+type ProjectRow = { id: string; title: string; client: string; year?: string; status?: string };
+
+const PLANTS = PLANT_SCOPES.map(entry => {
+  const project = (projects as ProjectRow[]).find(item => item.id === entry.id);
+  if (!project) throw new Error(`/services/boilers lists a project that no longer exists: ${entry.id}`);
+  return {
+    id: entry.id,
+    // The project titles carry their own scope after an em dash, which the
+    // Plant column already says. The link text is the building.
+    name: project.title.split('\u2014')[0].trim(),
+    owner: project.client,
+    plant: entry.plant,
+    when: project.year ?? project.status ?? '',
+  };
+});
+
+/** Published as FAQPage structured data above as well, so an answer that
+ *  stops being true is corrected in one place. None of these states a licence
+ *  number — the licences are read from the public register and rendered on
+ *  the About page — or an incentive amount, which belongs on the incentives
+ *  page beside the date it was last checked. */
+const FAQ = [
+  {
+    q: 'How long does a commercial boiler replacement take?',
+    a: 'On site, a single-boiler domestic hot water or space-heating replacement is usually one to two weeks. A multi-boiler school plant runs six to ten weeks and is scheduled inside the summer break. Equipment lead time comes before either of those: boilers and controls are confirmed with the manufacturer before a date is agreed, because that is the part of the schedule nobody on site can recover.',
+  },
+  {
+    q: 'Can you replace the boiler without shutting off the heat?',
+    a: 'For most buildings, yes. The new plant is built alongside the old one and the cut-over happens in a single planned shutdown, normally overnight or across a weekend. Where a changeover needs longer than one shift we bring in temporary heat or a temporary hot water heater, and occupants get written notice before every interruption.',
+  },
+  {
+    q: 'Should we repair or replace?',
+    a: 'Repair if the heat exchanger is sound, parts are still available and the boiler is under about fifteen years old. Replace if you are facing a heat-exchanger failure, parts that are no longer made, repeated lockouts, or a depreciation report that already schedules it. Either way the answer should come from a written condition assessment rather than from the age on the nameplate.',
+  },
+  {
+    q: 'Do you handle the permits and the Technical Safety BC inspections?',
+    a: 'Yes. We pull the gas and boiler permits, book the inspections and register new boilers where that is required. The contractor licences the permits are pulled under are listed on our About page, read from the Technical Safety BC public register rather than from a filing cabinet.',
+  },
+  {
+    q: 'Can we get an incentive for a new boiler?',
+    a: 'Rebates for high-efficiency gas boilers change often, and incentives in British Columbia now favour electrification — heat pumps, or hybrids where a heat pump carries most of the load. Our incentives guide lists which programmes are open and which have closed, with the date it was last checked. Ask us to price both options and compare them on the same page.',
+  },
+  {
+    q: 'Do you work for strata corporations?',
+    a: 'Yes. Quotes are prepared in a form a council can take to a general meeting: options side by side, the warranty, the schedule, and what each option means for owners. The strata page sets out how that works, including the vote the Strata Property Act requires for spending from the contingency reserve fund.',
+  },
+];
