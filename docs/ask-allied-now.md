@@ -341,3 +341,58 @@ The two things the page now leads on, both from the specification:
 - **Dominion 500 Royal Avenue** — still needs a client and a building type.
 - **Hillcrest Phase 2** — the pre-2022 quote has not been read yet.
 - **Olympic Village** and **crew sizes** — no documents found for either.
+
+---
+
+## Glenayre confirmed, and three findings from the folders
+
+**Glenayre is closed** — confirmed 30 November 2026. The page stands as
+published: complete, 2026. Nothing changed.
+
+### 1. Dominion's boilers are not Viessmann
+
+You said two Viessmann 200. Two documents in that folder say otherwise, and
+they agree with each other:
+
+- The **Technical Safety BC inspection declaration**, submitted 10 February
+  2025 under permit BPV-1823619-2025, names both boilers as **LAARS NeoTherm
+  XTR, model NT2V0500NXXX1**, registration R5430.5C, with their serial
+  numbers.
+- The **manufacturer's data report** in the same folder is from Laars Heating
+  Systems with a Sermeta heat exchanger, same registration R5430.5C, 2024.
+
+A permit declaration is job-specific, so this is strong. But that folder has
+already proved it holds documents from other jobs (see finding 3), so it is
+worth one look from you rather than me simply overruling you.
+
+**Dominion is still unpublished either way**, because the page needs a client
+and a building type and neither is in the folder.
+
+That declaration did confirm something else: the BP contractor class on
+LBP0208185 is **Class A**, which is what the account listing showed and what
+now appears on `/about`.
+
+### 2. Hillcrest cannot be written from its folders — confirmed
+
+All three estimate workbooks across the pre-2022 and 2026 folders are empty
+templates, and the written quote is from another building (see below).
+`/projects/hillcrest` stays at 296 words until you can describe the Phase 2
+scope.
+
+### 3. Stray quotes are sitting in the wrong project folders
+
+Worth fixing for reasons that have nothing to do with the website.
+
+- The written quote in the **Dominion** folder is for **1896 Marine Drive,
+  Ocean Walk** — a domestic hot water upgrade.
+- The written quote in the **Hillcrest** folder is for **1406 Harwood, Julia
+  Court** — quotation Q-33846, April 2020, also domestic hot water.
+- The **Stoney Creek** folder holds a 1175 Haro quote workbook, and so do
+  Howe Sound's and several others.
+
+They are all called `Quote template - written.docx`, so the template is being
+copied into a new folder with the last job's content still in it. Anyone
+opening one of those folders later — a new estimator, a warranty claim, a
+building sale — reads a price and a scope for a different building. The
+website only loses a page or two over it; a wrong quote pulled out of a
+project folder in two years' time is a different kind of problem.
