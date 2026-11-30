@@ -87,53 +87,51 @@ piece of the content plan.
 
 ## D. Project facts
 
-17. **Howe Sound Secondary has no project folder.** The page publishes five
+17. **Howe Sound Secondary has no project folder.** *(Year answered: 2024. The missing documents are still the question.)* The page publishes five
     gas-fired boilers, a buffer tank and a plate-and-frame heat exchanger, and
     the only folders under that school's name are a library HVAC renovation, a
     pending tank replacement and a lost DHW job. Where are the documents, and
     what year was it finished?
-18. **Completion years** for: Howe Sound · Leigh · Miller Park · Stoney Creek ·
+18. ~~**Completion years**~~ **Answered — all seven, plus the later five.** Was: Howe Sound · Leigh · Miller Park · Stoney Creek ·
     Maple Creek · The Belgravia Stage 2 · 1755 Haro Street. The folder year is
     not evidence — 1501 Haro's work agreement is dated April 2026 and its
     folder says 2025.
-19. **Are Glenayre and Nestor finished?** Both are published as in progress.
+19. ~~**Are Glenayre and Nestor finished?**~~ **Yes, both, 2026.** Both are published as in progress.
     Glenayre's DDC submittal is dated 15 September 2026.
-20. **Is Myrtle Philip Phase 2 finished?** It is published as complete, but the
+20. ~~**Is Myrtle Philip Phase 2 finished?**~~ **Yes, 2026.** It is published as complete, but the
     folder sits under "on going" and the tender award is dated 9 June 2026.
-21. **Garibaldi Highlands — one project or three?** The folder holds
+21. ~~**Garibaldi Highlands — one project or three?**~~ **One.** The folder holds
     commissioning reports for Portree Way and for 38430 Buckley Avenue
     alongside the Garibaldi change orders.
-22. **Is École Glenayre in Port Moody?** The page still says "British
+22. ~~**Is École Glenayre in Port Moody?**~~ **Yes, and published. Audit Q11 closed.** The page still says "British
     Columbia" because nobody confirmed the town.
 23. **Hillcrest Phase 2 scope**, if the pre-2022 quote turns out not to cover
     the 2026 work. The 2026 estimate workbooks are empty templates.
 24. **Herbert Spencer phase 2**: the heat pump make and capacity.
-25. **1501 Haro Street**: what boiler went in?
+25. ~~**1501 Haro Street**: what boiler went in?~~ **Viessmann Vitocrossal 200. The page is published.**
 26. **Olympic Village**: how many parcels and suites, and what year did the
     first contract start?
 27. **Crew sizes** for the projects that do not record one.
 28. **Dominion 500 Royal Avenue**: scope and equipment. Its folder has blank
     commissioning templates and a quote for a different building.
-29. **A tenth school district.** There is a completed folder for **SD63
+29. ~~**A tenth school district.**~~ **Confirmed ours, folder lost. The site now says ten.** There is a completed folder for **SD63
     (Saanich), Saanichton Learning Centre**, and SD63 is not among the nine
     districts the site publishes. Is the list out of date, or was that project
     under someone else's contract?
-30. **Which projects to write up next?** Roughly eighteen completed projects
+30. ~~**Which projects to write up next?**~~ **Answered: all of them where there is information.** Roughly eighteen completed projects
     have no page, including four SD48 jobs, Lougheed Village, 2264 Birch
     Street, Belgravia's other stages and a dozen apartment buildings.
 
 ## E. Outside the site
 
-31. The **Google Business Profile** URL and the **LinkedIn company** URL. Both
-    are referenced in the site's structured data and left empty rather than
-    guessed.
+31. The **Google Business Profile** URL and the **LinkedIn company** URL. "Add"
+    was the answer, but no addresses came with it — paste the two links.
 
 ## F. Time-sensitive
 
-32. Licence **LBP0208185 expires 14 December 2026**. You have said it is
-    renewed; the public register still showed the old term on 29 November.
-    Nothing needs doing until it posts — the page drops the licence by itself
-    if it does not.
+32. ~~Licence **LBP0208185**~~ **Settled.** Renewed under a new licence; the
+    warning is off and the page keeps the licence. Only the new licence
+    number is still wanted, once, so the register entry can be read.
 
 ---
 
@@ -178,13 +176,9 @@ documents already in the folders without any reply:
 - **d. The certificates themselves** — 2026 insurance, WorkSafeBC clearance,
   Surrey and North Vancouver licences. These still gate the prequalification
   pack PDF.
-- **e. Completion years.** "2023" was given after Howe Sound's 2024, and it
-  cannot be applied to the rest, because the documents disagree with it:
-  Leigh and Miller Park are Phase 1 specifications dated September 2020,
-  Stoney Creek is filed under 2024, Maple Creek under 2025, and The
-  Belgravia's booster commissioning report is dated 16 December 2024. Which
-  of those is 2023 — or is 2023 the year for a different project in the list?
-  Those pages carry no year until this is settled.
+- ~~**e. Completion years.**~~ **Settled** — 2023 across the list, 2024 for
+  Howe Sound, 2026 for the last six. The plant table has no blank cells.
+
 - **f. The new licence number** for the boiler, pressure vessel and
   refrigeration licence, so the register entry can be read once and the term
   on file replaced. Not a nag — one number, once.
