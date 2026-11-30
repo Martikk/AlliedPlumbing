@@ -425,3 +425,52 @@ number, the registration, the serials or the strata plan.
 
 **Still unwritten, and now a short list:** Hillcrest Phase 2 scope, Olympic
 Village, crew sizes, and roughly seventeen other completed projects.
+
+---
+
+## "Where there is no data, write roughly what a project like this takes"
+
+Done, in the one form that does not make the site less trustworthy than it is
+now. The distinction matters enough to write down, because it will come up
+again.
+
+**What was published.**
+
+- **Typical crew sizes**, on `/services/boilers`, as a new section. Six to ten
+  Allied people at peak on a school plant replacement with ventilation work,
+  with fifteen to twenty subtrade alongside; three or four plus one or two
+  subtrade on a single apartment plant. These are drawn from the three
+  projects that actually record a crew — Garibaldi, Ridgeview and 1755 Haro —
+  and the page says so. The useful part is the ratio: on a school the
+  mechanical crew is outnumbered two or three to one, which is why
+  coordination rather than pipefitting sets the date the heat comes back.
+- **The Olympic Village in context**, on `/strata`. About 1,100 homes in
+  Southeast False Creek, served by the False Creek Neighbourhood Energy
+  Utility — owned and run by the City since 2010, recovering waste heat from
+  sewage, now extending into Mount Pleasant, the False Creek Flats and
+  Northeast False Creek. The paragraph explains what that means for a council:
+  no boiler plant to replace, a heat exchanger and a transfer station instead,
+  and a line between what the utility owns and what the strata owns that
+  decides who pays when something on it fails. All public City of Vancouver
+  facts.
+
+**What was not, and will not be without your word.**
+
+Per-project numbers on the twenty-four projects that have no record of one.
+Writing "crew of six" into Maple Creek's page because six is typical would
+make that page say something about that job that nobody knows to be true —
+and these are pages a bidders list reads. A test now holds that line: the
+three projects with a recorded crew keep it, and no page prints one without a
+record.
+
+The same applies to anything else of this kind. A typical figure stated as
+typical is useful and honest. The same figure stamped onto a named project
+becomes a claim about that project, and a procurement officer who catches one
+invented number stops believing the other ninety.
+
+If you want the real crew sizes for specific jobs, they are a line each and
+they go straight in.
+
+**Still open and genuinely blocked:** Hillcrest Phase 2 scope, how many
+Olympic Village parcels and suites Allied actually holds and since when, and
+roughly seventeen completed projects without a page.

@@ -939,3 +939,54 @@ test('the Dominion publishes the documented make and none of the identifiers', (
     'the page says plainly that it is not diagnosing this building',
   );
 });
+
+/** Crew sizes are published as typical ranges on the service page, drawn from
+ *  the three projects that record one, and are never stamped onto the
+ *  twenty-four projects that do not.
+ *
+ *  This is the line between a useful general figure and a fabricated project
+ *  fact. "A school plant replacement takes six to ten of our people" is true
+ *  and helpful; writing that number into a project page that has no record of
+ *  it would be inventing the project's history. */
+test('crew figures are typical on the service page and absent where unrecorded', () => {
+  const boilers = readFileSync('dist/services/boilers/index.html', 'utf8');
+  assert.ok(boilers.includes('six to ten of our people'), 'the typical school figure is published');
+  assert.ok(
+    boilers.includes('our own crew figures from our own project records, not an industry average'),
+    'the page says where the figures come from',
+  );
+  // The three with a record keep it; nobody else gains one.
+  const recorded = projects.filter(project => project.crew);
+  assert.deepEqual(
+    recorded.map(project => project.id).sort(),
+    ['garibaldi', 'haro', 'ridgeview'],
+    'only the projects that recorded a crew carry one',
+  );
+  for (const project of projects) {
+    if (project.crew) continue;
+    const html = readFileSync(`dist/projects/${project.id}/index.html`, 'utf8');
+    assert.ok(
+      !/Allied, \d+[–-]\d+ subtrade/.test(html),
+      `${project.id} has no crew on record and must not print one`,
+    );
+  }
+});
+
+/** The Olympic Village paragraph on /strata states public facts about the
+ *  neighbourhood and the City's utility, and makes no claim about how much of
+ *  it Allied maintains. The parcel and suite counts for Allied's own scope are
+ *  still unconfirmed and still absent. */
+test('the district-energy passage states public facts and claims no scope', () => {
+  const strata = readFileSync('dist/strata/index.html', 'utf8').replace(/&rsquo;/g, "'");
+  assert.ok(strata.includes('False Creek Neighbourhood Energy Utility'));
+  assert.ok(strata.includes('1,100 homes'), 'the neighbourhood size is public and stated');
+  assert.ok(
+    /a building on district\s+energy has no boiler plant to replace/.test(strata.replace(/\s+/g, ' ')),
+    'the passage explains what district energy means for a council',
+  );
+  // No claim about how many parcels or suites Allied holds.
+  assert.ok(
+    !/we (?:hold|maintain)[^.]{0,60}(?:\d+ parcels|\d+ suites|1,100)/i.test(strata),
+    'the size of Allied’s own scope there is still unconfirmed and unstated',
+  );
+});

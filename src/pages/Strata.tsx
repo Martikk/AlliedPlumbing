@@ -143,6 +143,20 @@ export default function Strata() {
             century: six systems a technician has to understand before the first visit is worth
             anything.
           </p>
+          <p className="mt-4 text-neutral-700 leading-relaxed">
+            Some context for a council reading that and wondering whether it applies to them. The
+            Olympic Village is about 1,100 homes in Southeast False Creek, and the system those
+            energy transfer stations connect to is the False Creek Neighbourhood Energy Utility,
+            owned and run by the City of Vancouver since 2010. It recovers waste heat from sewage
+            and distributes it as space heating and hot water, and the City is extending it into
+            Mount Pleasant, the False Creek Flats and Northeast False Creek. If your building is in
+            one of those areas, this stops being somebody else&rsquo;s story: a building on district
+            energy has no boiler plant to replace, and what it has instead is a heat exchanger, a
+            transfer station and a metering arrangement with a utility &mdash; a different capital
+            plan and a different maintenance programme, with a clear line between what the utility
+            owns and what the strata owns. Knowing where that line sits is the first thing to
+            establish, because it decides who pays when something on it fails.
+          </p>
           <p className="mt-4 text-sm text-slate-600">
             Those two are described rather than linked because they have no project page yet. The
             equipment above is on record; the building owner, the dates and the number of parcels

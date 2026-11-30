@@ -112,6 +112,15 @@ export default function ServiceBoiler() {
             ],
           },
           {
+            title: 'How many people a plant replacement actually takes',
+            paragraphs: [
+              'A question nobody asks until the first site meeting, and one that decides more of the schedule than the equipment does. These are our own crew figures from our own project records, not an industry average, and they cover the peak of the work rather than the whole duration.',
+              'On a school plant replacement with ventilation work attached, six to ten of our people are on site at peak, with fifteen to twenty subtrade alongside them. On a single condensing plant in an apartment building, it is three or four of ours and one or two subtrade. A plant with no ventilation scope and no asbestos sits nearer the second figure whatever the building is.',
+              'The ratio is the part worth noticing. On a school, the mechanical crew is outnumbered two or three to one by the trades that follow it — sheet metal, electrical, controls, insulation, seismic, roofing, balancing. That is why coordination rather than pipefitting sets the date a school gets its heat back, and why we would rather argue about the sequence in the scope meeting than discover it in August.',
+              'Where a project is remote the arithmetic changes again: the crew has to be housed, deliveries are planned rather than ordered, and the schedule carries its own contingency instead of borrowing from the next day.',
+            ],
+          },
+          {
             title: 'Equipment we install',
             paragraphs: [
               'Viessmann, IBC, Lochinvar, Triangle Tube, De Dietrich, Weil-McLain, A.O. Smith, Rheem, Rinnai and Navien. We are not tied to one manufacturer. Equipment is chosen for the building, and in practice that means service support in BC, turndown ratio, and whether the unit fits the venting the building already has.',
