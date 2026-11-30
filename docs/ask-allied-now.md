@@ -10,16 +10,52 @@ evidence.
 
 ---
 
+---
+
+## Answered 30 November 2026 — and already on the site
+
+| # | Answer | Where it went |
+|---|---|---|
+| 1 | **One boiler plant every two months.** Published as a derived figure: six a year over ten years, floored to sixty, on `/services/boilers` and `/rfp`. The plan's unevidenced "[50+] boiler plants" is now evidenced. | `boilerPlantsReplaced()` |
+| 3 | **Member of all three** — MCABC, BOMA BC and CCI BC. On `/about` with a line on why each one matters to a different reader, and as a row on `/rfp`. | `associations()` |
+| 7 | **The 2026 insurance certificate exists.** | noted; the document is still wanted |
+| 8 | **WorkSafeBC clearance letter is held.** Registration was unstated on the site until now because nothing evidenced it. Published on `/about` and in the `/rfp` safety row, as a letter sent on request rather than as a standing — a clearance letter is point-in-time. | `workSafeBCClearance()` |
+| 10 | **Municipal licences: Burnaby, Whistler, West Vancouver, plus Surrey and the City of North Vancouver.** Six now on `/rfp`, read from the data. | `municipalLicences()` |
+
+Item 2 (head count) was skipped.
+
+### Four short follow-ups from those answers
+
+- **a. "One boiler every two months" — plants or appliances?** The question
+  asked about plants and the page now says plants, which gives sixty in ten
+  years. If the answer meant individual boilers, the true number of plants is
+  four to six times lower. One word settles it, and it is on a page a bidders
+  list reads.
+- **b. Which Liam, and what address?** Liam is named as the estimating contact
+  for bidders lists. The project documents carry two Liams. A full name and
+  the email address to publish would let `/rfp` name a person instead of a
+  generic inbox.
+- **c. Nick on the maintenance terms.** Item 6 — response target per
+  programme level, after-hours rate, notice period, invoicing schedule and
+  the pre-approval threshold — went to Nick. Those five numbers are the last
+  thing `/services/maintenance` is missing.
+- **d. The certificates themselves.** The 2026 insurance certificate, the
+  WorkSafeBC clearance letter and copies of the Surrey and North Vancouver
+  licences. Surrey and North Vancouver are published as city names with no
+  licence category, because no copy is on file to quote one from. These also
+  still gate the prequalification pack PDF.
+
+---
+
 ## A. Five minutes each, and the largest effect
 
-1. How many boiler plants have you replaced in the last ten years?
-2. Total head count, split between field and office, and how many apprentices
-   are registered with SkilledTradesBC.
-3. Membership of MCABC, BOMA BC or CCI BC — or none of them.
+1. ~~How many boiler plants have you replaced in the last ten years?~~ **Answered.**
+2. ~~Total head count, split between field and office.~~ **Skipped by Allied.**
+3. ~~Membership of MCABC, BOMA BC or CCI BC.~~ **Answered: all three.**
 4. Which inbox should receive which kind of enquiry? All three currently go to
    one address.
-5. Who is the estimating contact for bidders lists?
-6. Maintenance contract terms: the response target for each programme level,
+5. Who is the estimating contact for bidders lists? **Answered: Liam — which Liam, and what address? See follow-up b.**
+6. **Went to Nick.** Maintenance contract terms: the response target for each programme level,
    the after-hours rate, the notice period, the invoicing schedule, and the
    pre-approval threshold below which a small fix does not wait for a
    signature.
@@ -29,12 +65,10 @@ evidence.
 These also unblock the prequalification pack PDF, which is the last unbuilt
 piece of the content plan.
 
-7. The **2026 certificate of insurance**. The $5M limit is published from the
-   2025 certificate on your word that cover is continuous.
-8. A **WorkSafeBC clearance letter**. The site says nothing about WorkSafeBC
-   registration because nothing evidences it.
+7. The **2026 certificate of insurance**. Confirmed to exist; the document itself is still wanted.
+8. ~~A **WorkSafeBC clearance letter**.~~ **Confirmed held, and now published.** The letter itself is still wanted.
 9. A **surety letter** with the bonding limits.
-10. The **2026 municipal licences** for Burnaby, Whistler and West Vancouver.
+10. ~~The **2026 municipal licences** for Burnaby, Whistler and West Vancouver.~~ **Answered, plus Surrey and the City of North Vancouver.** Copies still wanted for the two new ones.
 11. The **COR certificate** itself.
 
 ## C. Permission

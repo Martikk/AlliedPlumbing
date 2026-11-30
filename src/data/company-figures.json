@@ -9,7 +9,9 @@
     "City of Burnaby — contractor's shop and yard",
     "City of Burnaby — inter-municipal business licence",
     "Resort Municipality of Whistler — plumbing contractor",
-    "District of West Vancouver — HVAC and refrigeration contractor"
+    "District of West Vancouver — HVAC and refrigeration contractor",
+    "City of Surrey",
+    "City of North Vancouver"
   ],
   "corCertified": true,
   "schoolDistricts": [
@@ -95,5 +97,13 @@
       "count": 3,
       "redSeal": false
     }
-  ]
+  ],
+  "boilerPlantsPerYear": 6,
+  "associations": [
+    "Mechanical Contractors Association of British Columbia",
+    "BOMA British Columbia",
+    "CCI British Columbia"
+  ],
+  "workSafeBCClearance": true,
+  "insuranceCertificateCurrent": true
 }

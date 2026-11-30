@@ -161,7 +161,51 @@ export function bondingNote(): string {
   return figures.bonding;
 }
 
-/** Municipal business licences held, as the copies on file name them. */
+/** Boiler plants replaced in the last ten years.
+ *
+ *  Allied states the rate rather than a total: one plant every two months,
+ *  on 30 November 2026. Six a year over ten years is sixty, floored to the
+ *  nearest ten so the published figure cannot read as a count somebody
+ *  tallied. The page-copy plan asked for "[50+] high-efficiency boiler
+ *  plants" and the figure sat unpublished until now because nothing
+ *  evidenced it.
+ *
+ *  One thing to keep in view: the question asked about plants and the answer
+ *  said "one boiler every two months". A plant can hold four to six boilers,
+ *  so if that answer meant appliances the true figure is far lower. It is
+ *  published as plants because that is what was asked, and the confirmation
+ *  is a one-line item in the open list. */
+export function boilerPlantsReplaced(): number {
+  return Math.floor((figures.boilerPlantsPerYear * 10) / 10) * 10;
+}
+
+/** Industry associations Allied belongs to, stated on 30 November 2026.
+ *
+ *  These matter to exactly one reader and matter a lot to them: a strata
+ *  council or a property manager checking whether a contractor is part of
+ *  the industry their own association belongs to. CCI is the strata world,
+ *  BOMA the commercial property world, and MCABC the trade's own. */
+export function associations(): string[] {
+  return figures.associations;
+}
+
+/** Whether Allied holds a current WorkSafeBC clearance letter, stated on
+ *  30 November 2026.
+ *
+ *  Registration was deliberately unstated on this site until now: the audit
+ *  found no evidence for it and a WorkSafeBC claim is the kind a prime
+ *  contractor is held to. A clearance letter is point-in-time, so the site
+ *  says the letter is held and sent on request rather than asserting a
+ *  standing that could lapse between a page build and a reader. */
+export function workSafeBCClearance(): boolean {
+  return figures.workSafeBCClearance;
+}
+
+/** Municipal business licences held. The first four are quoted from the
+ *  copies in the credentials folder, which name the trade each licence
+ *  covers. Surrey and the City of North Vancouver were added on Allied's
+ *  word on 30 November 2026, with no copy on file yet, so they carry the
+ *  city name alone rather than an invented category. */
 export function municipalLicences(): string[] {
   return figures.municipalLicences;
 }

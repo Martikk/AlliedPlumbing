@@ -647,3 +647,66 @@ test('project prose splits on blank lines and leaves single-paragraph projects a
   const role = html.match(/Allied[^<]*role and coordination<\/h2>([\s\S]*?)<\/section>/)[1];
   assert.ok(role.split('<p>').length - 1 >= 3, 'the role section renders its paragraphs');
 });
+
+/** Allied's answers of 30 November 2026, and the shape each one is published
+ *  in. Every figure here is derived from `company-figures.json` rather than
+ *  typed into a page, so withdrawing an answer withdraws the claim.
+ *
+ *  The boiler-plant figure is a rate turned into a count: one plant every two
+ *  months, which is six a year, which is sixty over ten years, floored to the
+ *  nearest ten so it cannot read as a tally somebody kept. The page-copy plan
+ *  asked for "[50+]" and it sat unpublished for a week because nothing
+ *  evidenced it. */
+test('the answers of 30 November are published as derived figures, not typed ones', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  // The licence strings carry an em dash and an apostrophe, which the build
+  // escapes, so these are compared against decoded text rather than raw HTML.
+  const decode = path =>
+    readFileSync(path, 'utf8')
+      .replace(/&#x27;|&#39;|&apos;/g, "'")
+      .replace(/&quot;/g, '"')
+      .replace(/&amp;/g, '&')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>');
+  const rfp = decode('dist/rfp/index.html');
+  const about = decode('dist/about/index.html');
+  const boilers = decode('dist/services/boilers/index.html');
+
+  const plants = Math.floor((figures.boilerPlantsPerYear * 10) / 10) * 10;
+  assert.equal(plants, 60, 'six a year over ten years');
+  assert.ok(rfp.includes(`About ${plants} boiler plants in the last ten years`));
+  // React splits an interpolated number out of its sentence, so the rendered
+  // text carries markers around it. Match the number, not the whole phrase.
+  assert.ok(new RegExp(`replaced about[^0-9]{0,40}${plants}`).test(boilers));
+
+  for (const association of figures.associations) {
+    assert.ok(rfp.includes(association), `${association} must be on /rfp`);
+    assert.ok(about.includes(association), `${association} must be on /about`);
+  }
+
+  assert.equal(figures.workSafeBCClearance, true);
+  assert.ok(rfp.includes('WorkSafeBC clearance letter is held'));
+  assert.ok(
+    about.includes('registered with WorkSafeBC'),
+    'registration was unstated until Allied confirmed it',
+  );
+  // A clearance letter is point-in-time, so neither page may claim a standing.
+  assert.ok(
+    !/in good standing with WorkSafeBC/i.test(rfp + about),
+    'a clearance letter is not a standing, and must not be published as one',
+  );
+
+  // Six municipal licences now, and the page reads all of them from the data.
+  assert.equal(figures.municipalLicences.length, 6);
+  for (const licence of figures.municipalLicences) {
+    assert.ok(rfp.includes(licence), `${licence} must be listed on /rfp`);
+  }
+  // Surrey and North Vancouver were added on Allied's word with no copy on
+  // file, so they carry a city name and no invented licence category.
+  for (const city of ['City of Surrey', 'City of North Vancouver']) {
+    assert.ok(
+      figures.municipalLicences.includes(city),
+      `${city} is stated without a category until a copy is on file`,
+    );
+  }
+});

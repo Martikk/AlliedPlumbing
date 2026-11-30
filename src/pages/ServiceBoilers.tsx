@@ -6,6 +6,7 @@ import JsonLd from '../components/JsonLd';
 import { Link } from '../lib/navigation';
 import { canonicalURL } from '../lib/site-url';
 import projects from '../data/projects.json';
+import { boilerPlantsReplaced } from '../lib/evidence';
 
 /** Section 4 of the November 2026 page-copy plan: the page with the most
  *  evidence behind it — ten project pages describe a plant Allied replaced —
@@ -17,9 +18,11 @@ import projects from '../data/projects.json';
  *  where the project file has none; an invented year on the page a bidders
  *  list reads is worse than an empty cell.
  *
- *  Three of the plan's items are not published. It claimed "[50+]
- *  high-efficiency boiler plants" and "[5 MMBtu] central plants" as figures
- *  to confirm, and neither is evidenced in the repo or answered yet. And it
+ *  The plan's "[50+] high-efficiency boiler plants" is now published, and
+ *  derived rather than typed: Allied states a rate of one plant every two
+ *  months, so `boilerPlantsReplaced` works that out over ten years and
+ *  floors it to the nearest ten. "[5 MMBtu] central plants" is still
+ *  unevidenced and stays out. And it
  *  The controls manufacturers it listed, and its pneumatic-to-DDC
  *  conversion at Capilano University's Alder Building, were both confirmed
  *  on 29 November 2026 — the second from Allied's own project folder, which
@@ -121,8 +124,10 @@ export default function ServiceBoiler() {
         <div className="max-w-3xl">
           <h2 className="text-2xl md:text-3xl font-bold">Plants we have replaced</h2>
           <p className="mt-4 text-neutral-700 leading-relaxed">
-            Every one of these has a page describing the scope, the coordination it needed and the
-            problems that came up on the way. Years are shown where the project file records one.
+            We have replaced about {boilerPlantsReplaced()} boiler plants in the last ten years —
+            roughly one every two months. These are the ones with a page: each describes the scope,
+            the coordination it needed and the problems that came up on the way. Years are shown
+            where the project file records one.
           </p>
           <p className="mt-2 text-sm text-slate-600 md:hidden">
             The table scrolls sideways on a narrow screen.
