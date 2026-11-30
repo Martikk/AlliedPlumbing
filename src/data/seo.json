@@ -306,5 +306,9 @@
   "/projects/dominion": {
     "title": "The Dominion Boiler Replacement, New Westminster",
     "description": "Two Laars NeoTherm XTR condensing boilers replacing the plant in a 118-home strata building from 2014. New Westminster, BC, 2025."
+  },
+  "/projects/sd48-office": {
+    "title": "Sea to Sky District Office RTU Replacement",
+    "description": "Five rooftop units replaced at the district’s head office, one on a new roofed-in curb, with the district’s own electricians. Squamish, BC."
   }
 }

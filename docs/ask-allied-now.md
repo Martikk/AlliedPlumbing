@@ -474,3 +474,39 @@ they go straight in.
 **Still open and genuinely blocked:** Hillcrest Phase 2 scope, how many
 Olympic Village parcels and suites Allied actually holds and since when, and
 roughly seventeen completed projects without a page.
+
+---
+
+## Crew sizes closed, and one more project — 30 November 2026
+
+**Typical crew figures are enough**, confirmed. The section on
+`/services/boilers` stands and no per-project numbers were invented.
+
+### Sea to Sky School District Office, `/projects/sd48-office`
+
+Written from the quote in its folder. Five rooftop units at the district's own
+head office in Squamish: four were direct replacements onto the existing
+curbs, and the fifth — an old York — needed a new curb roofed in, with the
+ductwork cut back and reconnected. New Allied Air units, gas reconnected,
+crane, Technical Safety BC permits, start-up and commissioning.
+
+The page makes two points worth having on the site. One mismatched curb out of
+five turns a straight swap into a roofing and sheet-metal scope, which is why
+curbs get measured before the quote. And the quote's **exclusions** — the
+district's own electricians took the electrical, and controls, framing, gas
+upgrades, new penetrations, curb remediation and air balancing were named as
+out — are what makes a quote comparable instead of a change-order argument in
+week two.
+
+Not published: the price, the work order and quote numbers, and the
+subtrades.
+
+**It carries no year.** The quote is dated April 2025 and the folder sits
+under completed projects, but after Nestor I am not treating either as a
+completion date. One word closes it.
+
+### The other three SD48 folders have nothing in them
+
+Pemberton Secondary, Squamish Elementary and the Howe Sound library hold only
+blank templates — warranty letters, attendance sheets, valve tag templates and
+an empty estimate. They cannot be written up without you.
