@@ -1055,3 +1055,32 @@ test('every trust strip figure is in the prerendered HTML, not filled in by scri
   // and the figure text sits inside it rather than being written by script.
   assert.ok(strip.includes('class="tabular-nums"'), 'digits do not change width as they climb');
 });
+
+/** The photography shot list names every project, and only real projects.
+ *
+ *  It has gone stale twice already — the October list referenced case ids
+ *  that no longer existed, and the November one covered nineteen projects
+ *  while the site had thirty-one. A shot list that misses a project is a
+ *  project that stays on a borrowed image after the photographer has been
+ *  and gone, so the check is cheap insurance. */
+test('every project has a slot in the photography shot list', () => {
+  const list = readFileSync('docs/image-shot-list-and-prompts.md', 'utf8');
+  const table = list.slice(list.indexOf('| PC1 school boiler plant'));
+  const listed = new Set(
+    table
+      .slice(0, table.indexOf('\n\n'))
+      .split('\n')
+      .flatMap(row => (row.split('|')[2] ?? '').split(','))
+      .map(part => part.trim().replace(/`/g, ''))
+      .filter(Boolean),
+  );
+  for (const project of projects) {
+    assert.ok(listed.has(project.id), `${project.id} has no photography slot`);
+  }
+  for (const id of listed) {
+    assert.ok(
+      projects.some(project => project.id === id),
+      `the shot list names ${id}, which is not a project`,
+    );
+  }
+});

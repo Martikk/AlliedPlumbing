@@ -5,14 +5,16 @@ project table still used case ids that no longer exist. Written in English
 because every prompt, alt text and caption on this page is copied verbatim
 into Midjourney or into the site.
 
-Audit item D-01. Today the site serves **about sixteen images across sixty
-pages**: seven of them carry all nineteen project covers, four are the home
-page's hero slides, three are screenshots, one is still named
+Audit item D-01. **Recounted 30 November 2026:** the site now serves eighty
+pages and thirty-one projects, and still has **eight images carrying all
+thirty-one project covers** — one of them used six times. Four more are the
+home page's hero slides, three are screenshots, one is still named
 `Gemini_Generated_Image_9on55p9on55p9on5`, and twelve articles show an SVG
 placeholder under the caption "Article photography to follow."
 
-The plan below is a complete replacement set: **43 prompts, one per slot**, at
-the aspect ratio the code actually renders.
+The plan below is a complete replacement set: **45 prompts, one per slot**, at
+the aspect ratio the code actually renders. Two of them (PC9, PC10) were added
+on 30 November for work the original list did not anticipate.
 
 ---
 
@@ -201,24 +203,40 @@ These sit under four claims, so the frame should show the claim happening.
 **P8 — Call-to-action band** `--ar 16:9` · `src/components/CallToAction.tsx`
 > dusk exterior of a low-rise institutional building, warm light in the ground-floor windows, rooftop mechanical equipment in silhouette against a deep blue-grey sky, wet parking lot reflecting the light, bare maple branches at the edge of frame, no people, dark and even so white type reads over it
 
-### 3.5 Project covers — eight subjects for nineteen cases
+### 3.5 Project covers — ten subjects for thirty-one cases
 
 `--ar 5:4` · `src/data/projects.json` → `cover`
 
-Today seven images cover nineteen projects, and the pairings are arbitrary: a
-Burnaby residential boiler replacement and a Whistler school share a frame.
-Eight subjects, assigned by the work the case actually describes:
+**Updated 30 November 2026.** The site has grown from nineteen projects to
+thirty-one, and the image problem has grown with it: **eight images now cover
+thirty-one projects**, one of them repeated six times. On `/projects` that is
+thirty-one cards showing eight pictures, which tells a visitor plainly that
+there are no photographs of the work.
+
+Two subjects are added below for work the original eight did not anticipate:
+a repipe and a stainless well-water distribution. Every project on the site is
+assigned.
 
 | Prompt | Projects |
 |---|---|
-| PC1 school boiler plant | `glenayre`, `herbert-spencer`, `nestor`, `ridgeview` |
-| PC2 residential building boiler room | `west-5th`, `jervis`, `halifax-7360` |
-| PC3 air-source heat pump array | `herbert-spencer-ashp` |
+| PC1 school boiler plant | `glenayre`, `herbert-spencer`, `nestor`, `ridgeview`, `maple-creek`, `stoney-creek` |
+| PC2 residential building boiler room | `west-5th`, `jervis`, `halifax-7360`, `haro-1501`, `dominion` |
+| PC3 air-source heat pump array | `herbert-spencer-ashp`, `kumsheen` |
 | PC4 rooftop chiller | `capilano-birch`, `collingwood` |
-| PC5 school roof, new rooftop units | `crosstown`, `crosstown-phase-2`, `hillcrest`, `leigh`, `miller-park` |
+| PC5 school roof, new rooftop units | `crosstown`, `crosstown-phase-2`, `hillcrest`, `leigh`, `miller-park`, `sd48-office` |
 | PC6 classroom unit ventilator | `garibaldi`, `howe-sound` |
 | PC7 Sea to Sky school in winter | `myrtle-philip` |
-| PC8 domestic hot water plant | `haro` |
+| PC8 domestic hot water plant | `haro`, `haro-1175`, `belgravia` |
+| PC9 riser replacement in an occupied building | `chesterfield` |
+| PC10 stainless well-water distribution | `signal-hill` |
+| PC1 or its own frame | `capilano-alder`, `dunbar` |
+
+`capilano-alder` and `dunbar` both describe a boiler plant in a public
+building rather than a school, and either will sit under PC1 until someone
+photographs the real rooms. Of all thirty-one, those two and `signal-hill`
+are the ones where a real photograph would most obviously beat a generated
+one, because the thing that makes each page interesting — pneumatic controls
+converted to DDC, a tendered municipal plant, welded stainless — is visible.
 
 **PC1 — school boiler plant**
 > a school boiler room after a plant replacement, six wall-hung condensing gas boilers in two banks of three, a black steel header with isolation valves and air separator, insulated primary and secondary piping, two pumps with drive enclosures, a DDC control panel with the door closed, new concrete housekeeping pads, sealed floor, no people
@@ -243,6 +261,12 @@ Eight subjects, assigned by the work the case actually describes:
 
 **PC8 — domestic hot water plant**
 > the mechanical room of a residential high-rise, two wall-hung condensing boilers and a pair of insulated indirect domestic hot water tanks, a plate heat exchanger on a wall stand, copper recirculation piping with balancing valves, a booster pump set, pipe labels left blank, sealed concrete floor, no people
+
+**PC9 — riser replacement in an occupied building**
+> a opened service wall in the corridor of a 1970s low-rise apartment building during a domestic water repipe, new copper hot, cold and recirculation risers clamped in place beside the stubs of the old galvanised lines, a temporary dust barrier of plastic sheeting and zippered doorway, floor protection taped down, a work light on a stand, drywall cut back to the studs with the edges scored for patching, no people
+
+**PC10 — stainless well-water distribution**
+> welded stainless steel schedule 40 water mains in the service room of a rural elementary school, six-inch and four-inch lines with slip-on flanges and flanged gate valves, small threaded instrument outlets with gauges, insulated sections with aluminium jacketing, seismic swivel supports and clevis hangers from a steel deck, a pressure tank and well pump controller on the end wall, bare concrete floor, no people
 
 ### 3.6 Article headers
 
