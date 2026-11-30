@@ -31,7 +31,9 @@ export default function Incentives() {
   }).format(new Date(data.checked));
 
   return (
-    <section className="max-w-4xl mx-auto px-4 md:px-6 py-12 md:py-16">
+    <div className="page-shell py-12 md:py-16">
+      <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,48rem)_minmax(0,1fr)] lg:gap-16">
+      <section className="min-w-0">
       <JsonLd data={breadcrumbSchema([{ name: 'Incentives', path: '/incentives' }])} />
 
       <h1 className="text-4xl md:text-5xl font-extrabold">
@@ -188,5 +190,17 @@ export default function Incentives() {
         Price a heat pump option
       </Link>
     </section>
+
+      <aside className="lg:sticky lg:top-28">
+        <div className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6">
+          <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-neutral-500">Before you budget</h2>
+          <p className="mt-4 text-sm leading-relaxed text-neutral-700">Programmes open and close with their funding. Three of the ones most often cited in board papers are closed today, which is the single most expensive thing to find out late.</p>
+          <p className="mt-4 text-sm leading-relaxed text-neutral-700">We price a hybrid and a full-electric option beside a like-for-like replacement, so the decision does not rest on a programme that may close.</p>
+          <Link to="/quote?type=quote&amp;service=heat-pump-conversions" className="btn-brand mt-5 w-full justify-center">Price both options</Link>
+          <p className="mt-5 border-t border-neutral-200 pt-4 text-sm leading-relaxed text-neutral-600">Last checked {checked}. Confirm with the programme before you rely on any figure here.</p>
+        </div>
+      </aside>
+      </div>
+    </div>
   );
 }

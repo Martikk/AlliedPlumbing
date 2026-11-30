@@ -1,7 +1,8 @@
 import { Link } from '../lib/navigation';
 import Credentials from '../components/Credentials';
 import { bondingNote, corCertified, insuranceCGL, municipalLicences, redSealOnStaff } from '../lib/evidence';
-import { ADDRESS, EMAIL_QUOTE, LEGAL_NAME, PHONE, yearsInBusiness } from '../config';
+import { licensedSummary } from '../lib/credentials';
+import { ADDRESS, EMAIL_QUOTE, LEGAL_NAME, PHONE, PHONE_HREF, yearsInBusiness } from '../config';
 
 /** The page an institutional buyer lands on when they already know the name.
  *
@@ -23,7 +24,13 @@ import { ADDRESS, EMAIL_QUOTE, LEGAL_NAME, PHONE, yearsInBusiness } from '../con
  *  December 2025), and the prequalification pack PDF, which does not exist
  *  yet. What is here is what can be checked today. */
 export default function RFP() {
-  return <section className="max-w-4xl mx-auto px-4 md:px-6 py-12 md:py-16">
+  return <div className="page-shell py-12 md:py-16">
+    {/* Two pages on the site used a narrower container than the other
+        sixty-two, which is the inconsistency a wide display shows up. This
+        one takes the shell, keeps the prose at a reading measure, and puts
+        the two things a procurement reader wants within reach beside it. */}
+    <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,48rem)_minmax(0,1fr)] lg:gap-16">
+    <section className="min-w-0">
     <h1 className="text-4xl md:text-5xl font-extrabold">For procurement teams and consultants</h1>
     <p className="mt-6 text-lg leading-relaxed text-neutral-700">If you are prequalifying mechanical contractors, building a bidders list or checking a bid, this page holds what that normally takes an email to get. Send us the scope, the drawings, the site constraints and the closing date, and our estimating team will review the project. We work on school, institutional, strata and commercial mechanical work across Metro Vancouver and the Sea to Sky corridor.</p>
     <p className="mt-4 text-neutral-700 leading-relaxed">Anything not published here — insurance certificate, WorkSafeBC clearance letter, safety programme, municipal business licences, organisation chart, references — is sent with a submission or on request. Ask <a href={`mailto:${EMAIL_QUOTE}`} className="font-semibold text-red-800 underline underline-offset-4">{EMAIL_QUOTE}</a> or call {PHONE}.</p>
@@ -90,5 +97,23 @@ export default function RFP() {
 
     <Link to="/quote?type=tender" className="inline-block mt-10 rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">Send a tender or project enquiry</Link>
     <a href="tel:+16047311000" className="inline-block mt-8 ml-5 font-semibold text-red-800 underline underline-offset-4">604-731-1000</a>
-  </section>;
+  </section>
+
+    <aside className="lg:sticky lg:top-28">
+      <div className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6">
+        <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-neutral-500">Send us a package</h2>
+        <p className="mt-4 text-sm leading-relaxed text-neutral-700">Drawings, the specification, the closing date and the site constraints. We confirm receipt and tell you whether we are bidding.</p>
+        <a href={`mailto:${EMAIL_QUOTE}`} className="btn-brand mt-5 w-full justify-center">Email the estimating team</a>
+        <p className="mt-3 text-center text-sm text-neutral-600">
+          or call <a href={PHONE_HREF} className="font-semibold text-neutral-900 underline underline-offset-4">{PHONE}</a>
+        </p>
+        <dl className="mt-6 space-y-3 border-t border-neutral-200 pt-5 text-sm">
+          <div><dt className="text-neutral-600">Legal name</dt><dd className="mt-0.5 font-semibold text-neutral-900">{LEGAL_NAME}</dd></div>
+          <div><dt className="text-neutral-600">Head office</dt><dd className="mt-0.5 font-semibold text-neutral-900">{ADDRESS.street}, {ADDRESS.locality}, {ADDRESS.region} {ADDRESS.postalCode}</dd></div>
+          <div><dt className="text-neutral-600">Technical Safety BC</dt><dd className="mt-0.5 font-semibold text-neutral-900">Licensed: {licensedSummary() || 'see the register'}</dd></div>
+        </dl>
+      </div>
+    </aside>
+    </div>
+  </div>;
 }
