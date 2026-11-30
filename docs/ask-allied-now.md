@@ -349,7 +349,7 @@ The two things the page now leads on, both from the specification:
 **Glenayre is closed** — confirmed 30 November 2026. The page stands as
 published: complete, 2026. Nothing changed.
 
-### 1. Dominion's boilers are not Viessmann
+### 1. ~~Dominion's boilers are not Viessmann~~ — settled, and the page is live
 
 You said two Viessmann 200. Two documents in that folder say otherwise, and
 they agree with each other:
@@ -396,3 +396,32 @@ opening one of those folders later — a new estimator, a warranty claim, a
 building sale — reads a price and a scope for a different building. The
 website only loses a page or two over it; a wrong quote pulled out of a
 project folder in two years' time is a different kind of problem.
+
+
+---
+
+## The Dominion is published, 30 November 2026
+
+You accepted the documents over the first answer, so `/projects/dominion`
+says **two Laars NeoTherm XTR condensing boilers**. The building is The
+Dominion, 500 Royal Avenue — a six-storey, 118-home strata from 2014 in
+downtown New Westminster — published with the building named and the owner
+described as a strata corporation, the same pattern as The Belgravia.
+
+The year is **2025**, taken from the inspection declaration closing as
+"final — all work complete" in February 2025. That is a stronger source for a
+completion date than a folder or a recollection, and it is the first project
+on the site dated from one.
+
+The page leads on something a strata council should read: **a building from
+2014 replacing its boiler plant in 2025**. It does not diagnose this building
+— Allied did not install the first plant — but it sets out the four things
+that shorten a condensing boiler's life, because a new plant dropped into
+unchanged conditions has the same future. A test holds that disclaimer in
+place.
+
+Nothing from those documents reached the page except the make: not the permit
+number, the registration, the serials or the strata plan.
+
+**Still unwritten, and now a short list:** Hillcrest Phase 2 scope, Olympic
+Village, crew sizes, and roughly seventeen other completed projects.
