@@ -1,5 +1,9 @@
 # Questions for Allied
 
+> **Everything still open is collected on one page in [`ask-allied-now.md`](ask-allied-now.md).**
+> This file is the full record: what was asked, what was answered, and what each
+> answer changed on the site. Read it for history, send the other one.
+
 Written 29 November 2026, from the November page-copy plan and the audit.
 
 Every question below is blocking something that is otherwise built and ready.
@@ -681,3 +685,77 @@ systems**, not as a brand.
     `/projects/glenayre` (323), `/projects/nestor` (328) and
     `/projects/herbert-spencer` (351). Glenayre and Nestor are published as in
     progress, so they can only be deepened on scope, not on outcome.
+
+---
+
+# Questions about the six remaining project pages — 30 November 2026
+
+Before writing these out, every folder was checked. **Five of the six can be
+written from the documents already in the project folders and need nothing
+from you.** Only the list under "What only you can answer" below is actually
+blocked.
+
+## What the folders can already answer — no reply needed
+
+| Page | Now | The documents found |
+|---|---|---|
+| `/projects/herbert-spencer` | 351 words | The complete set: issued-for-tender specification and drawings (29 April 2019), addendum 01, submittals for boilers, water heaters and the low loss header, for pumps, air separator and expansion tank, and for the controls, plus the shop drawings and the district's hazardous materials assessment |
+| `/projects/nestor` | 328 words | Sealed issued-for-construction mechanical drawings, the unit ventilator fan submittals, and the change order covering the UV fans and controls |
+| `/projects/glenayre` | 323 words | The DDC submittal dated 15 September 2026, the estimate, and the operator demonstration agenda |
+| `/projects/garibaldi` | 317 words | Three change order quotations, two sets of commissioning reports, and the insulation specification |
+| `/projects/hillcrest` | 280 words | A written quote and a scope workbook in the pre-2022 folder — the 2026 Phase 2 folder's estimate workbooks are empty templates |
+
+Glenayre and Nestor are published as in progress, so they can be deepened on
+scope only, not on outcome.
+
+## What only you can answer
+
+### 1. Howe Sound Secondary has no project folder
+
+This is the real gap. `/projects/howe-sound` publishes five natural gas-fired
+boilers, hydronic pumps, a buffer tank, a plate-and-frame heat exchanger,
+condensate drains, gas piping, DDC and electrical work. There is **no folder
+for it** under `5-Projects - Complete`. What exists under that school's name
+is a library HVAC renovation (a different scope, also unwritten), a pending
+tank replacement, and a lost domestic hot water job.
+
+- Where are the documents for the boiler plant project?
+- What year was it completed?
+- Is the library HVAC renovation a separate project worth its own page?
+
+### 2. Completion years
+
+Eight published projects carry no year, and the folder year is not reliable
+evidence — 1501 Haro's work agreement is dated April 2026 while its folder
+says 2025. Please give the completion year for:
+
+Howe Sound Secondary · Leigh Elementary · Miller Park Community School ·
+Stoney Creek Community School · Maple Creek Middle School · The Belgravia
+Stage 2 · 1755 Haro Street · Glenayre and Nestor, if they are finished
+
+### 3. Two statuses to confirm
+
+- **Glenayre and Nestor** are published as "in progress". Glenayre's DDC
+  submittal is dated 15 September 2026. Are either finished?
+- **Myrtle Philip Phase 2** is published as complete but its folder sits under
+  "on going", with a tender award dated 9 June 2026. Confirmed finished?
+
+### 4. Garibaldi Highlands — one project or three?
+
+That folder holds commissioning reports for **Portree Way** and for
+**38430 Buckley Avenue** alongside the Garibaldi Highlands change orders. Are
+those the same project under its civic addresses, or separate jobs filed
+together? The page currently describes one school.
+
+### 5. Glenayre's town
+
+`/projects/glenayre` still publishes its location as "British Columbia"
+because nobody has confirmed the town. École Glenayre Elementary is in Port
+Moody — may the page say so? (This is audit Q11, still open.)
+
+### 6. Hillcrest, if the quote does not cover it
+
+The published page says three rooftop units, exhaust fans, sheet metal,
+roofing tie-ins, gas regulators, a crane lift and balancing, and mentions a
+gas heating issue found at start-up. If the pre-2022 quote turns out not to
+cover the 2026 Phase 2 work, what was in Phase 2?

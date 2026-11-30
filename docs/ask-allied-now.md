@@ -1,0 +1,119 @@
+# Questions for Allied — one page, 30 November 2026
+
+Everything still open, in one place, ordered by how much of your time it
+costs. `questions-for-allied.md` is the full record of what was asked and
+settled; this is only what is still waiting.
+
+Nothing below is a nice-to-have. Each item is blocking something on the site
+that is either unpublished, vague, or published on your word rather than on
+evidence.
+
+---
+
+## A. Five minutes each, and the largest effect
+
+1. How many boiler plants have you replaced in the last ten years?
+2. Total head count, split between field and office, and how many apprentices
+   are registered with SkilledTradesBC.
+3. Membership of MCABC, BOMA BC or CCI BC — or none of them.
+4. Which inbox should receive which kind of enquiry? All three currently go to
+   one address.
+5. Who is the estimating contact for bidders lists?
+6. Maintenance contract terms: the response target for each programme level,
+   the after-hours rate, the notice period, the invoicing schedule, and the
+   pre-approval threshold below which a small fix does not wait for a
+   signature.
+
+## B. Five documents in a folder
+
+These also unblock the prequalification pack PDF, which is the last unbuilt
+piece of the content plan.
+
+7. The **2026 certificate of insurance**. The $5M limit is published from the
+   2025 certificate on your word that cover is continuous.
+8. A **WorkSafeBC clearance letter**. The site says nothing about WorkSafeBC
+   registration because nothing evidences it.
+9. A **surety letter** with the bonding limits.
+10. The **2026 municipal licences** for Burnaby, Whistler and West Vancouver.
+11. The **COR certificate** itself.
+
+## C. Permission
+
+12. May we publish **site photographs** from the project folders? Maple Creek,
+    Stoney Creek and 1175 Haro all hold real site photography, and three pages
+    — the home page, `/services` and `/services/maintenance` — still carry
+    generated images because of it. If the districts need to approve, who
+    asks?
+13. May **Burnaby Centre** be named?
+14. May **Starlight Investments** be named on a new page? 1501 Haro Street is
+    written and unpublished because the answer for 945 Jervis and 7360 Halifax
+    was no, and this is the same owner.
+15. May the **consulting engineer** on the school projects be named?
+16. **One sentence and one photograph per project**, from owners who agree.
+
+## D. Project facts
+
+17. **Howe Sound Secondary has no project folder.** The page publishes five
+    gas-fired boilers, a buffer tank and a plate-and-frame heat exchanger, and
+    the only folders under that school's name are a library HVAC renovation, a
+    pending tank replacement and a lost DHW job. Where are the documents, and
+    what year was it finished?
+18. **Completion years** for: Howe Sound · Leigh · Miller Park · Stoney Creek ·
+    Maple Creek · The Belgravia Stage 2 · 1755 Haro Street. The folder year is
+    not evidence — 1501 Haro's work agreement is dated April 2026 and its
+    folder says 2025.
+19. **Are Glenayre and Nestor finished?** Both are published as in progress.
+    Glenayre's DDC submittal is dated 15 September 2026.
+20. **Is Myrtle Philip Phase 2 finished?** It is published as complete, but the
+    folder sits under "on going" and the tender award is dated 9 June 2026.
+21. **Garibaldi Highlands — one project or three?** The folder holds
+    commissioning reports for Portree Way and for 38430 Buckley Avenue
+    alongside the Garibaldi change orders.
+22. **Is École Glenayre in Port Moody?** The page still says "British
+    Columbia" because nobody confirmed the town.
+23. **Hillcrest Phase 2 scope**, if the pre-2022 quote turns out not to cover
+    the 2026 work. The 2026 estimate workbooks are empty templates.
+24. **Herbert Spencer phase 2**: the heat pump make and capacity.
+25. **1501 Haro Street**: what boiler went in?
+26. **Olympic Village**: how many parcels and suites, and what year did the
+    first contract start?
+27. **Crew sizes** for the projects that do not record one.
+28. **Dominion 500 Royal Avenue**: scope and equipment. Its folder has blank
+    commissioning templates and a quote for a different building.
+29. **A tenth school district.** There is a completed folder for **SD63
+    (Saanich), Saanichton Learning Centre**, and SD63 is not among the nine
+    districts the site publishes. Is the list out of date, or was that project
+    under someone else's contract?
+30. **Which projects to write up next?** Roughly eighteen completed projects
+    have no page, including four SD48 jobs, Lougheed Village, 2264 Birch
+    Street, Belgravia's other stages and a dozen apartment buildings.
+
+## E. Outside the site
+
+31. The **Google Business Profile** URL and the **LinkedIn company** URL. Both
+    are referenced in the site's structured data and left empty rather than
+    guessed.
+
+## F. Time-sensitive
+
+32. Licence **LBP0208185 expires 14 December 2026**. You have said it is
+    renewed; the public register still showed the old term on 29 November.
+    Nothing needs doing until it posts — the page drops the licence by itself
+    if it does not.
+
+---
+
+## What does not need you
+
+These six project pages are still thin, and five of them can be written from
+documents already in the folders without any reply:
+
+- `/projects/herbert-spencer` — the full tender specification, drawings,
+  addendum and three submittal sets are on file
+- `/projects/nestor` — sealed IFC drawings, fan submittals, a change order
+- `/projects/glenayre` — the DDC submittal and the estimate
+- `/projects/garibaldi` — change orders, commissioning reports, insulation
+  specification
+- `/projects/hillcrest` — a written quote and a scope workbook
+
+`/projects/howe-sound` is the exception, and it is question 17.
