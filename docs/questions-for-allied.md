@@ -1,0 +1,214 @@
+# Questions for Allied
+
+Written 29 November 2026, from the November page-copy plan and the audit.
+
+Every question below is blocking something that is otherwise built and ready.
+Nothing here is a design preference — each answer either turns on a figure the
+site currently has to leave out, or replaces a sentence that is deliberately
+vague with one that is specific.
+
+**How to answer.** Reply next to the question. A photograph of a document is
+a fine answer where one is asked for. Where the honest answer is "we don't
+know" or "don't publish that", say so — that is a real answer and the site
+will keep working without the figure. A guess is the only answer that causes
+damage, because what goes on the page becomes a claim a procurement officer
+may check.
+
+**What not to send.** No client contact names, phone numbers or emails — the
+procurement page says references are supplied with a submission, which is the
+right answer. No staff CVs or personal documents. No pricing from live
+tenders.
+
+---
+
+## 0. Time-critical
+
+**0.1 — Technical Safety BC licence LBP0208185 expires on 14 December 2026.**
+That is the licence covering boilers, pressure vessels and pressure piping,
+which is the core of the project work. The site reads the register, so on
+15 December it will simply stop showing that licence rather than making a
+false claim — but the About page, the navigation strip and the procurement
+page will all get quieter. Please confirm when it is renewed and we will
+re-read the register the same day.
+
+---
+
+## 1. Five minutes, and the largest effect
+
+These four are the figures the plan wanted in the band under the hero. The
+band is live now with what the site can count by itself: 26+ years, 19
+projects, 5 school districts, 3 current licences. Each answer below replaces
+one of those with the real number, or adds a fifth cell.
+
+**1.1 — How many high-efficiency boiler plants has Allied installed in the
+last ten years?** The plan says 50+. The site can only see the ten written
+up. A round number you are comfortable defending is enough.
+
+**1.2 — How many buildings are on a scheduled maintenance contract today?**
+The plan says 200+. This is also quoted in the Google Business Profile
+description, the About page and the maintenance page, all of which currently
+say "buildings on scheduled contracts" without a number.
+
+**1.3 — Which BC school districts has Allied worked for?** The site can prove
+five: 39 (Vancouver), 40 (New Westminster), 43 (Coquitlam), 45 (West
+Vancouver) and 48 (Sea to Sky). The plan lists nine and adds 36 (Surrey). If
+there are more, naming them is enough — we do not need a project for each.
+
+**1.4 — Staff counts, as of today.** Total employees; trade staff; Red Seal
+plumbers; Gasfitter Class A ticket holders; Gasfitter Class B ticket holders;
+cross-connection and backflow testers; refrigeration mechanics; apprentices
+registered with SkilledTradesBC. Ranges are fine ("about 30, of whom 23 are
+in the field"). This one answer fills the About page, the procurement page
+and the last trust-strip cell.
+
+---
+
+## 2. Credentials and insurance
+
+The licences are published and read from Technical Safety BC's public
+register, so those are settled. These are not.
+
+**2.1 — Is Allied COR certified?** If yes: through BCCSA, and since which
+year? If no: may the site say "a written safety programme meeting WorkSafeBC
+requirements"? Procurement pages are scored on this.
+
+**2.2 — A current WorkSafeBC clearance letter.** The site does not publish
+it; it says one is available on request. We need to know the account is in
+good standing before writing that sentence as a promise.
+
+**2.3 — A current certificate of insurance.** The one in the project folder
+is BFL Canada 25-016, $5,000,000 commercial general liability, and its policy
+period ended 22 December 2025. If the limit is still $5M, the procurement page
+can state it.
+
+**2.4 — Is Allied bondable, and to what level?** Public tenders ask. If the
+answer is "through a broker, on request", that is publishable as it stands.
+
+**2.5 — Which municipal business licences does Allied hold?** The plan lists
+Burnaby, Tri-Cities Intermunicipal and Metro West Intermunicipal. Only the
+ones actually held should appear.
+
+**2.6 — Membership of MCABC, BOMA BC or CCI BC?** The plan's footer line
+assumes one of them. If none, the line comes out and nothing is lost.
+
+---
+
+## 3. Projects — the facts a bidders list asks for
+
+Values, quotes and photographs all need the building owner's permission, not
+just Allied's. The plan includes a short permission email for that, which we
+can send on your behalf once you say which owners to approach.
+
+**3.1 — Contract values, and permission to publish them.** The plan has
+Garibaldi Highlands at just over $900,000, Ridgeview at $486,500, 1755 Haro
+Street at $220,000 and Herbert Spencer phase 1 at $150,000. For each: exact
+figure, a band such as "$400–500K", or neither.
+
+**3.2 — Completion years.** Of the nineteen projects, three carry a year —
+Garibaldi 2023, Ridgeview 2022, Herbert Spencer 2021 — and four are marked in
+progress: Crosstown phases 1 and 2, École Glenayre and École Nestor. The
+other twelve have nothing: 456 West 5th Avenue, Collingwood School, Capilano
+University Birch Building, Herbert Spencer phase 2, Hillcrest, Leigh
+Elementary, Howe Sound Secondary, Miller Park, 1755 Haro Street, Myrtle
+Philip, 945 Jervis Street and 7360 Halifax Street. The plant table on the
+boilers page shows a blank year for each of the ones it lists, and a date is
+the first thing a bidders list looks for.
+
+**3.3 — Garibaldi's year.** The site says 2023; the January 2025 prequal
+submission lists it as already complete. Which is right?
+
+**3.4 — Crew sizes.** Allied staff and subtrade staff on site, for the
+projects that do not have them yet. Three projects carry this already.
+
+**3.5 — Herbert Spencer phase 2, the heat pump upgrade.** Make and total
+capacity of the heat pumps; roughly what share of annual heating they carry;
+first-season gas reduction if SD40 will share it. And two yes/no questions:
+may we name SMcN Consulting as the mechanical engineer, and is this in fact
+SD40's first school air-source heat pump plant? The page claims neither today.
+
+**3.6 — The central plant with the three De Dietrich boilers.** The equipment
+is described on the strata page and the boilers page without naming the
+building, because we are not sure "Burnaby Centre" and the "Lougheed Village"
+folder are the same job. What is the building, and may it be named?
+
+**3.7 — Olympic Village.** How many parcels and roughly how many suites;
+which year the first maintenance contract started; and whether Allied still
+holds all of them. The strata page describes the work without any of these.
+
+**3.8 — 1501 Haro Street (Paul Plaza).** Client, what boiler went in, and
+when. This is a thirteenth project story written but held back.
+
+**3.9 — Is École Glenayre in Port Moody?** The project page still says
+"British Columbia", which is vague rather than wrong.
+
+**3.10 — One quote per project, with a name and title.** A facilities manager
+on schedule, communication or disruption. One sentence is enough, and it has
+to come from the person with their approval — the site has no testimonials at
+all rather than invented ones.
+
+**3.11 — Photographs.** Mechanical rooms, crane lifts, crews in hi-vis, the
+shop, the vans. No students or residents in frame. Every project image on the
+site today is generic; `docs/image-shot-list-and-prompts.md` lists every slot
+and what it needs.
+
+---
+
+## 4. How the business actually answers the phone
+
+**4.1 — Can Allied state an emergency response time?** The site says the line
+is answered around the clock and promises nothing about arrival. If dispatch
+can reliably meet a number in Metro Vancouver — two hours, four hours — the
+procurement page and the service thank-you page can say so. If it cannot be
+met every time, it should stay off.
+
+**4.2 — Maintenance programme terms.** The three levels are published without
+figures: response target per level, after-hours labour rate or discount,
+notice period to cancel, how often it is invoiced, and the threshold below
+which a small repair can be pre-approved. Set these to what dispatch and
+accounts can actually deliver.
+
+**4.3 — Reply time for project and maintenance enquiries.** The site promises
+one business day in several places. Confirm it still holds.
+
+---
+
+## 5. Email, domain and profiles
+
+**5.1 — Which domain is the email domain?** The site is `alliedplumbing.ca`;
+the addresses are `allied-plumbing.ca`. Both appear in print. One should win,
+and the other should redirect.
+
+**5.2 — Which address receives which enquiry?** Service, project and
+maintenance enquiries all land in one inbox today. If estimating and service
+should be split, say which address takes which.
+
+**5.3 — Who is the estimating contact for bidders lists?** The procurement
+page tells a buyer how to add Allied to a list. A named person makes it work.
+
+**5.4 — The Google Business Profile and LinkedIn URLs.** Both are referenced
+in the site's structured data and left empty rather than guessed. If the
+Business Profile is not claimed yet, that is the single highest-value
+marketing task outside this site.
+
+---
+
+## 6. Equipment and controls
+
+**6.1 — Which building automation systems has Allied integrated with?** The
+plan names Delta Controls, Automated Logic, Reliable Controls and Siemens,
+marked to confirm. The boilers page describes the controls handoff without
+naming any vendor, which is weaker than it needs to be.
+
+**6.2 — Mitsubishi, Trane or Carrier equipment installed?** The About page
+lists ten manufacturers plus Daikin. These three were in the plan with a
+question mark.
+
+---
+
+## Where the answers go
+
+Figures land in data files, not in page text, so none of this needs a
+developer twice: `src/data/projects.json` for project facts,
+`src/data/credentials.json` for licences, `src/data/team.json` for people,
+`src/config.ts` for service area and response promises. The audit's own list
+of open items, with more technical detail, is in `docs/audit/open-items.md`.
