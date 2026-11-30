@@ -9,7 +9,7 @@ import EnquiryForm from './EnquiryForm';
 export default function ContactLead() {
   return (
     <section className="contact-photo-section py-12 md:py-20">
-      <div className="contact-photo-layout mx-auto max-w-6xl grid md:grid-cols-2 gap-8 p-6 md:p-10">
+      <div className="contact-photo-layout grid w-full gap-8 p-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:p-10">
         <div className="contact-photo-copy text-white">
           <h2 className="text-3xl md:text-4xl font-extrabold">Tell us how we can help</h2>
           <p className="mt-4 max-w-md leading-relaxed">

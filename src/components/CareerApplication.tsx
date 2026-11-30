@@ -60,11 +60,19 @@ export default function CareerApplication() {
      for. */
   if (APPS_SCRIPT_URL) {
     return <section ref={section} id="apply" className="page-shell pb-16 md:pb-24 scroll-mt-6">
-      <div className="max-w-2xl">
-        <h2 className="text-2xl md:text-3xl font-bold">What happens after you apply?</h2>
-        <p className="mt-3 leading-relaxed text-neutral-700">Share your experience, qualifications, availability and the kind of work you’re interested in. Your application goes to the hiring team, and if there is a suitable opening they will call you to talk about the role. No cover letter needed — a link to your resume is enough.</p>
+      {/* A form is read down one column, so it gets a column rather than
+          the whole page: fourteen-hundred-pixel inputs read as a page, not
+          as something to fill in. The explainer takes the room left over
+          and stays beside the form while it is being filled. */}
+      <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-14">
+        <div className="min-w-0"><EmbeddedEnquiry type="careers" role={role} /></div>
+        <aside className="lg:sticky lg:top-28">
+          <h2 className="text-2xl font-bold">What happens after you apply?</h2>
+          <p className="mt-3 leading-relaxed text-neutral-700">Your application goes to the hiring team. If there is a suitable opening they will call you to talk about the role, the site and the terms.</p>
+          <p className="mt-4 leading-relaxed text-neutral-700">No cover letter needed. Tell us your trade, your ticket or apprenticeship level, where you can work and when you are free — a link to your resume covers the rest.</p>
+          <p className="mt-4 text-sm leading-relaxed text-neutral-600">Prefer email? Send your resume to <a href="mailto:careers@allied-plumbing.ca" className="font-semibold underline underline-offset-4">careers@allied-plumbing.ca</a>.</p>
+        </aside>
       </div>
-      <div className="mt-8"><EmbeddedEnquiry type="careers" role={role} /></div>
     </section>;
   }
 

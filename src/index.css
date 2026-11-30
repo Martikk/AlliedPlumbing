@@ -199,6 +199,31 @@ body { margin: 0; }
    one stops being a container and just fills its parent. */
 .page-shell .page-shell { max-width: none; padding-inline: 0; }
 
+/* ===================================================================
+   The enquiry form measures itself
+   ===================================================================
+   The form pairs short fields with `sm:grid-cols-2`, which is a window
+   breakpoint — and the form is not the window. In the 520px column it
+   gets beside the photograph on /contact, the window is 1680 and the
+   breakpoint says "wide", but the column is narrower than a phone, so
+   every pair stacked and the form ran 1144px tall on a 950px screen.
+
+   A container query asks the column instead. Baymard's finding is that
+   a single column is easier to complete and to review, with two or
+   three short inputs on a line where they belong to the same entity —
+   which is exactly what this does once it can tell how much room it
+   actually has. */
+.enquiry-form { container-type: inline-size; }
+.enquiry-pair { display: grid; gap: 1.25rem; }
+.enquiry-choices { display: grid; gap: .5rem; }
+@container (min-width: 27rem) {
+  .enquiry-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .enquiry-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (min-width: 35rem) {
+  .enquiry-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 /* Press feedback. Every button and every call to action on the site had a
    hover state and nothing at all on press, which reads as a dead control on
    a phone, where there is no hover to begin with. 0.97 and 160ms is enough

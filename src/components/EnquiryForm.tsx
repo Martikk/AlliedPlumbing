@@ -221,7 +221,7 @@ export default function EnquiryForm({
       aria-busy={sending}
       aria-labelledby={id('title')}
       data-cta-anchor
-      className={`${
+      className={`enquiry-form ${
         chrome
           ? 'rounded-[var(--radius-lg)] border border-[var(--line)] bg-[var(--surface)] p-5 md:p-7'
           : ''
@@ -291,7 +291,7 @@ export default function EnquiryForm({
           <legend className="font-semibold text-[var(--ink)]">
             What do you need? <span className="text-[var(--brand-ink)]">*</span>
           </legend>
-          <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="enquiry-choices mt-3">
             {ENQUIRY_TYPES.map(option => (
               <label
                 key={option.value}
@@ -334,7 +334,7 @@ export default function EnquiryForm({
           )}
         </fieldset>
 
-        <div className="grid gap-6 sm:grid-cols-2">
+        <div className="enquiry-pair">
           <Field id={id('name')} label="Name" required error={errors.name}>
             <input
               id={id('name')}
@@ -549,7 +549,7 @@ export default function EnquiryForm({
 
         <Field
           id={id('message')}
-          label="What do you need?"
+          label="Describe the work"
           required
           error={errors.message}
           hint="Equipment and location, access and shutdown restrictions, and the schedule you are working to."
