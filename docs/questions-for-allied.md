@@ -124,6 +124,31 @@ dispatch can meet a number every time rather than most times. If it can,
 say "on site within N hours in Metro Vancouver" and the procurement page
 will carry it.
 
+### Tickets counted, 30 November 2026 — question 1.4 is closed
+
+| Certificate | Held across the crews |
+|---|---|
+| Red Seal Plumber | 15 |
+| Red Seal Refrigeration and Air Conditioning Mechanic | 5 |
+| Red Seal Sprinkler Fitter | 1 |
+| Gasfitter Class A | 3 |
+| Gasfitter Class B | 10 |
+| Backflow assembly tester | 5 |
+| Refrigerant handling (ODS) | 3 |
+
+Twenty-one Red Seal tickets in all. The site says **tickets**, never people:
+one technician can hold a plumber ticket, a Gasfitter B and a backflow
+certificate, and the sum would overstate the crew by a wide margin. The
+company-level gas and refrigeration contractor licences are published
+already, read from the Technical Safety BC register.
+
+Published in three places: the trust strip (21 Red Seal tickets), the About
+page (the full table with the caveat), and the procurement page's Trade
+certificates row, which is the form a prequalification pack asks for.
+
+What is still missing on people: the total head count split into field and
+office, and how many apprentices are registered with SkilledTradesBC.
+
 ### The tickets that exist in BC, so 1.4 can be answered
 
 Count the people, not the certificates — someone may hold three.

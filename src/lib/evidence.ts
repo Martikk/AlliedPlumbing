@@ -83,13 +83,31 @@ export function figuresStatedOn(): string {
   return figures.statedOn;
 }
 
-/** Red Seal journeypersons on staff, as Allied states it. The plan asked for
- *  "[10+] Red Seal plumbers and gasfitters"; gasfitter is a provincial
- *  certificate rather than a Red Seal trade, so the figure is published as
- *  Red Seal tradespeople and the gasfitter classes stay on `/team`, against
- *  the people who hold them. */
-export function redSealOnStaff(): number {
-  return figures.redSealOnStaff;
+export type Ticket = { name: string; count: number; redSeal: boolean };
+
+/** The trade certificates held across Allied's crews, counted by Allied on
+ *  30 November 2026.
+ *
+ *  These are tickets, not people, and the site must never add them up into
+ *  a head count: one technician can hold a Red Seal plumber ticket, a
+ *  Gasfitter Class B and a backflow tester certificate, and in this trade
+ *  many do. Every figure below is therefore labelled as a ticket.
+ *
+ *  Gasfitter is not a Red Seal trade in British Columbia — it is a Technical
+ *  Safety BC certificate of qualification, and the class is what decides
+ *  what a person may legally work on. So the two kinds are counted
+ *  separately rather than summed, which is also why the page-copy plan's
+ *  "Red Seal plumbers and gasfitters" could not be a single number. */
+export function tickets(): Ticket[] {
+  return figures.tickets as Ticket[];
+}
+
+/** Red Seal tickets across the crews: plumbing, refrigeration and sprinkler
+ *  fitting. */
+export function redSealTickets(): number {
+  return tickets()
+    .filter(ticket => ticket.redSeal)
+    .reduce((total, ticket) => total + ticket.count, 0);
 }
 
 /** Whether Allied holds a Certificate of Recognition. Stated by Allied on

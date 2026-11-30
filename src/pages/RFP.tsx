@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import Credentials from '../components/Credentials';
-import { bondingNote, corCertified, insuranceCGL, municipalLicences, redSealOnStaff } from '../lib/evidence';
+import { bondingNote, corCertified, insuranceCGL, municipalLicences, tickets } from '../lib/evidence';
 import { licensedSummary } from '../lib/credentials';
 import { ADDRESS, EMAIL_QUOTE, LEGAL_NAME, PHONE, PHONE_HREF, yearsInBusiness } from '../config';
 
@@ -44,7 +44,7 @@ export default function RFP() {
         ['Work we self-perform', 'Plumbing, heating, gas fitting and hydronic piping. Sheet metal, electrical, controls, insulation, roofing and testing-and-balancing are subcontracted and coordinated against one mechanical schedule.'],
         ['Sectors', 'Public school districts, post-secondary campuses, independent schools, public-safety facilities, strata and rental housing, commercial buildings.'],
         ['Area served', 'Metro Vancouver, the North Shore and the Sea to Sky corridor.'],
-        ['Trade staff', `More than ${redSealOnStaff()} Red Seal journeypersons. Gasfitter Class A and Class B certificates and cross-connection control certification are held across the crews, and apprentices are registered with SkilledTradesBC.`],
+        ['Trade certificates', `${tickets().map(ticket => `${ticket.name} × ${ticket.count}`).join('; ')}. These are tickets held across the crews rather than a head count — one technician may hold several. Apprentices are registered with SkilledTradesBC.`],
         ['Insurance', `Commercial general liability of $${(insuranceCGL() / 1000000).toFixed(0)},000,000 per occurrence. The certificate is renewed annually and is sent with a submission or on request.`],
         ['Bonding', bondingNote()],
         ['Safety', `${corCertified() ? 'Certificate of Recognition (COR) certified. ' : ''}Prime contractor under the Workers Compensation Act on institutional sites, with a site-specific safety plan per project. The safety programme, the exposure control plan and site safety records are sent with a submission or on request.`],

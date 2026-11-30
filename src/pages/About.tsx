@@ -2,7 +2,7 @@ import { Link } from '../lib/navigation';
 import TeamSection from '../components/TeamSection';
 import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
-import { corCertified, redSealOnStaff } from '../lib/evidence';
+import { corCertified, redSealTickets, tickets } from '../lib/evidence';
 import projects from '../data/projects.json';
 import { LABEL, PHONE, PHONE_HREF, RESPONSE_PROMISE, SERVICE_AREA_SENTENCE, yearsInBusiness } from '../config';
 import { licensedSummary } from '../lib/credentials';
@@ -92,7 +92,9 @@ export default function About() {
 
     <section className="mt-12 max-w-3xl">
       <h2 className="text-3xl font-bold">The people who do the work</h2>
-      <p className="mt-4 leading-relaxed text-neutral-700">Every Allied field technician is a journeyperson or an apprentice registered with SkilledTradesBC. More than {redSealOnStaff()} of them hold Red Seal tickets, and between them the crews hold Gasfitter Class A and Class B certificates and cross-connection control certification — and it is those individual certificates, not the company licence, that set what a given job may be carried out by whom.</p>
+      <p className="mt-4 leading-relaxed text-neutral-700">Every Allied field technician is a journeyperson or an apprentice registered with SkilledTradesBC. Between them the crews hold {redSealTickets()} Red Seal tickets and the Technical Safety BC certificates that decide who may legally do which work — and it is those individual certificates, not the company licence, that set what a given job may be carried out by whom.</p>
+      <ul className="mt-5 grid gap-x-8 gap-y-2 text-neutral-700 sm:grid-cols-2">{tickets().map(ticket => <li key={ticket.name} className="flex items-baseline justify-between gap-4 border-b border-neutral-200 pb-2"><span>{ticket.name}</span><span className="shrink-0 font-bold text-neutral-900">{ticket.count}</span></li>)}</ul>
+      <p className="mt-4 text-sm leading-relaxed text-neutral-600">Tickets, not people: a technician may hold three of these, and in this trade many do. Gasfitter is a Technical Safety BC certificate rather than a Red Seal trade, so the two are counted apart.</p>
       <p className="mt-4 leading-relaxed text-neutral-700">We train our own trades, and most of our site supervisors started with Allied as apprentices. The qualifications held by the people who run the work are listed against each name below.</p>
       <p className="mt-6"><Link to="/careers" className="font-semibold text-red-800 underline underline-offset-4">Working at Allied</Link></p>
     </section>
@@ -113,7 +115,7 @@ export default function About() {
             </div>
             <div>
               <dt className="text-neutral-600">On the crews</dt>
-              <dd className="mt-0.5 font-semibold text-neutral-900">More than {redSealOnStaff()} Red Seal journeypersons</dd>
+              <dd className="mt-0.5 font-semibold text-neutral-900">{redSealTickets()} Red Seal tickets, plus Gasfitter A and B</dd>
             </div>
             <div>
               <dt className="text-neutral-600">Where we work</dt>

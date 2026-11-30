@@ -3,7 +3,6 @@
   "statedOn": "2026-11-30",
   "projectsPerYear": 10,
   "buildingsMaintained": 150,
-  "redSealOnStaff": 15,
   "insuranceCGL": 5000000,
   "bonding": "Arranged per project through our surety.",
   "municipalLicences": [
@@ -58,6 +57,43 @@
       "no": 74,
       "name": "Gold Trail",
       "evidence": "folder"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "Red Seal Plumber",
+      "count": 15,
+      "redSeal": true
+    },
+    {
+      "name": "Red Seal Refrigeration and Air Conditioning Mechanic",
+      "count": 5,
+      "redSeal": true
+    },
+    {
+      "name": "Red Seal Sprinkler Fitter",
+      "count": 1,
+      "redSeal": true
+    },
+    {
+      "name": "Gasfitter Class A",
+      "count": 3,
+      "redSeal": false
+    },
+    {
+      "name": "Gasfitter Class B",
+      "count": 10,
+      "redSeal": false
+    },
+    {
+      "name": "Backflow assembly tester",
+      "count": 5,
+      "redSeal": false
+    },
+    {
+      "name": "Refrigerant handling (ODS)",
+      "count": 3,
+      "redSeal": false
     }
   ]
 }

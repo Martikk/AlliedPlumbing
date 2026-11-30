@@ -4,7 +4,7 @@ import {
   buildingsMaintained,
   districtSentence,
   projectsDelivered,
-  redSealOnStaff,
+  redSealTickets,
   schoolDistricts,
 } from '../lib/evidence';
 
@@ -61,9 +61,9 @@ export default function TrustStrip({ className = '' }: { className?: string }) {
       note: 'from century-old walk-ups to district energy',
     },
     {
-      figure: `${redSealOnStaff()}+`,
-      label: 'Red Seal tradespeople on staff',
-      note: 'journeypersons, not subcontracted labour',
+      figure: String(redSealTickets()),
+      label: 'Red Seal tickets across the crews',
+      note: 'plumbing, refrigeration and sprinkler fitting',
     },
     {
       figure: String(schoolDistricts().length),
