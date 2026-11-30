@@ -137,7 +137,10 @@ export default function Strata() {
             heating and cooling from the city&rsquo;s district energy system — among the first installed
             in the Lower Mainland — and each parcel also runs chillers, rainwater cisterns with
             booster pumps feeding toilets and irrigation, heat pumps, air handling units, rooftop
-            units and make-up air units, all under integrated controls.
+            units, make-up air units and solar panels, all under integrated controls. It is a
+            useful measure of what a maintenance programme has to cover in a building built this
+            century: six systems a technician has to understand before the first visit is worth
+            anything.
           </p>
           <p className="mt-4 text-sm text-slate-600">
             Those two are described rather than linked because they have no project page yet. The

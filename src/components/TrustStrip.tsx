@@ -1,6 +1,6 @@
 import { yearsInBusiness } from '../config';
 import { currentLicences, licensedSummary } from '../lib/credentials';
-import { districtSentence, documentedProjects, schoolDistricts } from '../lib/evidence';
+import { buildingsMaintained, projectsDelivered } from '../lib/evidence';
 
 /** Section 1 of the November 2026 page-copy plan: the band of figures under
  *  the hero, on the homepage, the About page and every service page.
@@ -11,12 +11,19 @@ import { districtSentence, documentedProjects, schoolDistricts } from '../lib/ev
  *  typed, so finishing a project or letting a licence lapse changes the band
  *  instead of leaving a claim behind that nobody remembers to correct.
  *
- *  Four of the plan's five figures are not here, because the repository
- *  cannot show them: boiler plants installed, buildings under scheduled
- *  maintenance, the number of districts served, and Red Seal and gasfitter
- *  head count. Three of those are things Allied can supply in an afternoon,
- *  and the counts below are deliberately the floor — what this site can
- *  prove — rather than what the business has done.
+ *  Two of the four cells are Allied's own figures rather than the site's,
+ *  given on 29 November 2026: ten projects a year, and more than a hundred
+ *  buildings under scheduled maintenance. They live in
+ *  `data/company-figures.json` with the date they were stated, because a
+ *  number nothing in the repository can check should at least carry its
+ *  provenance. Projects delivered is the rate multiplied by the years and
+ *  then rounded down, so it reads as the estimate it is.
+ *
+ *  The school districts cell went to make room. It is derived, and it still
+ *  appears — in full, with the district numbers — in the sector cards on the
+ *  homepage, which is where a school district reader is going anyway. Red
+ *  Seal and gasfitter head count is still open, and is the figure that would
+ *  earn a fifth cell.
  *
  *  The licence cell disappears entirely once no licence is current, which is
  *  the behaviour that makes the band safe to put on nine pages at once:
@@ -28,7 +35,6 @@ import { districtSentence, documentedProjects, schoolDistricts } from '../lib/ev
  *  homepage already used for a single lonely counter: four across on a
  *  desktop, two on a phone. */
 export default function TrustStrip({ className = '' }: { className?: string }) {
-  const districts = schoolDistricts();
   const licences = currentLicences();
   const items = [
     {
@@ -37,14 +43,14 @@ export default function TrustStrip({ className = '' }: { className?: string }) {
       note: 'schools, strata, rental and public',
     },
     {
-      figure: String(documentedProjects()),
-      label: 'projects written up on this site',
-      note: 'scope, constraints and handover',
+      figure: `${projectsDelivered()}+`,
+      label: 'mechanical projects delivered',
+      note: 'about ten a year',
     },
     {
-      figure: String(districts.length),
-      label: 'BC school districts',
-      note: districtSentence(),
+      figure: `${buildingsMaintained()}+`,
+      label: 'buildings on scheduled maintenance',
+      note: 'from century-old walk-ups to district energy',
     },
     ...(licences.length > 0
       ? [

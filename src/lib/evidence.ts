@@ -1,4 +1,6 @@
 import projects from '../data/projects.json';
+import figures from '../data/company-figures.json';
+import { yearsInBusiness } from '../config';
 
 /** The figures the site is allowed to state about itself, derived from the
  *  evidence already in the repository rather than typed into a page.
@@ -38,4 +40,28 @@ export function districtSentence(): string {
 /** Projects with a page on this site. */
 export function documentedProjects(): number {
   return projects.length;
+}
+
+/** Projects delivered, from the rate Allied states — ten a year — against
+ *  the years the January 2025 RFPQ supports. Rounded down to the nearest
+ *  fifty, because a rate multiplied by a span is an estimate and should not
+ *  arrive at the page looking like a count. Twenty-six years at ten a year
+ *  is 260; the site says 250+.
+ *
+ *  The nineteen projects with a page of their own are a different number and
+ *  a different claim, and `/projects` is where that one belongs. */
+export function projectsDelivered(): number {
+  return Math.floor((figures.projectsPerYear * yearsInBusiness()) / 50) * 50;
+}
+
+/** Buildings on a scheduled maintenance contract, as Allied states it.
+ *  Nothing in the repository can check this one, so it carries the date it
+ *  was given in `company-figures.json`. */
+export function buildingsMaintained(): number {
+  return figures.buildingsMaintained;
+}
+
+/** The date Allied last stated the two figures above. */
+export function figuresStatedOn(): string {
+  return figures.statedOn;
 }

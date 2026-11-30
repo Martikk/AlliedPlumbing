@@ -88,7 +88,7 @@ export default function About() {
 
     <section className="mt-12 max-w-3xl">
       <h2 className="text-3xl font-bold">Equipment we install and service</h2>
-      <p className="mt-4 leading-relaxed text-neutral-700">Viessmann, IBC, Lochinvar, Triangle Tube, De Dietrich, Weil-McLain, A.O. Smith, Rheem, Rinnai, Navien and Daikin. We are not tied to one manufacturer: equipment is chosen for the building, and in practice that means service support in BC, turndown ratio, and whether the unit fits the venting the building already has.</p>
+      <p className="mt-4 leading-relaxed text-neutral-700">Viessmann, IBC, Lochinvar, Triangle Tube, De Dietrich, Weil-McLain, A.O. Smith, Rheem, Rinnai, Navien, Daikin, Mitsubishi, Trane and Carrier. We are not tied to one manufacturer: equipment is chosen for the building, and in practice that means service support in BC, turndown ratio, and whether the unit fits the venting the building already has.</p>
     </section>
 
     <section className="mt-12 border-t border-neutral-200 pt-8">

@@ -21,6 +21,31 @@ tenders.
 
 ---
 
+## Answers received, 29 November 2026
+
+Allied answered seven of these. What they turned on, and what is still
+needed on the same topic:
+
+| Question | Answer | On the site now | Still needed |
+|---|---|---|---|
+| 0.1 licence | Renewed | Nothing yet | **The register still shows LBP0208185 expiring 14 December 2026** — read again on 29 November. Send the renewal confirmation with the new expiry, or we re-read the register once Technical Safety BC posts it. |
+| 1.1 projects | Ten a year | `250+ mechanical projects delivered`, in the trust strip — the rate against 26 years, rounded down from 260 | How many high-efficiency **boiler plants**, which is a different and more specific claim |
+| 1.2 buildings maintained | 100+ | `100+ buildings on scheduled maintenance`, in the trust strip | — |
+| 2 insurance | Renewed | Nothing yet | The limit and the policy period. If it is still $5,000,000, the procurement page can state it |
+| 3 projects | "The answers are in the project folders" | Nothing yet | Years, values and crew sizes read out of the folder — a pass of its own |
+| 5.1 email domain | `allied-plumbing.ca` | Already what the site uses | Whether `@alliedplumbing.ca` should redirect to it |
+| 6.1 controls | All four, and others typical for North America | Delta Controls, Automated Logic, Reliable Controls and Siemens named on the boilers page | — |
+| 6.2 equipment | All three | Mitsubishi, Trane and Carrier added to the About list | — |
+| new | Solar panels at Olympic Village | Added to the maintained equipment on the strata page | Solar **thermal** or **photovoltaic**? They are different scopes and a reader in the trade will notice |
+
+Still open and still worth five minutes: **1.3** which school districts (the
+site can prove five), **1.4** staff and ticket counts, **2.1–2.6** COR,
+WorkSafeBC, bonding and memberships, **4.1–4.3** response times and contract
+terms, **5.2–5.4** inboxes and the estimating contact, and the Google
+Business Profile.
+
+---
+
 ## 0. Time-critical
 
 **0.1 — Technical Safety BC licence LBP0208185 expires on 14 December 2026.**
