@@ -180,6 +180,13 @@ test('no indexable page is a stub, and the pages that must persuade are not thin
   // about, tenders, clients, team, and whichever service the scope needs.
   const PERSUADE = new Set(['/about', '/rfp', '/clients', '/team', '/services']);
   const persuades = path => PERSUADE.has(path) || /^\/services\/./.test(path);
+  // The two service pages the business is actually bid on. Both were brought
+  // to full depth deliberately — a boiler plant replacement and a commercial
+  // plumbing scope are what a school district or a strata council puts out to
+  // tender — so they get a floor high enough that the depth cannot be edited
+  // away a paragraph at a time without the build saying so. It is still a
+  // regression guard: neither page should be padded to meet it.
+  const FLAGSHIP = new Set(['/services/boilers', '/services/commercial-plumbing']);
   for (const [path, page] of Object.entries(pages)) {
     if (page.noindex) continue;
     const html = readFileSync(join('dist', path === '/' ? '' : path.slice(1), 'index.html'), 'utf8');
@@ -189,7 +196,7 @@ test('no indexable page is a stub, and the pages that must persuade are not thin
       .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, '')
       .replace(/<[^>]+>/g, ' ')
       .match(/[A-Za-z0-9][A-Za-z0-9'’./-]*/g) ?? [];
-    const floor = persuades(path) ? 400 : 250;
+    const floor = FLAGSHIP.has(path) ? 1500 : persuades(path) ? 400 : 250;
     assert.ok(words.length >= floor, `${path} carries ${words.length} words, under its ${floor} floor`);
   }
 });

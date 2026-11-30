@@ -341,3 +341,45 @@ test('no licence is published past its term, and each is shown under its own hol
     assert.ok(block.includes(fingerprint(licence)), `${licence.number} must appear under ${holder}`);
   }
 });
+
+/** The backflow tester count on /services/commercial-plumbing is derived from
+ *  `company-figures.json`, not typed into the page. That is the whole point of
+ *  the evidence layer, so it is worth a test: if the certificate line is
+ *  renamed the page build throws, and if the count changes the page follows.
+ *
+ *  Both claims are checked here — that the figure Allied stated is the figure
+ *  rendered, and that the page does not carry a different number beside the
+ *  same words. */
+test('the backflow tester count on the plumbing page comes from the figures file', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  const ticket = figures.tickets.find(item => item.name === 'Backflow assembly tester');
+  assert.ok(ticket, 'company-figures.json must still carry the backflow tester count');
+  const html = readFileSync('dist/services/commercial-plumbing/index.html', 'utf8');
+  assert.ok(
+    html.includes(`${ticket.count} backflow assembly tester certifications`),
+    `/services/commercial-plumbing must state ${ticket.count} backflow testers`,
+  );
+  const stated = [...html.matchAll(/(\d+) backflow assembly tester/g)].map(match => match[1]);
+  assert.deepEqual([...new Set(stated)], [String(ticket.count)], 'one count, from one source');
+});
+
+/** The hot water section is the page's reason to exist, and every temperature
+ *  in it was checked against a primary source on 30 November 2026. The two
+ *  that carry a regulatory claim are pinned here so they cannot drift in an
+ *  edit: 60°C minimum storage under the BC Plumbing Code, and the 43°C cap on
+ *  shower and bathtub water in healthcare facilities and seniors' residences
+ *  under the 2024 code.
+ *
+ *  A general residential 49°C limit is deliberately NOT on the page: it is a
+ *  national code provision and the BC clause could not be confirmed, so the
+ *  page cites the burn time rather than asserting a requirement. This test
+ *  guards that restraint too. */
+test('the plumbing page states the verified water temperatures and no unverified limit', () => {
+  const html = readFileSync('dist/services/commercial-plumbing/index.html', 'utf8');
+  assert.ok(html.includes('not less than 60°C'), 'the 60°C storage minimum must be stated');
+  assert.ok(html.includes('43°C'), 'the healthcare and seniors’ residence cap must be stated');
+  assert.ok(
+    !/49°C[^.]{0,80}(required|requirement|must not exceed|shall not exceed)/.test(html),
+    '49°C must not be published as a BC requirement — the clause was never confirmed',
+  );
+});

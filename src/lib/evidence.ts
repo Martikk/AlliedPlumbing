@@ -123,6 +123,18 @@ export function otherTickets(): number {
   );
 }
 
+/** One named certificate's count, for a page that needs to say how many
+ *  people hold a specific ticket rather than how many hold any of them.
+ *
+ *  It throws rather than returning zero if the name is gone from the data:
+ *  a page that quietly drops "five certified testers" to "0 certified
+ *  testers" because a line was renamed is worse than a failed build. */
+export function ticketCount(name: string): number {
+  const ticket = tickets().find(item => item.name === name);
+  if (!ticket) throw new Error(`No ticket named ${name} in company-figures.json`);
+  return ticket.count;
+}
+
 function countTickets(match: (ticket: Ticket) => boolean): number {
   return tickets()
     .filter(match)
