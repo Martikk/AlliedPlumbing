@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from '../lib/navigation';
 import projects from '../data/projects.json';
+import { LABEL } from '../config';
 
 export default function Projects() {
   const [hydrated,setHydrated]=useState(false);
@@ -36,7 +37,7 @@ export default function Projects() {
         </div>
       </article>)}</div>
       {!filtered.length && <p className="py-8">No projects match your search. Try another school, location or system.</p>}
-      <div className="mt-10 border-t border-neutral-200 pt-8"><h2 className="text-2xl font-bold">Planning a mechanical upgrade?</h2><Link to="/quote" className="inline-block mt-4 rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">Request a Quote</Link></div>
+      <div className="mt-10 border-t border-neutral-200 pt-8"><h2 className="text-2xl font-bold">Planning a mechanical upgrade?</h2><Link to="/quote" className="inline-block mt-4 rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">{LABEL.quote}</Link></div>
     </section>
   </div>;
 }

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import EnquiryForm from '../components/EnquiryForm';
-import { PHONE, PHONE_HREF } from '../config';
+import { LABEL, PHONE, PHONE_HREF } from '../config';
 
 /** The quote page in its original layout — photographic hero, the form card
  *  on the left, the sticky trust / contact / map column on the right.
@@ -31,11 +31,11 @@ export default function GetQuote() {
         <div className="relative max-w-6xl mx-auto px-4 md:px-6 h-64 md:h-80 flex items-end pb-6">
           <div>
             <h1 className="text-white text-4xl md:text-5xl font-extrabold drop-shadow">
-              Get a Quote
+              Tell us about your building
             </h1>
             <p className="text-white/90 mt-2 max-w-2xl">
-              Tell us about the building and the work. We reply within one business day — and for
-              no-heat, leaks or gas issues, call{' '}
+              Send the scope, the drawings, or photographs of the mechanical room. We reply within
+              one business day — and for no-heat, leaks or gas issues, call{' '}
               <a href={PHONE_HREF} data-cta-location="hero" className="underline underline-offset-2">
                 {PHONE}
               </a>{' '}
@@ -73,13 +73,13 @@ function FormHeader() {
     <div className="flex items-start justify-between gap-4">
       <div>
         <span className="inline-block text-xs px-2 py-1 rounded-full bg-neutral-100 text-neutral-600">
-          Request a quote
+          {LABEL.quote}
         </span>
         <h2 className="mt-2 text-2xl md:text-3xl font-extrabold text-neutral-900">
-          Tell us what you need
+          What to include
         </h2>
         <p className="text-neutral-600 mt-1">
-          A clear description helps us review your request. Tell us what is happening, where the equipment is located and whether there are access or scheduling restrictions. For urgent assistance, call 604-731-1000.
+          The more specific the description, the faster we can price it: what is happening, where the equipment sits, and any access or scheduling restrictions. For an emergency, call 604-731-1000 rather than filling this in.
         </p>
       </div>
       <img

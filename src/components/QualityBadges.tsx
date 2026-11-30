@@ -33,7 +33,7 @@ function SkewBadge({ title, delay = 0 }: BadgeProps) {
           relative
           rounded-xl border border-sky-100 bg-sky-50/80
           shadow-sm
-          transition-all duration-400
+          transition-[transform,box-shadow] duration-200 ease-out
           group-hover:shadow-lg group-hover:translate-y-[-4px] group-hover:scale-[1.02]
         "
         style={{

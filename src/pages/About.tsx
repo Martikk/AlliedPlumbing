@@ -4,7 +4,7 @@ import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
 import { corCertified, redSealOnStaff } from '../lib/evidence';
 import projects from '../data/projects.json';
-import { RESPONSE_PROMISE, yearsInBusiness } from '../config';
+import { LABEL, RESPONSE_PROMISE, yearsInBusiness } from '../config';
 
 /** The page someone reads when they are deciding whether to trust Allied with
  *  a building. At 189 words it could not do that, and it was the thinnest page
@@ -99,7 +99,7 @@ export default function About() {
       <h2 className="text-2xl font-bold">Discuss your building or project</h2>
       <p className="mt-3 text-neutral-700">Send the scope and the drawings, or call and describe the problem. {RESPONSE_PROMISE}</p>
       <p className="mt-3 text-neutral-700">For a tender or RFP, the <Link to="/rfp" className="font-semibold text-red-800 underline underline-offset-4">tender page</Link> lists what to include in the package.</p>
-      <Link to="/quote" className="inline-block mt-5 rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">Request a Quote</Link>
+      <Link to="/quote" className="inline-block mt-5 rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">{LABEL.quote}</Link>
     </section>
   </div>;
 }

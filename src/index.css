@@ -73,7 +73,8 @@ body { margin: 0; }
 .emergency-strip { background: #df241d; color: white; }
 /* The tint is dark, not light: a white tint raised the background to
    #e4453f, where white text is 4.02:1 and fails AA at 14px (audit F-01). */
-.emergency-phone { display: inline-flex; align-items:center; gap:.5rem; border-radius:999px; background:rgb(0 0 0 / .12); padding:.2rem .65rem; }
+/* The most tapped control on the site on a bad morning, so it presses too. */
+.emergency-phone { transition: transform 160ms var(--ease-out); display: inline-flex; align-items:center; gap:.5rem; border-radius:999px; background:rgb(0 0 0 / .12); padding:.2rem .65rem; }
 .emergency-phone strong { background:white; color:#b91c1c; border-radius:999px; padding:.05rem .5rem; }
 .site-header { position:relative; z-index:40; background:#f3f7fb; padding-bottom:100px; }
 .site-header-home { padding-bottom:0; }
@@ -176,6 +177,29 @@ body { margin: 0; }
 @starting-style {
   .mobile-dropdown[data-motion="pointer"]:not([hidden]) { opacity: 0; transform: translateY(-6px); }
 }
+/* Press feedback. Every button and every call to action on the site had a
+   hover state and nothing at all on press, which reads as a dead control on
+   a phone, where there is no hover to begin with. 0.97 and 160ms is enough
+   to be felt and not enough to be watched. Disabled buttons stay still,
+   because the one thing a press should never say is "that worked". */
+button:not(:disabled),
+summary,
+.btn-brand,
+.quote-nav,
+a.rounded-lg.font-semibold,
+a.rounded-xl.font-semibold {
+  transition: transform 160ms var(--ease-out);
+}
+button:not(:disabled):active,
+summary:active,
+.btn-brand:active,
+.quote-nav:active,
+a.rounded-lg.font-semibold:active,
+a.rounded-xl.font-semibold:active,
+.emergency-phone:active {
+  transform: scale(0.97);
+}
+
 .faq-item[open] .faq-plus { transform: rotate(45deg); }
 .faq-item[data-motion="pointer"] .faq-plus { transition: transform 160ms var(--ease-out); }
 @media (hover:hover) and (pointer:fine) {
@@ -188,6 +212,11 @@ body { margin: 0; }
   .mobile-dropdown[data-motion="pointer"][hidden] { transform: none; }
   @starting-style { .mobile-dropdown[data-motion="pointer"]:not([hidden]) { transform: none; } }
   .faq-item[data-motion="pointer"] .faq-plus { transition: none; }
+  button:not(:disabled), summary, .btn-brand, .quote-nav,
+  a.rounded-lg.font-semibold, a.rounded-xl.font-semibold { transition: none; }
+  button:not(:disabled):active, summary:active, .btn-brand:active, .quote-nav:active,
+  a.rounded-lg.font-semibold:active, a.rounded-xl.font-semibold:active,
+  .emergency-phone, .emergency-phone:active { transition: none; transform: none; }
   .project-photo-card:hover { transform: none; outline: 2px solid #315cb4; outline-offset: 2px; }
 }
 

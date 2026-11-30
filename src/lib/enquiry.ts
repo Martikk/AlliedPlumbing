@@ -100,7 +100,7 @@ export function validate(values: EnquiryValues, files: File[]): Errors {
   const errors: Errors = {};
 
   if (!values.name.trim()) errors.name = 'Enter your name.';
-  else if (values.name.length > 120) errors.name = 'Name is too long.';
+  else if (values.name.length > 120) errors.name = 'Shorten your name to 120 characters or fewer.';
 
   if (!values.email.trim()) errors.email = 'Enter your email address.';
   else if (!EMAIL.test(values.email) || /[\r\n]/.test(values.email))
@@ -123,7 +123,7 @@ export function validate(values: EnquiryValues, files: File[]): Errors {
     errors.tenderClosing = 'Enter the tender closing date.';
 
   if (!values.message.trim()) errors.message = 'Tell us what you need.';
-  else if (values.message.length > 5000) errors.message = 'Message is too long.';
+  else if (values.message.length > 5000) errors.message = 'Shorten your message to 5,000 characters or fewer.';
 
   if (!values.consent) errors.consent = 'Please agree to be contacted about this enquiry.';
 

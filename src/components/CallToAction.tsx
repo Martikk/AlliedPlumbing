@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from '../lib/navigation';
+import { LABEL } from '../config';
 
 /** The same fade-up this band always had, done with a CSS transition and one
  *  IntersectionObserver instead of framer-motion. The library was pulled in
@@ -64,7 +65,7 @@ export default function CallToAction() {
             to="/quote"
             className="inline-flex items-center border border-white/80 text-white font-semibold rounded-md px-6 py-2 hover:bg-white hover:text-neutral-900 transition"
           >
-            Get a Quote <span aria-hidden className="ml-2">↗</span>
+            {LABEL.quote} <span aria-hidden className="ml-2">↗</span>
           </Link>
         </div>
       </div>

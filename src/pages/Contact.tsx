@@ -1,7 +1,7 @@
 import FaqItem from '../components/FaqItem';
 import { Link } from "../lib/navigation";
 import ContactLead from "@/components/ContactLead"; // твой готовый стеклянный блок с формой
-import { PHONE } from "@/config";
+import { LABEL, PHONE } from "@/config";
 
 /** The accent blue is #5272c4, not the slightly lighter #5776c6 it used to be.
  *  The old value measured 4.36:1 against white, just under the 4.5:1 minimum,
@@ -81,7 +81,7 @@ export default function Contact() {
               to="/quote"
               className="mt-4 inline-flex items-center justify-center w-full rounded-lg bg-[#5272c4] text-white px-4 py-2.5 font-semibold hover:brightness-110"
             >
-              Request a quote ↗
+              {LABEL.quote} ↗
             </Link>
           </div>
 
