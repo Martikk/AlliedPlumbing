@@ -1,4 +1,5 @@
 import { Link, useLocation } from "../lib/navigation";
+import { LABEL } from '../config';
 import JsonLd from "../components/JsonLd";
 import TrustStrip from "../components/TrustStrip";
 import { serviceSchema, breadcrumbSchema } from "../lib/schema";
@@ -140,7 +141,7 @@ export default function ServiceTemplate({
               to="/quote"
               className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
             >
-              Get a quote <span aria-hidden>↗</span>
+              {LABEL.quote} <span aria-hidden>↗</span>
             </Link>
             <a
               href="tel:+16047311000" data-cta-location="page"

@@ -1,4 +1,5 @@
 import FaqItem from '../components/FaqItem';
+import { LABEL } from '../config';
 import JsonLd from '../components/JsonLd';
 import { Link } from "../lib/navigation";
 import LogoMarquee from "@/components/LogoMarquee";
@@ -58,7 +59,7 @@ export default function Services() {
               to="/quote"
               className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
             >
-              Get a quote <span aria-hidden>↗</span>
+              {LABEL.quote} <span aria-hidden>↗</span>
             </Link>
             <a
               href="tel:+16047311000" data-cta-location="page"
@@ -200,7 +201,7 @@ export default function Services() {
               to="/quote"
               className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
             >
-              Get a quote
+              {LABEL.quote}
             </Link>
             <a
               href="tel:+16047311000" data-cta-location="page"

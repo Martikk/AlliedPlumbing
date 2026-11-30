@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from '../lib/navigation';
 import { licensedSummary } from '../lib/credentials';
+import { LABEL } from '../config';
 /** Section 1 of the November 2026 page-copy plan wanted the sector,
  *  incentives and procurement pages in the main navigation. They existed
  *  only in the footer, which is where a visitor looks last and a strata
@@ -47,7 +48,7 @@ function Navigation({overlay}:{overlay:boolean}) {
     <div className="navigation-shell"><div className="mx-auto max-w-7xl px-4 md:px-6 flex items-center justify-between gap-4">
       <nav aria-label="Main navigation" className="desktop-pill hidden lg:flex">{links.map(([to,label])=><NavLink key={to} to={to} className={({isActive})=>`nav-pill-link ${isActive?'nav-pill-active':''}`}>{label}</NavLink>)}</nav>
       <button ref={toggle} type="button" aria-expanded={open} aria-controls="mobile-navigation" className="lg:hidden min-h-11 rounded-full bg-white px-4 py-2 font-semibold shadow-sm" onClick={event=>{setMotion(event.detail>0?'pointer':'instant');setOpen(value=>!value);}}>{open?'Close':'Menu'}</button>
-      <Link to="/quote" className="quote-nav">Get a quote <span aria-hidden>↗</span></Link>
+      <Link to="/quote" className="quote-nav">{LABEL.quote} <span aria-hidden>↗</span></Link>
     </div>
     <nav id="mobile-navigation" aria-label="Mobile navigation" hidden={!open} inert={!open} aria-hidden={!open} data-motion={motion} className="mobile-dropdown lg:hidden">{links.map(([to,label])=><NavLink key={to} to={to} className={({isActive})=>`block rounded-lg px-4 py-3 ${isActive?'bg-slate-100 font-bold':'hover:bg-slate-50'}`}>{label}</NavLink>)}<a href="tel:+16047311000" className="block px-4 py-3 font-semibold text-red-700">Call 604-731-1000</a></nav>
     </div>

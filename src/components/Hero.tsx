@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from '../lib/navigation';
 import { useCarousel } from '../hooks/useCarousel';
 import { responsiveImage } from '../lib/images';
+import { LABEL } from '../config';
 
 type Props = { slides: string[]; intervalMs?: number };
 export default function Hero({ slides, intervalMs = 5500 }: Props) {
@@ -24,7 +25,7 @@ export default function Hero({ slides, intervalMs = 5500 }: Props) {
       <h1 className="max-w-4xl text-white font-extrabold leading-tight text-4xl md:text-6xl lg:text-7xl">Mechanical contractor for buildings<br className="hidden md:block" />{' '}that can&rsquo;t shut down</h1>
       <p className="mt-6 max-w-2xl text-lg text-white leading-relaxed">Boiler plants, heat pump conversions, cooling and plumbing for schools, strata and commercial buildings across Metro Vancouver and the Sea to Sky. We plan the shutdowns, coordinate every trade against one schedule, and hand over a building that has been tested and documented.</p>
       <div className="mt-8 flex flex-wrap gap-3">
-        <Link to="/quote" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">Price a project</Link>
+        <Link to="/quote" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">{LABEL.quote}</Link>
         <a href="tel:+16047311000" className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 py-3 font-semibold text-neutral-900 hover:bg-neutral-100">Call 604-731-1000</a>
       </div>
     </div>

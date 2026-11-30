@@ -69,7 +69,7 @@ export function yearsInBusiness() {
 /** Audit C-03 — one label per action. Import these; do not retype them.
  *  Sentence case everywhere. No ↗ glyph on internal links. */
 export const LABEL = {
-  quote: 'Get a quote',
+  quote: 'Price a project',
   call: `Call ${PHONE} (24/7)`,
   callShort: 'Call 24/7',
   tender: 'Send tender documents',

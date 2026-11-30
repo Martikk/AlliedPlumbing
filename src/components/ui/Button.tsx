@@ -3,7 +3,7 @@ import { Link } from '../../lib/navigation';
 
 /** Audit C-02 — the only button in the codebase.
  *
- * primary   the one conversion action on a screen ("Get a quote")
+ * primary   the one conversion action on a screen (LABEL.quote)
  * secondary phone / call, and any second action next to a primary
  * tertiary  "View service", "See our projects" — a text link with an arrow
  *

@@ -1,4 +1,5 @@
 // src/pages/NotFound.tsx
+import { LABEL } from '../config';
 import { Link, useLocation } from "../lib/navigation";
 
 export default function NotFound() {
@@ -74,7 +75,7 @@ export default function NotFound() {
                 to="/quote"
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#5272c4] text-white px-5 py-3 font-semibold hover:brightness-110"
               >
-                Get a quote
+                {LABEL.quote}
               </Link>
             </div>
 

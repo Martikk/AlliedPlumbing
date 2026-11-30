@@ -41,7 +41,7 @@ export default function Contact() {
               to="/quote"
               className="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-white/10 text-white px-5 py-3 font-semibold backdrop-blur hover:bg-white/20"
             >
-              Get a quote
+              {LABEL.quote}
             </Link>
           </div>
         </div>
@@ -188,7 +188,7 @@ export default function Contact() {
               to="/quote"
               className="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-5 py-3 font-semibold backdrop-blur hover:bg-white/20"
             >
-              Get a quote
+              {LABEL.quote}
             </Link>
           </div>
         </div>
