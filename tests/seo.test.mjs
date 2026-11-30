@@ -180,13 +180,24 @@ test('no indexable page is a stub, and the pages that must persuade are not thin
   // about, tenders, clients, team, and whichever service the scope needs.
   const PERSUADE = new Set(['/about', '/rfp', '/clients', '/team', '/services']);
   const persuades = path => PERSUADE.has(path) || /^\/services\/./.test(path);
-  // The two service pages the business is actually bid on. Both were brought
-  // to full depth deliberately — a boiler plant replacement and a commercial
-  // plumbing scope are what a school district or a strata council puts out to
-  // tender — so they get a floor high enough that the depth cannot be edited
-  // away a paragraph at a time without the build saying so. It is still a
-  // regression guard: neither page should be padded to meet it.
-  const FLAGSHIP = new Set(['/services/boilers', '/services/commercial-plumbing']);
+  // The four service pages the business is actually bid on. Each was brought
+  // to full depth deliberately — a boiler plant, a commercial plumbing scope,
+  // an air-side upgrade and a maintenance programme are what a school
+  // district, a campus or a strata council puts out to tender — so they get a
+  // floor high enough that the depth cannot be edited away a paragraph at a
+  // time without the build saying so. It is still a regression guard: none of
+  // them should be padded to meet it.
+  //
+  // /services/emergency and /services/residential-plumbing are deliberately
+  // not in here. An emergency page should be short and actionable, and
+  // whether residential is a target segment at all is still an open question
+  // with Allied (audit Q4).
+  const FLAGSHIP = new Set([
+    '/services/boilers',
+    '/services/commercial-plumbing',
+    '/services/hvac',
+    '/services/maintenance',
+  ]);
   for (const [path, page] of Object.entries(pages)) {
     if (page.noindex) continue;
     const html = readFileSync(join('dist', path === '/' ? '' : path.slice(1), 'index.html'), 'utf8');

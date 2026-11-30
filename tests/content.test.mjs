@@ -383,3 +383,73 @@ test('the plumbing page states the verified water temperatures and no unverified
     '49°C must not be published as a BC requirement — the clause was never confirmed',
   );
 });
+
+/** Both ticket counts on /services/maintenance are derived from
+ *  `company-figures.json` through `ticketCount`, same as the plumbing page.
+ *  The sentence exists because holding the certifications is what lets the
+ *  two annual regulatory tests be scheduled visits instead of separate
+ *  procurements, so a wrong number there is a wrong claim about capability. */
+test('the maintenance page derives both certification counts from the figures file', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  const count = name => {
+    const ticket = figures.tickets.find(item => item.name === name);
+    assert.ok(ticket, `company-figures.json must still carry ${name}`);
+    return ticket.count;
+  };
+  const html = readFileSync('dist/services/maintenance/index.html', 'utf8');
+  assert.ok(
+    html.includes(
+      `${count('Backflow assembly tester')} backflow assembly tester certifications and ` +
+        `${count('Refrigerant handling (ODS)')} refrigerant handling certifications`,
+    ),
+    '/services/maintenance must state both counts as the figures file holds them',
+  );
+});
+
+/** The compliance table is the most consequential thing on the maintenance
+ *  page, because a building manager may plan from it. Each row's instrument
+ *  is pinned here, and so are the two restraints:
+ *
+ *  - the halocarbon row states no size threshold, because the regulations'
+ *    thresholds were never confirmed;
+ *  - the boiler row states no universal interval, because Technical Safety
+ *    BC's published process is declaration-driven rather than a fixed number,
+ *    and a made-up interval on this page would be worse than none. */
+test('the compliance table cites its instruments and invents no interval', () => {
+  const html = readFileSync('dist/services/maintenance/index.html', 'utf8');
+  for (const cite of [
+    'cross-connection control bylaw',
+    'Federal Halocarbon Regulations, 2022 (SOR/2022-110)',
+    'Safety Standards Act',
+    'no more than 15 months',
+    'within seven days',
+  ]) {
+    assert.ok(html.includes(cite), `the compliance table must still cite ${cite}`);
+  }
+  const boiler = html.slice(
+    html.indexOf('Boilers and pressure vessels'),
+    html.indexOf('Domestic hot water and cooling towers'),
+  );
+  assert.ok(boiler.includes('Declaration'), 'the boiler row must describe the declaration process');
+  assert.ok(
+    !/\b(annually|every \w+ years?|once a year)\b/.test(boiler),
+    'the boiler row must not assert an inspection interval nobody confirmed',
+  );
+});
+
+/** The CO₂ section exists to correct a misreading that is currently driving
+ *  real spending in school districts, so the correction itself is the thing
+ *  worth protecting. The page must say there is no limit in the standard, and
+ *  must never present 1,000 ppm as one. */
+test('the HVAC page corrects the CO2 misreading and asserts no CO2 limit', () => {
+  const html = readFileSync('dist/services/hvac/index.html', 'utf8');
+  assert.ok(
+    html.includes('has not contained an indoor CO₂ limit'),
+    'the page must still say the standard contains no CO₂ limit',
+  );
+  assert.ok(
+    !/(limit|maximum|must not exceed|shall not exceed)\s+of\s+1,000\s*ppm/i.test(html) &&
+      !html.includes('CO₂ limit of'),
+    '1,000 ppm must never be published as a limit',
+  );
+});
