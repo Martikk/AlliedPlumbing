@@ -13,8 +13,13 @@ import {
  *  checks, so it is the thing the page quotes — the register's own wording
  *  for the scope, with the date the register was read.
  *
- *  Licence numbers and expiry dates are held in `credentials.json` and
- *  deliberately not rendered. The card says "Active" and the section says
+ *  Licence numbers and terms are printed on the card. They were held back
+ *  at first, on the view that "Active" was the only part a visitor needed;
+ *  what that left was an intro sentence promising that the register shows
+ *  numbers and dates above cards that showed neither, which reads as a page
+ *  withholding something. They are public data on a public register, and a
+ *  procurement officer checking the register wants the number to search by.
+ *  The card still says "Active" and the section still says
  *  when the register was last read, which together are the honest claim; a
  *  printed expiry invites a reader to check the arithmetic on a page that
  *  was built weeks earlier. They are what the page is checked against, not what it has to
@@ -30,6 +35,17 @@ import {
  *
  *  Nothing here is typed: a licence past its term is dropped by
  *  `currentLicences`, and the whole section disappears if none is current. */
+const TERM = new Intl.DateTimeFormat('en-CA', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+
+function term(date: string): string {
+  return TERM.format(new Date(date));
+}
+
 export default function Credentials() {
   const groups = licensedEntities();
   if (groups.length === 0) return null;
@@ -85,6 +101,12 @@ export default function Credentials() {
                 </dt>
                 <dd className="relative mt-3 border-t border-neutral-100 pt-3 text-neutral-700 leading-relaxed">
                   {licence.scope}
+                </dd>
+                <dd className="relative mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-slate-600">
+                  <span className="font-semibold tracking-tight text-neutral-900">{licence.number}</span>
+                  <span>
+                    {term(licence.issued)} &ndash; {term(licence.expires)}
+                  </span>
                 </dd>
               </div>
             ))}

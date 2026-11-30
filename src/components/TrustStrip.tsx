@@ -4,6 +4,8 @@ import {
   buildingsMaintained,
   districtSentence,
   projectsDelivered,
+  gasfitterTickets,
+  otherTickets,
   redSealTickets,
   schoolDistricts,
 } from '../lib/evidence';
@@ -63,7 +65,7 @@ export default function TrustStrip({ className = '' }: { className?: string }) {
     {
       figure: String(redSealTickets()),
       label: 'Red Seal tickets across the crews',
-      note: 'plumbing, refrigeration and sprinkler fitting',
+      note: `plus ${gasfitterTickets()} gasfitter and ${otherTickets()} other certificates`,
     },
     {
       figure: String(schoolDistricts().length),

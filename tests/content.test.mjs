@@ -308,16 +308,16 @@ test('no licence is published past its term, and each is shown under its own hol
   // relation below exercises the filter: a licence appears if and only if its
   // term covers the build date.
   const html = readFileSync('dist/about/index.html', 'utf8');
-  // Keyed on the scope sentence, not the licence number: the numbers are in
-  // the data and deliberately not rendered, and the scope is unique per
-  // licence and is what a reader sees.
+  // Keyed on the scope sentence rather than the number: the scope is unique
+  // per licence and survives a renewal, which a number need not.
   const fingerprint = licence => licence.scope.slice(0, 60).replaceAll('&', '&amp;');
   const shown = credentials.licences.filter(licence => html.includes(fingerprint(licence)));
   assert.ok(shown.length > 0, '/about must publish the current licences');
-  assert.ok(
-    credentials.licences.every(licence => !html.includes(licence.number)),
-    'licence numbers are deliberately not rendered',
-  );
+  // The numbers are printed so a reader can search the register with them,
+  // and a lapsed licence takes its number off the page with it.
+  for (const licence of shown) {
+    assert.ok(html.includes(licence.number), `${licence.number} must be on /about`);
+  }
   const today = new Date().toISOString().slice(0, 10);
   for (const licence of credentials.licences) {
     const current = licence.issued <= today && today < licence.expires;

@@ -105,8 +105,27 @@ export function tickets(): Ticket[] {
 /** Red Seal tickets across the crews: plumbing, refrigeration and sprinkler
  *  fitting. */
 export function redSealTickets(): number {
+  return countTickets(ticket => ticket.redSeal);
+}
+
+/** Gasfitter certificates of qualification, Class A and Class B. For a
+ *  contractor whose work is mostly gas-fired heating these matter as much
+ *  as the Red Seal tickets, and the strip showed only the Red Seal ones. */
+export function gasfitterTickets(): number {
+  return countTickets(ticket => ticket.name.startsWith('Gasfitter'));
+}
+
+/** Everything else held across the crews — backflow testing and refrigerant
+ *  handling today. */
+export function otherTickets(): number {
+  return countTickets(
+    ticket => !ticket.redSeal && !ticket.name.startsWith('Gasfitter'),
+  );
+}
+
+function countTickets(match: (ticket: Ticket) => boolean): number {
   return tickets()
-    .filter(ticket => ticket.redSeal)
+    .filter(match)
     .reduce((total, ticket) => total + ticket.count, 0);
 }
 
