@@ -1419,5 +1419,71 @@
     "outcomeLine": "Grundfos Hydro MPC-E variable-speed booster sets with CUE drives in three downtown towers, standardised across one owner’s portfolio.",
     "contractType": "Prime contractor",
     "relatedService": "commercial-plumbing"
+  },
+  {
+    "id": "park-metrotown",
+    "title": "A Burnaby High Rise — Domestic Hot Water Plant Failure",
+    "category": "Residential",
+    "location": "Burnaby, BC",
+    "client": "Strata corporation",
+    "summary": "Two large storage water heaters corroded through in a building under three years old, investigated, logged and replaced.",
+    "scope": [
+      "Investigated a leaking domestic hot water storage heater in a 293-home high rise and established that the corrosion and the leak were inside the vessel rather than at the connections.",
+      "Reported that the installed model was discontinued and not compatible with an upgrade path, so a like-for-like replacement was not available.",
+      "Logged delivered domestic hot water temperature continuously for a week as part of the diagnosis rather than relying on a single reading.",
+      "Replaced the plant and reinstated domestic hot water for the building."
+    ],
+    "delivery": "Began as an investigation rather than as a replacement, which is the usual way a strata meets a plant failure.",
+    "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760071564/Allied/2025-10-09_21.39.57_tne1oo.jpg",
+    "imageCaption": "From the Allied mechanical services media library.",
+    "heading": "A new building is not a safe building",
+    "overview": "A 293-home Burnaby high rise, not yet three years old, with two large storage water heaters in its mechanical room. One of them started leaking. By the time we were called the building had already had several short breakdowns across two winters, each one a night without hot water.",
+    "approach": "The first job was to find out where the water was coming from, because that answer decides everything after it. A leak at a connection is a repair. Corrosion through the vessel wall is not — it is the end of the tank, and no amount of work on the piping changes that. Here it was the second, and in a building that young.\n\nThe second finding mattered as much and was worse news: the installed model was no longer manufactured and had no upgrade path, so there was no like-for-like swap available. A council that expected to replace a tank discovered it was replacing an arrangement.\n\nWe logged delivered hot water temperature continuously for a week rather than taking a reading and forming a view. A week of data shows the overnight behaviour, the morning draw and whether the plant recovers between them, and none of that is visible in a spot check. On a domestic hot water complaint it is the cheapest diagnostic there is.\n\nWe do not publish the make, and that is deliberate. One building’s experience is not evidence about a manufacturer, the warranty discussion was the strata’s to have, and a contractor naming a manufacturer in a failure story is doing something other than reporting.",
+    "outcome": "The building has hot water and a plant that can be serviced and eventually replaced with parts that exist. The useful part of this story for any other council is the sequence rather than the outcome: find out whether the leak is in the vessel or at the connections, ask whether the installed model still has an upgrade path, and log a week of temperature before deciding anything.",
+    "planning": [
+      "When a tank leaks, establish first whether the water is coming from the vessel or from a connection. One is a repair and the other is a replacement, and the difference is not always visible from the puddle.",
+      "Ask whether your installed model is still manufactured and still has an upgrade path, before you need to know. A discontinued model turns a tank replacement into a plant replacement.",
+      "Log delivered temperature for a week rather than reading it once. The overnight behaviour and the morning recovery are where the answer usually is.",
+      "Do not assume a new building is a safe one. Vessel life is decided by water chemistry and treatment, not by the age of the certificate of occupancy.",
+      "Keep the warranty conversation separate from the engineering one, and have it in writing."
+    ],
+    "outcomeLine": "A failed domestic hot water plant in a 293-home Burnaby high rise, diagnosed from a week of temperature logging and replaced.",
+    "contractType": "Prime contractor",
+    "relatedService": "commercial-plumbing"
+  },
+  {
+    "id": "apartment-retrofits",
+    "title": "West End and New Westminster — Condensing Boiler Retrofits",
+    "category": "Residential",
+    "location": "Vancouver and New Westminster, BC",
+    "client": "Strata corporations and rental housing owners",
+    "summary": "Eight apartment buildings re-plumbed around condensing plant, each with the venting, condensate and resident notice that implies.",
+    "scope": [
+      "Lancaster House, 1320 Bute: a Viessmann Vitocrossal 300 CA3 at 2,500 MBH with a condensate neutralisation tank and a 150 psi pressure relief valve, quoted against a competing make so the owner could choose on more than price.",
+      "Peppertree, 320 Royal Avenue, New Westminster: a Viessmann CA3 plant with the chimney and flue venting run drawn before it was priced, a hazardous materials inspection, and the FortisBC rebate filed on the owner’s behalf.",
+      "Westcliff Arms: two Viessmann boilers with a new expansion tank, started up individually and declared to Technical Safety BC, with a written shutdown notice to residents.",
+      "1265 Beach Avenue: a three-boiler plant, each boiler commissioned and recorded on its own gas commissioning form.",
+      "1005 Jervis Street: a boiler retrofit with new pumps and boiler room pipe insulation.",
+      "Dover House, 5562 Balsam Street: a boiler retrofit with condensate handling submitted for review.",
+      "Essex House: a boiler replacement taken through permit, inspection and a manufacturer start-up checklist.",
+      "737 Carnarvon: a short-form mechanical contract with its change orders priced as they arose and a commissioning approval at the end."
+    ],
+    "delivery": "Delivered as separate contracts for separate owners, several of them through an energy consultancy acting for the building.",
+    "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760071564/Allied/2025-10-09_21.39.57_tne1oo.jpg",
+    "imageCaption": "From the Allied mechanical services media library.",
+    "heading": "The same job, eight times, and what repeats",
+    "overview": "These eight are the ordinary work: apartment buildings in Vancouver’s West End and in New Westminster swapping atmospheric plant for condensing plant. They are on one page rather than eight because the engineering repeats, and what repeats is the useful part.",
+    "approach": "Four things come up in almost every one of them, and an owner who knows that in advance prices the job properly the first time.\n\n**The venting is the hard part, not the boiler.** A condensing appliance cannot use the chimney the old one used. At Peppertree the chimney and flue venting run was drawn before the work was priced, which is the right order: on a mid-rise with an existing masonry chimney, the route is what decides whether the job is straightforward.\n\n**Condensate has to go somewhere, and it is acidic.** A neutralisation tank went in at Lancaster House and condensate handling was submitted for review at Dover House. It is a small line item that gets left out of cheap quotes and then appears as a corroded drain three years later.\n\n**Residents have to be told.** Westcliff Arms had a written shutdown notice, which is not a courtesy — it is the difference between a planned outage and a building full of people phoning the manager.\n\n**Each boiler is commissioned on its own.** At 1265 Beach that meant three gas commissioning forms for three boilers rather than one form for a plant. The records are per appliance because the inspections are.\n\nOne more thing worth copying from Lancaster House: the retrofit was quoted with two different makes priced side by side, so the owner chose on service support and fit rather than on the number alone. Several of these ran through an energy consultancy acting for the building, which is a good sign in a strata — it means somebody independent wrote the scope.",
+    "outcome": "Eight buildings on condensing plant, each with venting designed rather than adapted, condensate handled, residents told in writing and every appliance commissioned and recorded on its own. Two of them collected a FortisBC rebate filed on the owner’s behalf.",
+    "planning": [
+      "Draw the venting route before the boiler is chosen. On an existing building it is the item most likely to change the price and the only one that cannot be worked around later.",
+      "Put condensate neutralisation in the scope. It is cheap now and a corroded drain later.",
+      "Ask for two makes priced side by side on a retrofit. The cheaper unit is not always the one with parts available in this province in five years.",
+      "Budget written notice to residents and a planned shutdown window, and treat them as part of the work rather than as overhead.",
+      "Expect a commissioning record per appliance, not per plant — that is how the inspections work, and it is what a future contractor will read."
+    ],
+    "outcomeLine": "Eight apartment buildings in the West End and New Westminster moved onto condensing plant, with the venting, condensate and resident notice each one needed.",
+    "contractType": "Prime contractor",
+    "relatedService": "boilers"
   }
 ]

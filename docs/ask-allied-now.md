@@ -98,13 +98,23 @@ commissioning reports still to close. The page says exactly that.
 
 ## What needs nothing from you
 
-**Nine completed projects still have real documents and no page:** 737
-Carnarvon, 1320 Bute, 1005 Jervis, The Essex, Peppertree, Westcliff Arms, Park
-Metro, 1265 Beach and 5562 Balsam. All nine are variations on an apartment
-boiler replacement, of which the site now has several, so each adds less than
-the last. The booster programme was the last one in that folder that showed
-something the site did not already show, and it is now
-`/projects/downtown-boosters`.
+**The folders are written up.** The last nine became two pages rather than
+nine, which is a judgement worth stating: eight of them are the same job in
+different buildings, and eight near-identical pages would have diluted the
+catalogue rather than added to it.
+
+- `/projects/park-metrotown` — a Burnaby high rise whose domestic hot water
+  plant corroded through in under three years. Published without the
+  manufacturer's name: one building is not evidence about a manufacturer, the
+  warranty discussion was the strata's to have, and a contractor naming a make
+  in a failure story is doing something other than reporting.
+- `/projects/apartment-retrofits` — the other eight, named building by
+  building with their equipment, on one page. What repeats is the useful part:
+  the venting is the hard half of a condensing retrofit, condensate is acidic
+  and needs neutralising, residents need written notice, and every appliance
+  is commissioned on its own rather than per plant.
+
+Nothing is left in `5-Projects - Complete` that has documents and no page.
 
 **Two project pages will stay thin** because nothing exists behind them:
 `/projects/hillcrest`, whose estimate workbooks are blank templates, and

@@ -330,5 +330,13 @@
   "/projects/downtown-boosters": {
     "title": "Three Downtown Towers Booster Replacement",
     "description": "Grundfos variable-speed booster sets replacing the domestic cold water pumps in three downtown towers under one agreement. Vancouver, BC."
+  },
+  "/projects/park-metrotown": {
+    "title": "A Burnaby High Rise Hot Water Plant Failure",
+    "description": "Two large storage water heaters corroded through in a building under three years old, diagnosed from a week of temperature logging. Burnaby, BC."
+  },
+  "/projects/apartment-retrofits": {
+    "title": "West End Condensing Boiler Retrofits — Allied",
+    "description": "Eight apartment buildings moved onto condensing plant, with the venting, condensate and resident notice each one needed. Vancouver and New Westminster."
   }
 }

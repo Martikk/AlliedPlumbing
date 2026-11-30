@@ -203,13 +203,13 @@ These sit under four claims, so the frame should show the claim happening.
 **P8 — Call-to-action band** `--ar 16:9` · `src/components/CallToAction.tsx`
 > dusk exterior of a low-rise institutional building, warm light in the ground-floor windows, rooftop mechanical equipment in silhouette against a deep blue-grey sky, wet parking lot reflecting the light, bare maple branches at the edge of frame, no people, dark and even so white type reads over it
 
-### 3.5 Project covers — twelve subjects for thirty-three cases
+### 3.5 Project covers — twelve subjects for thirty-five cases
 
 `--ar 5:4` · `src/data/projects.json` → `cover`
 
 **Updated 30 November 2026.** The site has grown from nineteen projects to
-thirty-one, and the image problem has grown with it: **eight images now cover
-thirty-two projects**, one of them repeated six times. On `/projects` that is
+thirty-one, and the image problem has grown with it: **eleven images now cover
+thirty-five projects**, one of them repeated six times. On `/projects` that is
 thirty-one cards showing eight pictures, which tells a visitor plainly that
 there are no photographs of the work.
 
@@ -231,6 +231,8 @@ assigned.
 | PC10 stainless well-water distribution | `signal-hill` |
 | PC11 acid waste neutralising tanks | `west-van-secondary` |
 | PC12 domestic water booster set | `downtown-boosters` |
+| PC8 domestic hot water plant | `park-metrotown` |
+| PC2 residential building boiler room | `apartment-retrofits` |
 | PC1 or its own frame | `capilano-alder`, `dunbar` |
 
 `capilano-alder` and `dunbar` both describe a boiler plant in a public
