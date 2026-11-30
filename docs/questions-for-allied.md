@@ -107,13 +107,14 @@ The trust strip is six cells now: 26+ years, 250+ projects, 150+ buildings,
 15+ Red Seal, 5 school districts, 3 Technical Safety BC licences. Three
 columns on a desktop, two on a phone.
 
-**One thing is deliberately not published: COR.** The reply read "да есть",
-which could mean the certificate exists or could mean yes to the sentence
-offered just before it, which was the written-safety-programme wording. COR
-is scored in public tenders and verified through BCCSA, so it is the one
-claim on this page that must not be guessed. Two words settle it: either
-"COR certified, through BCCSA since YYYY" or "no COR, written programme
-only".
+**COR confirmed, 30 November 2026.** It is stated on the About page beside
+the licences and on the procurement page as a Safety row, and it is held
+behind a flag in `company-figures.json`, so if it ever lapses one edit
+removes every mention. The certifying partner and the year it was first
+issued are not on file; add them and the claim gets stronger, because a
+procurement officer can check it without asking. It is deliberately not in
+the strip at the top of every page: that strip is one line on a phone, and
+the regulated Technical Safety BC licence is what belongs in it.
 
 If the insurance limit changed on renewal, say so — $5,000,000 is read off
 certificate 25-016 and carried forward on the word that cover is continuous.

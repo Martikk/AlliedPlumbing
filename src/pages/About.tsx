@@ -2,7 +2,7 @@ import { Link } from '../lib/navigation';
 import TeamSection from '../components/TeamSection';
 import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
-import { redSealOnStaff } from '../lib/evidence';
+import { corCertified, redSealOnStaff } from '../lib/evidence';
 import projects from '../data/projects.json';
 import { RESPONSE_PROMISE, yearsInBusiness } from '../config';
 
@@ -17,10 +17,11 @@ import { RESPONSE_PROMISE, yearsInBusiness } from '../config';
  *  The licences are the exception added in November 2026, and they are not
  *  typed here either: `<Credentials />` reads Technical Safety BC's public
  *  register through `lib/credentials.ts`, and drops a licence whose term has
- *  ended. Insurance limits, COR, WorkSafeBC registration, staff counts and a
- *  founding year are still not claimed — all of those remain open (Q3, Q6),
- *  and the meta description used to claim "since the late 1990s" with
- *  nothing behind it.
+ *  ended. The Red Seal count and the Certificate of Recognition arrived on
+ *  30 November 2026 and are stated here through `lib/evidence.ts`, so both
+ *  can be withdrawn in one place. WorkSafeBC registration and a founding
+ *  year are still not claimed, and the meta description used to claim
+ *  "since the late 1990s" with nothing behind it.
  *
  *  Years in business is the exception, and it was already on the homepage
  *  counter while this page said nothing: the January 2025 RFPQ states 25+
@@ -77,6 +78,8 @@ export default function About() {
     </section>
 
     <div className="mt-12 max-w-3xl"><Credentials /></div>
+
+    {corCertified() && <p className="mt-6 max-w-3xl leading-relaxed text-neutral-700">Allied also holds a Certificate of Recognition, the safety certification British Columbia owners and public tenders ask about by name. It sits alongside the written safety programme the crews work to on site: a site-specific plan per project, an exposure control plan, and the site safety records that go with them. Those documents are sent with a submission or on request.</p>}
 
     <section className="mt-12 max-w-3xl">
       <h2 className="text-3xl font-bold">The people who do the work</h2>

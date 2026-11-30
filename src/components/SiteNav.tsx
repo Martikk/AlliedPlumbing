@@ -36,9 +36,11 @@ function Navigation({overlay}:{overlay:boolean}) {
       {/* The page-copy plan wants a credential line in this strip. It says
           only what Technical Safety BC's register says today, and renders
           nothing at all once no licence is current — see lib/credentials.ts.
-          WorkSafeBC registration and COR are not here: neither is evidenced
-          yet (Q3), and an unverified line in the one strip on every page is
-          the worst place on the site to guess. */}
+          COR is confirmed as of 30 November 2026 and is stated on /about and
+          /rfp, where a buyer reads credentials; it is not here because this
+          strip is one line on a phone and the regulated licence is the one
+          that belongs in it. WorkSafeBC registration is still unevidenced
+          (Q3), and the one strip on every page is the worst place to guess. */}
       {licensed && <Link to="/about#credentials" className="hidden lg:inline hover:underline">Technical Safety BC licensed: {licensed}</Link>}
       <a href="tel:+16047311000" className="emergency-phone"><span className="hidden md:inline">24/7 Emergency Line:</span><strong>604-731-1000</strong></a>
     </div></div>

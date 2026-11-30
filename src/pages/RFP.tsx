@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import Credentials from '../components/Credentials';
-import { bondingNote, insuranceCGL, municipalLicences, redSealOnStaff } from '../lib/evidence';
+import { bondingNote, corCertified, insuranceCGL, municipalLicences, redSealOnStaff } from '../lib/evidence';
 import { ADDRESS, EMAIL_QUOTE, LEGAL_NAME, PHONE, yearsInBusiness } from '../config';
 
 /** The page an institutional buyer lands on when they already know the name.
@@ -40,6 +40,7 @@ export default function RFP() {
         ['Trade staff', `More than ${redSealOnStaff()} Red Seal journeypersons. Gasfitter Class A and Class B certificates and cross-connection control certification are held across the crews, and apprentices are registered with SkilledTradesBC.`],
         ['Insurance', `Commercial general liability of $${(insuranceCGL() / 1000000).toFixed(0)},000,000 per occurrence. The certificate is renewed annually and is sent with a submission or on request.`],
         ['Bonding', bondingNote()],
+        ['Safety', `${corCertified() ? 'Certificate of Recognition (COR) certified. ' : ''}Prime contractor under the Workers Compensation Act on institutional sites, with a site-specific safety plan per project. The safety programme, the exposure control plan and site safety records are sent with a submission or on request.`],
         ['Municipal licences', `${municipalLicences().join('; ')}.`],
       ].map(([label, value]) => <div key={label} className="grid sm:grid-cols-[200px_1fr] gap-x-6 gap-y-1 py-4">
         <dt className="font-semibold">{label}</dt>

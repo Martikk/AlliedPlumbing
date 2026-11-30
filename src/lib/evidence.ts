@@ -75,6 +75,16 @@ export function redSealOnStaff(): number {
   return figures.redSealOnStaff;
 }
 
+/** Whether Allied holds a Certificate of Recognition. Stated by Allied on
+ *  30 November 2026. COR is scored in public tenders and verified through a
+ *  certifying partner, so it is the one claim here that is kept behind a
+ *  flag rather than written into a page: turn it off and every mention goes
+ *  with it. The certifying partner and the year are not on file, so neither
+ *  is published. */
+export function corCertified(): boolean {
+  return figures.corCertified;
+}
+
 /** Commercial general liability limit, in dollars. */
 export function insuranceCGL(): number {
   return figures.insuranceCGL;
