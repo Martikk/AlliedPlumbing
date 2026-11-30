@@ -237,10 +237,16 @@ Allied's, because Allied was there and a folder is only paperwork — but if
 2026 was meant for the other four and Kumsheen slipped in with them, it is a
 one-word correction.
 
-**Still without a year, and not in either list:**
+**456 West 5th Avenue: 2026.** The plant table is now closed — seventeen
+rows, no blank cells — and a test holds it that way, so a plant added without
+a year fails the build rather than shipping a gap.
 
-- **456 West 5th Avenue** — the last blank cell in the plant table.
-- Collingwood School, Capilano University Birch Building, Herbert Spencer
-  ASHP Phase 1. All three are published as complete.
-- Crosstown Phase 1 and Phase 2 are published as in progress and correctly
-  carry no year.
+**Three complete projects still carry no year**, and none of them appears in
+the plant table, so nothing on a page is blank because of it:
+
+- Collingwood School
+- Capilano University, Birch Building
+- Herbert Spencer Elementary, ASHP Phase 1
+
+Crosstown Phase 1 and Phase 2 are published as in progress and correctly
+carry no year.

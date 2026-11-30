@@ -811,3 +811,24 @@ test('a stated renewal keeps the licence published and quietens the check', () =
   const about = readFileSync('dist/about/index.html', 'utf8');
   assert.ok(about.includes('Technical Safety BC'), 'the credentials section still renders');
 });
+
+/** The plant table on /services/boilers prints a year per row, and a blank
+ *  cell on the page a bidders list reads is worse than no column.
+ *
+ *  Every plant listed there now carries one, so this holds that: a project
+ *  added to PLANT_SCOPES without a year, or a year removed from one already
+ *  there, fails here rather than shipping a gap. Projects that are genuinely
+ *  in progress print their status instead, which is why the check is for an
+ *  empty cell rather than for a year specifically. */
+test('no row of the boiler plant table ships an empty When cell', () => {
+  const html = readFileSync('dist/services/boilers/index.html', 'utf8');
+  const rows = html.match(/<tr class="border-b border-neutral-200 align-top">[\s\S]*?<\/tr>/g) ?? [];
+  assert.ok(rows.length >= 17, `the plant table lost rows: ${rows.length}`);
+  for (const row of rows) {
+    const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(cell =>
+      cell[1].replace(/<[^>]+>/g, '').replace(/<!-- -->/g, '').trim(),
+    );
+    assert.equal(cells.length, 4);
+    assert.ok(cells[3], `${cells[0]} has no year or status in the plant table`);
+  }
+});
