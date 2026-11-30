@@ -241,6 +241,7 @@ const PLANT_SCOPES: { id: string; plant: string }[] = [
   { id: 'haro', plant: 'Viessmann CA3 condensing plant, 2.5 million BTU/h, serving heating and domestic hot water' },
   { id: 'glenayre', plant: 'New plant and building-wide DDC, with drives running three-phase pumps from single-phase power' },
   { id: 'nestor', plant: 'Condensing boilers, pumps and variable-speed drives, unit ventilator fans renewed overnight' },
+  { id: 'capilano-alder', plant: 'IBC SL40-399 condensing boiler replacing an atmospheric unit, with pneumatic controls converted to DDC' },
   { id: 'west-5th', plant: 'High-efficiency boilers, pressure-reducing valve and emergency stop upgrades' },
   { id: 'jervis', plant: 'Heating boilers and primary pumping, with domestic hot water and make-up air' },
   { id: 'halifax-7360', plant: 'Failed boiler replaced, new venting and valves, reprogrammed into the existing BMS' },

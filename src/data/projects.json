@@ -269,6 +269,61 @@
     "relatedService": "hvac"
   },
   {
+    "id": "capilano-alder",
+    "title": "Capilano University Alder Building — boiler replacement and controls upgrade",
+    "category": "Institutional",
+    "location": "North Vancouver, BC",
+    "client": "Capilano University",
+    "summary": "An atmospheric boiler replaced with a condensing plant, and the building's pneumatic controls converted to direct digital control under the same contract.",
+    "scope": [
+      "Removal of the existing Raypak H4-385A-EN atmospheric boiler, rated 380,000 BTU/h input and 304,000 BTU/h output.",
+      "Installation of an IBC SL40-399 G3 wall-hung condensing boiler, 399,000 BTU/h input, modulating at 10:1 turndown with sealed direct-vent combustion.",
+      "Gas supply and boiler supply and return piping modified; the atmospheric metal vent removed and a correctly sized flue run in the existing chase.",
+      "A dedicated circulating pump for the new boiler, with the building's existing circulating pump and expansion tank kept on the common-area heating loop.",
+      "Pneumatic actuation and thermostats on air handling units AHU-1 and AHU-2 converted to direct digital control.",
+      "Delta DDC controllers integrated to the campus building management system over BACnet."
+    ],
+    "heading": "Why the controls had to change with the boiler",
+    "overview": "The Alder Building was heated by a single atmospheric boiler running at about 80 per cent combustion efficiency on its nameplate, under pneumatic actuation and a standalone aquastat. Nothing about the heating plant reached the campus building management system, so facilities could neither trend it nor see it fail.",
+    "approach": "Allied quoted the two scopes as one design-build contract rather than as a boiler job with a controls job behind it. A condensing boiler under an aquastat is a condensing boiler with its outdoor reset, its modulation and its alarms switched off: the efficiency on the nameplate is only reachable if something is allowed to ask for lower water. The controls work was carried out by our building-management subcontractor on the campus-standard Delta platform, so the new plant and both air handling units arrived on the system the university already runs rather than on a second one.",
+    "planning": [
+      "Replacing an atmospheric boiler with a condensing appliance, including venting and combustion air.",
+      "Converting pneumatic HVAC controls to direct digital control in an occupied building.",
+      "Integrating a new plant into an existing campus building management system."
+    ],
+    "delivery": "",
+    "projectManager": "Alex Martishyn",
+    "outcome": "The boiler and gas permits were taken out in November 2026 and the plant was commissioned on Technical Safety BC's gas equipment and boiler commissioning form. The boiler and both air handling units are now visible, trendable and alarmed on the campus building management system, which the building had never had.",
+    "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png",
+    "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+    "featured": false,
+    "contractType": "Design-build",
+    "engineer": "",
+    "valueRange": "",
+    "duration": "",
+    "challenge": "",
+    "result": "",
+    "gallery": [],
+    "quote": null,
+    "imageAlt": "",
+    "year": "2026",
+    "challenges": [
+      {
+        "title": "A new flue through an existing chase",
+        "text": "A sealed-combustion condensing boiler cannot share the atmospheric vent it replaces. The old metal vent came out and a correctly sized flue went up the chase that was already there, which kept the work inside the mechanical room rather than on the roof."
+      },
+      {
+        "title": "Keeping the loop the building already had",
+        "text": "The distribution loop and the expansion tank were sound, so both stayed. The new boiler took its own dedicated circulating pump and the existing building pump carried on serving the common-area heating loop unchanged, which kept the change at the plant rather than through the building."
+      },
+      {
+        "title": "Pneumatics at end of life",
+        "text": "The pneumatic actuation on the two air handling units could not monitor, trend or optimise anything. Converting it was what let the new boiler's reset and modulation actually be used, which is why the two scopes were priced and executed together instead of one of them waiting for next year's budget."
+      }
+    ],
+    "relatedService": "boilers"
+  },
+  {
     "id": "herbert-spencer-ashp",
     "title": "Herbert Spencer Elementary — air-source heat pump upgrade, Phase 1",
     "category": "Institutional",

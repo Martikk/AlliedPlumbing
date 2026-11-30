@@ -119,6 +119,27 @@ the regulated Technical Safety BC licence is what belongs in it.
 If the insurance limit changed on renewal, say so — $5,000,000 is read off
 certificate 25-016 and carried forward on the word that cover is continuous.
 
+### The Alder Building page is live, 30 November 2026
+
+`/projects/capilano-alder` is written from quote 41713-R1, the installation
+permits and the commissioning form: the Raypak H4-385A-EN out, an IBC
+SL40-399 G3 condensing boiler in, the flue rerun in the existing chase, and
+the pneumatic controls on AHU-1 and AHU-2 converted to Delta DDC on the
+campus BMS over BACnet. It is the twentieth project page and the first one
+filed as design-build.
+
+Three things from that folder are deliberately not on the page:
+
+- **The price.** The quote is marked confidential and no project value is
+  published anywhere on the site without the owner's say-so.
+- **The university's contact.** A named facilities director belongs in a
+  submission, not on a web page.
+- **The BMS subcontractor's name.** Naming another firm's work is their
+  call, not ours. Say the word and the page can credit them.
+
+What would finish it: a photograph of the new plant, and Capilano's
+agreement to a sentence about how the project went.
+
 ### Read out of `7- Projects - All Projects Information`, 29 November 2026
 
 Allied asked for these folders to be read. The short version: **nothing in

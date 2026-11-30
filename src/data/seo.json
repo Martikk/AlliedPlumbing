@@ -274,5 +274,9 @@
   "/blog/strata-boiler-replacement-planning": {
     "title": "Strata Boiler Replacement: A Council's Planning Guide",
     "description": "How a BC strata council plans a central boiler or hot water replacement: condition assessment, priced options, the vote, lead times and owner notices."
+  },
+  "/projects/capilano-alder": {
+    "title": "Capilano University Alder Building Boiler and Controls",
+    "description": "An atmospheric boiler replaced by an IBC condensing boiler, and pneumatic controls converted to DDC on the campus BMS. North Vancouver, 2026."
   }
 }

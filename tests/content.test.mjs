@@ -5,8 +5,10 @@ const projects = JSON.parse(readFileSync('src/data/projects.json','utf8'));
 const seo = JSON.parse(readFileSync('src/data/seo.json','utf8'));
 
 test('all documented case studies have a unique route and matching search title', () => {
-  assert.equal(projects.length, 19);
-  assert.equal(new Set(projects.map(project=>project.id)).size, 19);
+  // A floor, not a count: the catalogue grows as projects are written up,
+  // and every one of them still has to clear the checks below.
+  assert.ok(projects.length >= 20, `only ${projects.length} projects`);
+  assert.equal(new Set(projects.map(project=>project.id)).size, projects.length);
   for (const project of projects) {
     assert.ok(project.scope.length >= 3);
     // Audit A-04/A-06: the search title no longer mirrors the H1 verbatim —
