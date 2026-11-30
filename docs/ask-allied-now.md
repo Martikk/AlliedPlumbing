@@ -219,3 +219,28 @@ folder said.
 
 On `/services/boilers` the plant table has a "When" column, so a missing year
 shows as a blank cell on the page a bidders list reads.
+
+### Years, second pass — 30 November 2026
+
+**2026** for Glenayre, Nestor, 1501 Haro Street, Kumsheen and Myrtle Philip.
+The plant table on `/services/boilers` now has one blank cell left instead of
+five.
+
+Four of those five agree with their own paperwork: Glenayre's DDC submittal is
+dated September 2026, Myrtle Philip's tender award June 2026, 1501 Haro's work
+agreement April 2026, and Nestor was still filed as on-going.
+
+**Kumsheen is the exception, and it is recorded rather than argued.** Its
+project checklist is dated 14 September 2023, its punch lists later that
+month, and its folder sits under completed-2024. The published year is
+Allied's, because Allied was there and a folder is only paperwork — but if
+2026 was meant for the other four and Kumsheen slipped in with them, it is a
+one-word correction.
+
+**Still without a year, and not in either list:**
+
+- **456 West 5th Avenue** — the last blank cell in the plant table.
+- Collingwood School, Capilano University Birch Building, Herbert Spencer
+  ASHP Phase 1. All three are published as complete.
+- Crosstown Phase 1 and Phase 2 are published as in progress and correctly
+  carry no year.

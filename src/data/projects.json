@@ -160,7 +160,8 @@
       }
     ],
     "relatedService": "boilers",
-    "outcomeLine": "A new boiler plant and building-wide DDC, with variable frequency drives running three-phase pumps from a single-phase supply — École Glenayre Elementary, School District No. 43 (Coquitlam)."
+    "outcomeLine": "A new boiler plant and building-wide DDC, with variable frequency drives running three-phase pumps from a single-phase supply — École Glenayre Elementary, School District No. 43 (Coquitlam).",
+    "year": 2026
   },
   {
     "id": "collingwood",
@@ -829,7 +830,8 @@
       }
     ],
     "relatedService": "boilers",
-    "outcomeLine": "Condensing boilers, pumps and drives, with unit ventilator fans, damper actuators and freeze protection renewed overnight — École Nestor Elementary, School District No. 43 (Coquitlam)."
+    "outcomeLine": "Condensing boilers, pumps and drives, with unit ventilator fans, damper actuators and freeze protection renewed overnight — École Nestor Elementary, School District No. 43 (Coquitlam).",
+    "year": 2026
   },
   {
     "id": "myrtle-philip",
@@ -886,7 +888,8 @@
       }
     ],
     "relatedService": "hvac",
-    "outcomeLine": "A hydronic buffer tank, variable-speed pumping, duct-mounted coils and DDC delivered against a specified points list — School District No. 48 (Sea to Sky), Whistler."
+    "outcomeLine": "A hydronic buffer tank, variable-speed pumping, duct-mounted coils and DDC delivered against a specified points list — School District No. 48 (Sea to Sky), Whistler.",
+    "year": 2026
   },
   {
     "id": "jervis",
@@ -1115,7 +1118,8 @@
     ],
     "outcomeLine": "Rooftop gas units replaced with a variable refrigerant flow heat pump system, three outdoor units and a rebuilt electrical service — School District No. 74 (Gold Trail).",
     "contractType": "Prime contractor",
-    "relatedService": "hvac"
+    "relatedService": "hvac",
+    "year": 2026
   },
   {
     "id": "belgravia",
@@ -1179,6 +1183,7 @@
     ],
     "outcomeLine": "A Viessmann Vitocrossal 200 heating boiler at Paul Plaza, 1501 Haro Street — Starlight Investments, Vancouver.",
     "contractType": "Prime contractor",
-    "relatedService": "boilers"
+    "relatedService": "boilers",
+    "year": 2026
   }
 ]

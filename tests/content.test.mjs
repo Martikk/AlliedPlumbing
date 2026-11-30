@@ -553,7 +553,18 @@ test('Kumsheen and Belgravia publish their evidenced facts and nothing else', ()
   const kumsheen = byId('kumsheen');
   assert.equal(kumsheen.client, 'School District No. 74 (Gold Trail)');
   assert.equal(kumsheen.location, 'Lytton, BC');
-  assert.equal(kumsheen.year, undefined, 'Kumsheen was not in the year list and has none');
+  // 2026, stated by Allied on 30 November 2026 along with Glenayre, Nestor,
+  // Myrtle Philip and 1501 Haro.
+  //
+  // Worth knowing if this is ever questioned: Kumsheen is the one of those
+  // five that its own paperwork does not support. Its project checklist is
+  // dated 14 September 2023, its punch lists later that month, and the
+  // folder sits under completed-2024. The other four are consistent with
+  // 2026 — Glenayre's DDC submittal is September 2026, Myrtle Philip's
+  // tender award June 2026, 1501 Haro's work agreement April 2026. The
+  // figure published is Allied's, because they were there and the folder is
+  // only paperwork, but the discrepancy is recorded rather than buried.
+  assert.equal(kumsheen.year, 2026);
   const kumsheenText = JSON.stringify(kumsheen);
   assert.ok(/Samsung DVM S/.test(kumsheenText), 'the equipment is named, as it is elsewhere');
   assert.ok(/trench/.test(kumsheenText), 'the electrical scope is the point of the page');
