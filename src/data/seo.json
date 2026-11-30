@@ -290,5 +290,13 @@
   "/projects/stoney-creek": {
     "title": "Stoney Creek School Heating Plant Replacement",
     "description": "A four boiler heating plant with new pumping, venting, chimney cap and gas piping, abated and seismically restrained. Burnaby, BC."
+  },
+  "/projects/kumsheen": {
+    "title": "Kumsheen School HVAC Upgrade — Allied",
+    "description": "Rooftop gas units replaced with a variable refrigerant flow heat pump system and a rebuilt electrical service. School District No. 74, Lytton, BC."
+  },
+  "/projects/belgravia": {
+    "title": "The Belgravia Mechanical Upgrade, Stage 2",
+    "description": "Two Viessmann condensing boilers, an air handler, booster expansion at 158 psi and a controls upgrade in a thirty storey Burnaby tower."
   }
 }

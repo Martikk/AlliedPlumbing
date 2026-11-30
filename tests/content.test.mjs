@@ -519,3 +519,72 @@ test('the projects read from the folders publish the facts and none of the priva
     assert.ok(!published.includes(secret), `${secret} must never be published`);
   }
 });
+
+/** Two more projects read out of the folders on 30 November 2026.
+ *
+ *  Kumsheen gives School District No. 74 (Gold Trail) its first project page,
+ *  the same upgrade Stoney Creek gave Burnaby. Belgravia is published with the
+ *  building named and the owner described, which is the pattern 945 Jervis and
+ *  7360 Halifax already set: the building is a street address, the owner is
+ *  not ours to publish.
+ *
+ *  Neither carries a year. The folders file by year and 1501 Haro showed that
+ *  is not evidence of completion. */
+test('Kumsheen and Belgravia publish their evidenced facts and nothing else', () => {
+  const byId = id => projects.find(project => project.id === id);
+
+  const kumsheen = byId('kumsheen');
+  assert.equal(kumsheen.client, 'School District No. 74 (Gold Trail)');
+  assert.equal(kumsheen.location, 'Lytton, BC');
+  assert.equal(kumsheen.year, undefined, 'no completion year is evidenced');
+  const kumsheenText = JSON.stringify(kumsheen);
+  assert.ok(/Samsung DVM S/.test(kumsheenText), 'the equipment is named, as it is elsewhere');
+  assert.ok(/trench/.test(kumsheenText), 'the electrical scope is the point of the page');
+
+  const belgravia = byId('belgravia');
+  assert.equal(belgravia.client, 'Strata corporation', 'the owner is described, not named');
+  assert.equal(belgravia.year, undefined, 'no completion year is evidenced');
+  const belgraviaText = JSON.stringify(belgravia);
+  assert.ok(/Vitocrossal 200 CM2-400/.test(belgraviaText));
+  assert.ok(/158 psi/.test(belgraviaText), 'the pressure is what tells you it is a tall building');
+  assert.ok(/Legionella control schedule/.test(belgraviaText));
+
+  // The folders these came from also hold prices, subtrade names, an owner's
+  // representative, a commissioning firm and named individuals. None of it is
+  // ours to publish, and the strata's plan number and manager are not either.
+  const published = JSON.stringify([kumsheen, belgravia]);
+  for (const secret of ['SES', 'Simpsons', 'TDR', 'REW', 'Westar', 'Quickbond', 'Walker',
+    'Kane', 'Geoclima', 'Ainsworth', 'Aarc', 'Sheret', 'Howard Kallner', 'Sobczyk',
+    'LMS2404', 'Stratawest', '6838', '1117180', '206699']) {
+    assert.ok(!published.includes(secret), `${secret} must never be published`);
+  }
+});
+
+/** A project page must not claim a school district Allied does not state.
+ *
+ *  `schoolDistricts()` reads the owner's stated list and the trust strip
+ *  publishes its length; `districtsWithProjects()` derives from the project
+ *  clients. If a project ever names a district outside the stated list, the
+ *  page and the headline figure disagree and the figure is the one a reader
+ *  would have trusted. There are completed projects in the folders for at
+ *  least one district that is not on the stated list, so this is a live
+ *  hazard rather than a theoretical one. */
+test('no project page claims a school district outside the stated list', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  const stated = new Set(figures.schoolDistricts.map(district => String(district.no)));
+  for (const project of projects) {
+    const number = project.client.match(/School District No\. (\d+)/)?.[1];
+    if (!number) continue;
+    assert.ok(
+      stated.has(number),
+      `${project.id} names district ${number}, which company-figures.json does not state`,
+    );
+  }
+  // Gold Trail now has a page, so seven of the nine are clickable evidence.
+  const withPages = new Set(
+    projects
+      .map(project => project.client.match(/School District No\. (\d+)/)?.[1])
+      .filter(Boolean),
+  );
+  assert.ok(withPages.has('74'), 'Gold Trail must now have a project page');
+});

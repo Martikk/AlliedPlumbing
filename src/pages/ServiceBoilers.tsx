@@ -244,6 +244,7 @@ const PLANT_SCOPES: { id: string; plant: string }[] = [
   { id: 'nestor', plant: 'Condensing boilers, pumps and variable-speed drives, unit ventilator fans renewed overnight' },
   { id: 'maple-creek', plant: 'IBC condensing boiler package, Grundfos pumping, Caleffi low loss header, new venting' },
   { id: 'stoney-creek', plant: 'Four boilers on a new rack, Grundfos and Armstrong pumping, new venting and chimney cap' },
+  { id: 'belgravia', plant: 'Two Viessmann Vitocrossal 200 CM2-400 condensing boilers, with domestic water booster expansion and a controls upgrade' },
   { id: 'capilano-alder', plant: 'IBC SL40-399 condensing boiler replacing an atmospheric unit, with pneumatic controls converted to DDC' },
   { id: 'west-5th', plant: 'High-efficiency boilers, pressure-reducing valve and emergency stop upgrades' },
   { id: 'jervis', plant: 'Heating boilers and primary pumping, with domestic hot water and make-up air' },

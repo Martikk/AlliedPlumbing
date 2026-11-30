@@ -559,3 +559,52 @@ section says it is.
    2264 Birch Street, the four SD48 jobs, SD63 Saanichton and Kumsheen School
    (SD74, which would upgrade the Gold Trail entry the same way Stoney Creek
    upgraded Burnaby). Which should be written up next?
+
+## Two more projects written up, 30 November 2026
+
+- **Kumsheen School**, `/projects/kumsheen`. School District No. 74 (Gold
+  Trail), Lytton. Rooftop units removed by crane and replaced with a Samsung
+  DVM S variable refrigerant flow system, three outdoor units on a new pad
+  inside a chain link enclosure, new ductwork including the gym, refrigerant
+  piping, condensate drainage, and an electrical scope that carried the
+  project: a trench for electrical and telecommunications, a pole removed and
+  electrical encased in concrete through the crawlspace. The crew was
+  accommodated on site. **This is the first SD74 page**, so Gold Trail joins
+  Burnaby in becoming clickable evidence rather than folder evidence — seven of
+  the nine districts now have a project page, leaving only Surrey (36) and
+  Maple Ridge – Pitt Meadows (42) resting on folders.
+- **The Belgravia, Stage 2**, `/projects/belgravia`. Burnaby, a thirty storey
+  tower from the mid nineties. Two Viessmann Vitocrossal 200 CM2-400 boilers
+  against a specification asking 94 per cent or better at design conditions, a
+  Klimor EVO-S 0480 air handler, Wessels FTX403 booster expansion tanks at
+  158 psi, hallway grills and dampers, and the controls work that carries the
+  page: DHW heat exchanger valves changed from on/off to modulating, the
+  deadband narrowed, tank stratification control and a Legionella control
+  schedule put on the operator's screen, the domestic water boosters brought
+  onto BACnet, and a radiant pump locked out above 20 °C outdoor air. Closed
+  out against an independent commissioning engineer's deficiency list.
+  Published with the building named and the owner described as a strata
+  corporation, which is the pattern 945 Jervis and 7360 Halifax already set.
+
+**Not published from these two folders:** every price, every subtrade name,
+the owner's representative, the commissioning firm, the named individuals on
+the correspondence, and the strata's plan number and management company.
+
+### Now open, from this reading
+
+5. **Dominion 500 Royal Avenue is not written up**, and cannot be from what is
+   in its folder: the commissioning forms are blank templates and the only
+   written quote in it is for a different building (1896 Marine Drive, Ocean
+   Walk). What was the scope and the equipment at Dominion?
+6. **The Belgravia's completion date and stage numbering.** Stage 2 is written
+   up; what did Stage 1 cover, and is there a Stage 3?
+7. **A tenth school district.** There is a completed project folder for
+   **SD63 (Saanich) — Saanichton Learning Centre boiler plant upgrade**, and
+   SD63 is not among the nine districts stated in `company-figures.json`. The
+   site publishes "nine school districts" from that list, so either the list
+   is out of date or that project belongs to someone else's contract. Nothing
+   has been changed and no page names SD63 — a test now blocks any project
+   page from naming a district the figures file does not state. Please confirm
+   the number, and the SD48 jobs in the same folder (Pemberton Secondary,
+   Squamish Elementary, the district office RTU and the Howe Sound library)
+   are also unwritten.
