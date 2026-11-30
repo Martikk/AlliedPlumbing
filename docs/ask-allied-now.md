@@ -603,14 +603,12 @@ Not published: the tender number, the boiler serials and registration, the
 prices, and anything from the asbestos survey beyond the fact that one came
 with the tender.
 
-### Two short asks
+### Years: declined, and that is recorded
 
-- **A year for Dunbar.** The invitation to tender is dated 9 January 2017 and
-  the boilers' data reports say built 2017, but year built is not a
-  completion date. Without one the project is off the plant table on
-  `/services/boilers` — a test blocks a blank cell there — though the page
-  itself is live and linked from `/projects`.
-- **A year for `/projects/chesterfield`**, the repipe, for the same reason.
+Dunbar and the 510 Chesterfield repipe are published without a year, by
+decision on 30 November 2026. Dunbar therefore stays off the plant table on
+`/services/boilers`, where a test blocks a blank cell; both pages are live
+and linked from `/projects`.
 
 ### Still in the folders, unwritten
 
@@ -618,3 +616,29 @@ with the tender.
 Park Metro, 1265 Beach, 5562 Balsam, the Bentall booster pump, Signal Hill's
 well system and the West Van Secondary acid drain all hold real documents.
 Say the word and they get the same treatment.
+
+
+---
+
+## Signal Hill Elementary published
+
+`/projects/signal-hill`. A school in Pemberton supplied from **its own wells**
+rather than a municipal main, with welded stainless steel schedule 40
+distribution — 6-inch and 4-inch mains, slip-on flanges, eight 4-inch gate
+valves so sections isolate without taking the school off water, threaded
+outlets for instrumentation, seismic supports and insulation.
+
+It is the second project on `/services/commercial-plumbing`, which a week ago
+had one, and the only one on the site about a potable supply a building owns
+rather than buys.
+
+The page explains why stainless gets specified on a well supply — groundwater
+can carry iron, manganese, dissolved CO₂ or a low pH, any of which works on
+copper or galvanised over years — and is careful to put that as the general
+reason rather than as a reading of this school's water. The well report in the
+folder is a scan with no text in it, so nothing was taken from it.
+
+Not published: supplier names, pricing, the principal's name, or anything
+from the well report.
+
+**No year**, like the last two.

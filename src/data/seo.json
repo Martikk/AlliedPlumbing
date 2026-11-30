@@ -318,5 +318,9 @@
   "/projects/dunbar": {
     "title": "Dunbar Community Centre Boiler Replacement",
     "description": "A Viessmann Vitocrossal and Vitodens 200 plant, seismically restrained, for a City of Vancouver community centre, won on public tender."
+  },
+  "/projects/signal-hill": {
+    "title": "Signal Hill Elementary Well Water System",
+    "description": "Welded stainless steel distribution for a school supplied from its own wells, isolatable by section and seismically restrained. Pemberton, BC."
   }
 }

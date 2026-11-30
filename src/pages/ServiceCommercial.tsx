@@ -133,6 +133,11 @@ export default function ServiceCommercial() {
         ]}
         cases={[
           {
+            to: '/projects/signal-hill',
+            label: 'Signal Hill Elementary',
+            note: 'welded stainless distribution for a school supplied from its own wells rather than a municipal main.',
+          },
+          {
             to: '/projects/chesterfield',
             label: '510 Chesterfield Avenue',
             note: 'every domestic hot, cold and recirculation line replaced across 19 suites and 104 fixtures, with people living in the building.',
