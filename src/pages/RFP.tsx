@@ -2,7 +2,7 @@ import { Link } from '../lib/navigation';
 import Credentials from '../components/Credentials';
 import { associations, bondingNote, boilerPlantsReplaced, corCertified, insuranceCGL, municipalLicences, tickets, workSafeBCClearance } from '../lib/evidence';
 import { licensedSummary } from '../lib/credentials';
-import { ADDRESS, EMAIL_QUOTE, LEGAL_NAME, PHONE, PHONE_HREF, yearsInBusiness } from '../config';
+import { ADDRESS, EMAIL_QUOTE, ESTIMATING, LEGAL_NAME, PHONE, PHONE_HREF, yearsInBusiness } from '../config';
 
 /** The page an institutional buyer lands on when they already know the name.
  *
@@ -50,6 +50,7 @@ export default function RFP() {
         ['Safety', `${corCertified() ? 'Certificate of Recognition (COR) certified. ' : ''}Prime contractor under the Workers Compensation Act on institutional sites, with a site-specific safety plan per project.${workSafeBCClearance() ? ' A current WorkSafeBC clearance letter is held.' : ''} The safety programme, the exposure control plan and site safety records are sent with a submission or on request.`],
         ['Municipal licences', `${municipalLicences().join('; ')}.`],
         ['Industry membership', `${associations().join('; ')}.`],
+        ['Estimating contact', `${ESTIMATING.name}, ${ESTIMATING.role} — ${ESTIMATING.email}. A bidders list wants a person rather than a shared inbox; the general address below reaches the same desk.`],
         ['Plant replacement volume', `About ${boilerPlantsReplaced()} boiler plants in the last ten years, at a rate of one every two months.`],
       ].map(([label, value]) => <div key={label} className="grid sm:grid-cols-[200px_1fr] gap-x-6 gap-y-1 py-4">
         <dt className="font-semibold">{label}</dt>

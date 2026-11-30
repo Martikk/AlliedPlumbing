@@ -832,3 +832,67 @@ test('no row of the boiler plant table ships an empty When cell', () => {
     assert.ok(cells[3], `${cells[0]} has no year or status in the plant table`);
   }
 });
+
+/** The licence class, read from Allied's own Technical Safety BC account
+ *  listing on 30 November 2026. The public register search had not shown it.
+ *
+ *  The same listing corrected the gas licence: the 2028 date on file was the
+ *  pending renewal row, not the active term, which ends 3 January 2027. That
+ *  is the kind of error that only shows up when the primary source is read
+ *  properly, and it was publishing a licence as current for a year longer
+ *  than the register says. */
+test('the licences carry the class and the term the register actually shows', () => {
+  const credentials = JSON.parse(readFileSync('src/data/credentials.json', 'utf8'));
+  const by = Object.fromEntries(credentials.licences.map(l => [l.number, l]));
+  assert.equal(by.LBP0208185.class, 'Class A');
+  assert.equal(by.LBP0211080.class, 'Class REF');
+  assert.equal(by.LGA0004446.expires, '2027-01-03', 'the active term, not the pending one');
+  assert.deepEqual(
+    { issued: by.LGA0004446.renewalPending.issued, expires: by.LGA0004446.renewalPending.expires },
+    { issued: '2027-01-03', expires: '2028-01-03' },
+  );
+  // The gas contractor licence has no class by design — its scope is set by
+  // the certificate of qualification of whoever does the work.
+  assert.ok(!by.LGA0004446.class);
+
+  const about = readFileSync('dist/about/index.html', 'utf8');
+  for (const label of ['Class A', 'Class REF']) {
+    assert.ok(about.includes(label), `${label} must be shown beside its licence`);
+  }
+  // The numbers stay off the page, class or no class.
+  for (const licence of credentials.licences) {
+    assert.ok(!about.includes(licence.number), `${licence.number} must not be rendered`);
+  }
+});
+
+/** The LinkedIn company page is in `sameAs`; the Google Business Profile is
+ *  not, because nobody has sent its link and a search result is not a profile
+ *  URL. Pointing `sameAs` at the wrong page is worse than pointing it
+ *  nowhere. */
+test('sameAs carries the profile we were given and nothing we guessed', () => {
+  const html = readFileSync('dist/index.html', 'utf8');
+  const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map(match => JSON.parse(match[1]));
+  const business = schemas.find(item => [item['@type']].flat().includes('HVACBusiness'));
+  assert.ok(business, 'the organisation schema is still there');
+  assert.deepEqual(business.sameAs, ['https://www.linkedin.com/company/allied-plumbing-bc/']);
+  // Reviews are never published as structured data, however good they are.
+  assert.ok(!('aggregateRating' in business), 'no aggregateRating, ever');
+  assert.ok(!('review' in business), 'no review markup, ever');
+});
+
+/** The outreach templates exist and keep their own rules: they never script a
+ *  client's words, never offer anything for a review, and never carry a
+ *  contract value. */
+test('the outreach templates ask for nothing they should not', () => {
+  const templates = readFileSync('docs/editorial/outreach-templates.md', 'utf8');
+  assert.ok(templates.includes('Template A'), 'the review-request templates are there');
+  assert.ok(templates.includes('Template D'), 'the LinkedIn templates are there');
+  assert.ok(
+    /never put words in a client's mouth/i.test(templates),
+    'the rule that makes the rest work is stated',
+  );
+  for (const bad of ['five stars', '5 stars', 'gift card', 'in exchange for', 'discount if you']) {
+    assert.ok(!templates.toLowerCase().includes(bad), `${bad} must not appear`);
+  }
+});

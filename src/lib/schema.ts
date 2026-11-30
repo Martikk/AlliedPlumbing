@@ -1,4 +1,4 @@
-import { ADDRESS, EMAIL_INFO, LEGAL_NAME, PHONE, SERVICE_AREA_CITIES } from '../config';
+import { ADDRESS, EMAIL_INFO, LEGAL_NAME, PHONE, PROFILES, SERVICE_AREA_CITIES } from '../config';
 import policy from './site-policy.json';
 import { canonicalURL } from './site-url';
 
@@ -11,9 +11,13 @@ import { canonicalURL } from './site-url';
  * spec) so the Article `publisher` references already in the build keep
  * resolving.
  *
- * OPEN: `geo` is omitted rather than guessed, and `sameAs` is empty until the
- * Google Business Profile is claimed (I-05). Both are valid absences — a wrong
- * coordinate is worse than none. See docs/audit/open-items.md (Q4, I-05). */
+ * `sameAs` now carries the LinkedIn company page, supplied 30 November 2026.
+ * The Google Business Profile exists but nobody has sent its link, so it is
+ * still absent: a search result is not a profile URL, and pointing `sameAs` at
+ * the wrong page is worse than pointing it nowhere.
+ *
+ * OPEN: `geo` is omitted rather than guessed — a wrong coordinate is worse
+ * than none. See docs/audit/open-items.md (Q4, I-05). */
 
 export const ORG_ID = `${policy.origin}/#business`;
 
@@ -41,6 +45,7 @@ export function organizationSchema() {
       addressCountry: ADDRESS.country,
     },
     areaServed: AREA_SERVED,
+    sameAs: [...PROFILES],
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',

@@ -128,7 +128,10 @@ const routes = Object.keys(seo).length;
     // showed and keeps saying when it was read. Repeating the warning every
     // build after the answer has been given is how a real warning stops
     // being read.
-    if (licence.renewalStatedOn) continue;
+    // A renewal already in flight is not a warning. LBP0208185 is Allied's
+    // word; LGA0004446 shows a pending term in their Technical Safety BC
+    // account, dated 3 January 2027 to 3 January 2028.
+    if (licence.renewalStatedOn || licence.renewalPending) continue;
     if (licence.expires <= now)
       warnings.push(`${licence.number} expired on ${licence.expires} and is no longer published`);
     else if (licence.expires <= horizon)

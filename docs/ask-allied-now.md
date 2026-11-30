@@ -31,10 +31,9 @@ Item 2 (head count) was skipped.
   years. If the answer meant individual boilers, the true number of plants is
   four to six times lower. One word settles it, and it is on a page a bidders
   list reads.
-- **b. Which Liam, and what address?** Liam is named as the estimating contact
-  for bidders lists. The project documents carry two Liams. A full name and
-  the email address to publish would let `/rfp` name a person instead of a
-  generic inbox.
+- ~~**b. Which Liam, and at what address?**~~ **Liam Dillon, HVAC/R Manager,
+  l.dillon@allied-plumbing.ca.** Named on `/rfp` as the estimating contact.
+
 - **c. Nick on the maintenance terms.** Item 6 — response target per
   programme level, after-hours rate, notice period, invoicing schedule and
   the pre-approval threshold — went to Nick. Those five numbers are the last
@@ -169,9 +168,12 @@ documents already in the folders without any reply:
 
 ### Still needed, and short
 
-- **a. One boiler every two months — plants or appliances?** Still the one that
-  matters most, because it is sixty plants on a page a bidders list reads.
-- **b. Which Liam, and at what address?**
+- ~~**a. One boiler every two months — plants or appliances?**~~ **Plants.**
+  The sixty on `/services/boilers` stands.
+
+- ~~**b. Which Liam, and at what address?**~~ **Liam Dillon, HVAC/R Manager,
+  l.dillon@allied-plumbing.ca.** Named on `/rfp` as the estimating contact.
+
 - **c. Nick on the five maintenance numbers.**
 - **d. The certificates themselves** — 2026 insurance, WorkSafeBC clearance,
   Surrey and North Vancouver licences. These still gate the prequalification
@@ -179,15 +181,18 @@ documents already in the folders without any reply:
 - ~~**e. Completion years.**~~ **Settled** — 2023 across the list, 2024 for
   Howe Sound, 2026 for the last six. The plant table has no blank cells.
 
-- **f. The new licence number** for the boiler, pressure vessel and
-  refrigeration licence, so the register entry can be read once and the term
-  on file replaced. Not a nag — one number, once.
+- ~~**f. The new licence number.**~~ **Read from your Technical Safety BC
+  account instead**, which also corrected two things on file. See below.
+
 - **g. Dominion 500 Royal Avenue.** Two Viessmann Vitocrossal 200 boilers is
   enough for the equipment line but not for a page: who was the client, and
   is it residential, commercial or institutional?
-- **h. The Google Business Profile and LinkedIn URLs.** "Add" was the answer,
-  but no addresses came with it. Paste the two links and they go into the
-  structured data.
+- **h. The Google Business Profile link.** LinkedIn is in. The profile
+  exists — Burnaby address, the right phone — but a search result is not a
+  profile URL, so `sameAs` points at LinkedIn alone until you send the link
+  from the profile dashboard. The same dashboard has the short review link
+  the email templates need.
+
 - **i. Herbert Spencer phase 2** — the heat pump make and capacity. The answer
   was cut off mid-word.
 
@@ -244,3 +249,36 @@ the plant table, so nothing on a page is blank because of it:
 
 Crosstown Phase 1 and Phase 2 are published as in progress and correctly
 carry no year.
+
+
+---
+
+## From the Technical Safety BC account listing, 30 November 2026
+
+Reading your own account listing corrected two things and added one.
+
+- **The gas licence was published with the wrong expiry.** The 3 January 2028
+  date on file was the **pending** renewal row. The active term ends
+  **3 January 2027**, and the pending one runs from then to 2028. Both are now
+  recorded, and the warning is off because a renewal already in the system is
+  not something to chase.
+- **The boiler and pressure vessel licence is Class A**, and the refrigeration
+  licence is Class REF. The public register search never showed the class;
+  your account does. Both are now on `/about` beside their licence, which is
+  scope rather than an identifier, so it is shown where the number is not.
+- **One thing worth your eye.** That listing shows LBP0208185 — the Class A
+  boiler and pressure vessel licence, the one covering the core project work —
+  as **Active with "Renewal available", term ending 14 December 2026**. You
+  said it is renewed under a new licence. The listing you sent does not show
+  that renewal yet. Nothing on the site chases it and nothing will, but it is
+  two weeks away and it is the licence the school work runs under.
+
+## Outreach templates — built
+
+`docs/editorial/outreach-templates.md` carries plan sections 10d and 10f:
+three review-request emails (strata, institutional, emergency call-out) and
+four LinkedIn post templates (a finished project, a technical argument,
+hiring, a credential), with the rules that keep them from backfiring.
+
+To use the email templates you need **the short review link** from the Google
+Business Profile dashboard — Read reviews, then Get more reviews.

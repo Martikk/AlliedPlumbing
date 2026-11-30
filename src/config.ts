@@ -5,6 +5,21 @@ export const PHONE = '604-731-1000';
 export const PHONE_HREF = 'tel:+16047311000';
 export const EMAIL_INFO = 'info@allied-plumbing.ca';
 export const EMAIL_QUOTE = 'quote@allied-plumbing.ca';
+/** The named estimating contact for bidders lists, given by Allied on
+ *  30 November 2026. A prequalification administrator wants a person, not a
+ *  shared inbox, and this is the one place that name and address are written
+ *  down, so a change of estimator is one edit rather than a search. */
+export const ESTIMATING = {
+  name: 'Liam Dillon',
+  role: 'HVAC/R Manager',
+  email: 'l.dillon@allied-plumbing.ca',
+} as const;
+
+/** Profiles the structured data points at with `sameAs`. The LinkedIn company
+ *  page was supplied on 30 November 2026. The Google Business Profile exists
+ *  — it carries the Burnaby address and the phone number — but nobody has
+ *  sent its link, so it is absent rather than guessed from a search result. */
+export const PROFILES = ['https://www.linkedin.com/company/allied-plumbing-bc/'] as const;
 
 /** Audit I-08 — one display name, used identically here, on the Google
  *  Business Profile, HomeStars, LinkedIn and every directory. The legal name

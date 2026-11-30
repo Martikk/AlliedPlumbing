@@ -88,6 +88,16 @@ export default function Credentials() {
                 </div>
                 <dt className="relative mt-4 text-lg font-bold leading-snug">
                   {licence.label}
+                  {/* The class is scope, not an identifier: it says what the
+                      licence covers rather than which licence it is, so it is
+                      shown where the number is not. Read from Allied's own
+                      Technical Safety BC account listing on 30 November 2026;
+                      the public register search did not show it. */}
+                  {'class' in licence && licence.class && (
+                    <span className="ml-2 align-middle rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-slate-700">
+                      {licence.class}
+                    </span>
+                  )}
                 </dt>
                 <dd className="relative mt-3 border-t border-neutral-100 pt-3 text-neutral-700 leading-relaxed">
                   {licence.scope}

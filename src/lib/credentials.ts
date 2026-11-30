@@ -55,7 +55,10 @@ export function currentLicences(on: Date = new Date()): Licence[] {
 export function expiringSoon(days = 60, on: Date = new Date()): Licence[] {
   const horizon = new Date(on.getTime() + days * 86_400_000).toISOString().slice(0, 10);
   return currentLicences(on).filter(
-    licence => licence.expires <= horizon && !licence.renewalStatedOn,
+    licence =>
+      licence.expires <= horizon &&
+      !licence.renewalStatedOn &&
+      !('renewalPending' in licence && licence.renewalPending),
   );
 }
 
