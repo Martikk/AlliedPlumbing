@@ -1,6 +1,7 @@
 import { Link } from '../lib/navigation';
 import JsonLd from '../components/JsonLd';
 import { breadcrumbSchema } from '../lib/schema';
+import { olympicVillageAllParcels } from '../lib/evidence';
 
 /** Section 6b of the November 2026 page-copy plan: a landing page for the
  *  buyer who is a volunteer rather than a facilities department.
@@ -132,8 +133,7 @@ export default function Strata() {
             contributed to the DDC programming for the new plant.
           </p>
           <p className="mt-4 text-neutral-700 leading-relaxed">
-            In Vancouver&rsquo;s Olympic Village we hold scheduled maintenance on district-energy strata
-            buildings, parcel by parcel. Every suite has its own energy transfer station taking
+            In Vancouver&rsquo;s Olympic Village we hold scheduled maintenance on {olympicVillageAllParcels() ? 'every strata parcel' : 'district-energy strata buildings, parcel by parcel'}. Every suite has its own energy transfer station taking
             heating and cooling from the city&rsquo;s district energy system — among the first installed
             in the Lower Mainland — and each parcel also runs chillers, rainwater cisterns with
             booster pumps feeding toilets and irrigation, heat pumps, air handling units, rooftop

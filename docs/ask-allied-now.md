@@ -551,9 +551,21 @@ difference between "all the parcels we hold" and "all the parcels there are"
 is the difference between a true sentence and an overclaim on a page a
 procurement officer reads.
 
-So nothing changed: `/strata` still describes the work without a count. Say
-the word and it goes in — ideally with the year the first contract started,
-which is still missing.
+**Asked twice, confirmed as the whole neighbourhood, and published.**
+`/strata` now says Allied holds scheduled maintenance on **every strata
+parcel** in the Olympic Village.
+
+Two things about how it is published. It sits behind a flag in
+`company-figures.json`, like COR, because it is the largest claim on the site
+that nothing in the repository can check and the easiest for a resident to
+check — one edit withdraws it and every mention goes. And "every strata
+parcel" and "about 1,100 homes" are kept as two separate statements, never
+multiplied together, because a couple of hundred of those homes are
+non-market rather than strata. A test holds both.
+
+**Still missing: the year the first contract started.** The page says what
+the scope is and not how long it has been held, which is the weaker half of
+the claim.
 
 ### Still open
 

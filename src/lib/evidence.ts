@@ -164,6 +164,24 @@ export function documentsCurrentFor(): number {
   return figures.documentsCurrentFor;
 }
 
+/** Whether Allied holds scheduled maintenance on every strata parcel in
+ *  Vancouver's Olympic Village. Stated by Allied on 30 November 2026, asked
+ *  twice and confirmed as the whole neighbourhood rather than the parcels
+ *  they happen to hold.
+ *
+ *  It is behind a flag for the same reason COR is: it is the largest single
+ *  claim on the site that nothing in this repository can check, and it is
+ *  trivially checkable by a reader who lives there. Turn the flag off and
+ *  every mention goes with it.
+ *
+ *  Note what is deliberately not derived from it. The neighbourhood has
+ *  about 1,100 homes, and not all of them are strata — a couple of hundred
+ *  are non-market. "Every strata parcel" and "1,100 homes" are therefore two
+ *  separate statements on the page and are never multiplied into one. */
+export function olympicVillageAllParcels(): boolean {
+  return figures.olympicVillageAllParcels;
+}
+
 /** Commercial general liability limit, in dollars. */
 export function insuranceCGL(): number {
   return figures.insuranceCGL;

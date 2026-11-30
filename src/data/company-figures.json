@@ -112,5 +112,6 @@
   "workSafeBCClearance": true,
   "insuranceCertificateCurrent": true,
   "workSafeBCCoveredSince": "2012-10-08",
-  "documentsCurrentFor": 2026
+  "documentsCurrentFor": 2026,
+  "olympicVillageAllParcels": true
 }

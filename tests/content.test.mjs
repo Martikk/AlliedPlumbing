@@ -984,10 +984,21 @@ test('the district-energy passage states public facts and claims no scope', () =
     /a building on district\s+energy has no boiler plant to replace/.test(strata.replace(/\s+/g, ' ')),
     'the passage explains what district energy means for a council',
   );
-  // No claim about how many parcels or suites Allied holds.
+  // Allied confirmed on 30 November 2026, asked twice, that the scope is
+  // every strata parcel in the neighbourhood rather than the parcels they
+  // happen to hold. It is published, and kept behind a flag so one edit
+  // withdraws it — it is the largest claim on the site that nothing here can
+  // check, and the easiest for a resident to check.
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  assert.equal(figures.olympicVillageAllParcels, true);
+  assert.ok(strata.replace(/<!-- -->/g, '').includes('maintenance on every strata parcel'));
+  // "Every strata parcel" and "about 1,100 homes" stay two statements. Not
+  // all of those homes are strata, so they are never multiplied into one.
   assert.ok(
-    !/we (?:hold|maintain)[^.]{0,60}(?:\d+ parcels|\d+ suites|1,100)/i.test(strata),
-    'the size of Allied’s own scope there is still unconfirmed and unstated',
+    !/(?:every strata parcel[^.]{0,40}1,100|1,100[^.]{0,40}every strata parcel)/i.test(
+      strata.replace(/<!-- -->/g, ''),
+    ),
+    'the parcel claim and the neighbourhood size must not be combined',
   );
 });
 
