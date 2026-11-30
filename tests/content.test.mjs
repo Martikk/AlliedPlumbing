@@ -509,9 +509,12 @@ test('the projects read from the folders publish the facts and none of the priva
   assert.ok(/gas absorption heat pump/i.test(JSON.stringify(haro1175)));
 
   assert.equal(byId('maple-creek').client, 'School District No. 43 (Coquitlam)');
-  assert.equal(byId('maple-creek').year, undefined, 'no completion year is evidenced');
   assert.equal(byId('stoney-creek').client, 'School District No. 41 (Burnaby)');
-  assert.equal(byId('stoney-creek').year, undefined, 'no completion year is evidenced');
+  // Both carried no year until Allied gave 2023, asked twice and confirmed.
+  // The folder year never was evidence — 1501 Haro proved that — so these
+  // are owner-stated, like the insurance limit and the COR flag.
+  assert.equal(byId('maple-creek').year, 2023);
+  assert.equal(byId('stoney-creek').year, 2023);
 
   // Stoney Creek is the first SD41 page, so Burnaby stops resting on a folder.
   const districts = [
@@ -550,14 +553,17 @@ test('Kumsheen and Belgravia publish their evidenced facts and nothing else', ()
   const kumsheen = byId('kumsheen');
   assert.equal(kumsheen.client, 'School District No. 74 (Gold Trail)');
   assert.equal(kumsheen.location, 'Lytton, BC');
-  assert.equal(kumsheen.year, undefined, 'no completion year is evidenced');
+  assert.equal(kumsheen.year, undefined, 'Kumsheen was not in the year list and has none');
   const kumsheenText = JSON.stringify(kumsheen);
   assert.ok(/Samsung DVM S/.test(kumsheenText), 'the equipment is named, as it is elsewhere');
   assert.ok(/trench/.test(kumsheenText), 'the electrical scope is the point of the page');
 
   const belgravia = byId('belgravia');
   assert.equal(belgravia.client, 'Strata corporation', 'the owner is described, not named');
-  assert.equal(belgravia.year, undefined, 'no completion year is evidenced');
+  // 2023, stated by Allied. The December 2024 commissioning report in the
+  // folder is a warranty replacement of the booster expansion tanks, which
+  // happens after handover rather than before it, so the two agree.
+  assert.equal(belgravia.year, 2023);
   const belgraviaText = JSON.stringify(belgravia);
   assert.ok(/Vitocrossal 200 CM2-400/.test(belgraviaText));
   assert.ok(/158 psi/.test(belgraviaText), 'the pressure is what tells you it is a tall building');

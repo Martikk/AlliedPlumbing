@@ -245,6 +245,7 @@ const PLANT_SCOPES: { id: string; plant: string }[] = [
   { id: 'howe-sound', plant: 'Five gas-fired boilers, buffer tank, plate-and-frame heat exchanger, DDC' },
   { id: 'miller-park', plant: 'Four IBC SL 40-399 modulating condensing boilers, with two Navien instantaneous water heaters' },
   { id: 'haro', plant: 'Viessmann CA3 condensing plant, 2.5 million BTU/h, serving heating and domestic hot water' },
+  { id: 'haro-1501', plant: 'Viessmann Vitocrossal 200 heating boiler, replacing the plant at Paul Plaza' },
   { id: 'haro-1175', plant: 'Two Viessmann Vitocrossal 200 CI2-1000 condensing boilers at ten-to-one turndown, with gas absorption heat pumps' },
   { id: 'glenayre', plant: 'New plant and building-wide DDC, with drives running three-phase pumps from single-phase power' },
   { id: 'nestor', plant: 'Condensing boilers, pumps and variable-speed drives, unit ventilator fans renewed overnight' },

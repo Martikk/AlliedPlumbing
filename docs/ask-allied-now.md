@@ -196,3 +196,26 @@ documents already in the folders without any reply:
   structured data.
 - **i. Herbert Spencer phase 2** — the heat pump make and capacity. The answer
   was cut off mid-word.
+
+### Completion years — settled 30 November 2026
+
+**2023** for Leigh, Miller Park, Stoney Creek, Maple Creek, The Belgravia
+Stage 2 and 1755 Haro Street; **2024** for Howe Sound Secondary. Asked twice
+and confirmed, so all seven now carry a year.
+
+The one document that looked like it disagreed does not: The Belgravia's
+commissioning report of 16 December 2024 covers a **warranty replacement** of
+the booster expansion tanks, which happens after handover rather than before
+it. The folder years for Stoney Creek and Maple Creek were never evidence —
+1501 Haro proved that when its work agreement came out a year after its
+folder said.
+
+**Three pages still show an empty year**, and they were not in the list:
+
+- `/projects/glenayre` and `/projects/nestor`, both just confirmed finished
+- `/projects/haro-1501` — the work agreement is dated 6 April 2026, but a
+  contract date is not a completion date
+- `/projects/kumsheen` and `/projects/myrtle-philip` are in the same position
+
+On `/services/boilers` the plant table has a "When" column, so a missing year
+shows as a blank cell on the page a bidders list reads.
