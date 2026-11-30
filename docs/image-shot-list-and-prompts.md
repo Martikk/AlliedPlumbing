@@ -203,7 +203,7 @@ These sit under four claims, so the frame should show the claim happening.
 **P8 — Call-to-action band** `--ar 16:9` · `src/components/CallToAction.tsx`
 > dusk exterior of a low-rise institutional building, warm light in the ground-floor windows, rooftop mechanical equipment in silhouette against a deep blue-grey sky, wet parking lot reflecting the light, bare maple branches at the edge of frame, no people, dark and even so white type reads over it
 
-### 3.5 Project covers — eleven subjects for thirty-two cases
+### 3.5 Project covers — twelve subjects for thirty-three cases
 
 `--ar 5:4` · `src/data/projects.json` → `cover`
 
@@ -230,6 +230,7 @@ assigned.
 | PC9 riser replacement in an occupied building | `chesterfield` |
 | PC10 stainless well-water distribution | `signal-hill` |
 | PC11 acid waste neutralising tanks | `west-van-secondary` |
+| PC12 domestic water booster set | `downtown-boosters` |
 | PC1 or its own frame | `capilano-alder`, `dunbar` |
 
 `capilano-alder` and `dunbar` both describe a boiler plant in a public
@@ -265,6 +266,9 @@ converted to DDC, a tendered municipal plant, welded stainless — is visible.
 
 **PC9 — riser replacement in an occupied building**
 > a opened service wall in the corridor of a 1970s low-rise apartment building during a domestic water repipe, new copper hot, cold and recirculation risers clamped in place beside the stubs of the old galvanised lines, a temporary dust barrier of plastic sheeting and zippered doorway, floor protection taped down, a work light on a stand, drywall cut back to the studs with the edges scored for patching, no people
+
+**PC12 — domestic water booster set**
+> a packaged variable-speed domestic water booster set in the pump room of a downtown residential tower, three vertical multistage pumps on a common stainless manifold with isolation and check valves, a wall-mounted control panel with its door closed and the pump run lights lit, a pressure sustaining valve on the discharge, insulated cold water mains leaving overhead, a floor drain and sealed concrete, no people
 
 **PC11 — acid waste neutralising tanks**
 > three polypropylene acid neutralising tanks on a new concrete housekeeping pad in the service crawl space of a high school, seismic restraint straps to the wall, acid-resistant waste piping entering each tank and a vent line rising to a roof penetration, a small sump pump in a pit with its discharge line, a removable wall access panel open to show a vacuum hose connection, bare earth and gravel beyond the pad, work lighting, no people

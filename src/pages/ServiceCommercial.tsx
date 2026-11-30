@@ -133,6 +133,16 @@ export default function ServiceCommercial() {
         ]}
         cases={[
           {
+            to: '/projects/downtown-boosters',
+            label: 'Three downtown towers',
+            note: 'variable-speed domestic water booster sets replacing the cold water pumps, standardised across one owner’s portfolio.',
+          },
+          {
+            to: '/projects/west-van-secondary',
+            label: 'West Vancouver Secondary',
+            note: 'three acid neutralising tanks for the science labs, with the drainage, venting and crawl space work around them.',
+          },
+          {
             to: '/projects/signal-hill',
             label: 'Signal Hill Elementary',
             note: 'welded stainless distribution for a school supplied from its own wells rather than a municipal main.',

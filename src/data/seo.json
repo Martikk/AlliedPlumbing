@@ -326,5 +326,9 @@
   "/projects/west-van-secondary": {
     "title": "West Vancouver Secondary Acid Waste System",
     "description": "Three acid neutralising tanks for a high school’s science labs, with new acid waste piping, venting and a sump pump. West Vancouver, BC."
+  },
+  "/projects/downtown-boosters": {
+    "title": "Three Downtown Towers Booster Replacement",
+    "description": "Grundfos variable-speed booster sets replacing the domestic cold water pumps in three downtown towers under one agreement. Vancouver, BC."
   }
 }

@@ -1387,5 +1387,37 @@
     "outcomeLine": "Three acid neutralising tanks with new acid waste piping, venting, a sump pump and serviceable access — School District No. 45 (West Vancouver).",
     "contractType": "Prime contractor",
     "relatedService": "commercial-plumbing"
+  },
+  {
+    "id": "downtown-boosters",
+    "title": "Three Downtown Towers — Domestic Water Booster Replacement",
+    "category": "Residential",
+    "location": "Vancouver, BC",
+    "client": "Institutional real estate owner",
+    "summary": "Variable-speed Grundfos booster sets replacing the domestic cold water pumps in three downtown towers, under one agreement.",
+    "scope": [
+      "Replaced the domestic cold water booster sets in three downtown buildings — 939 Beatty Street, 930–980 Seymour Street and a pair of residential towers — under a single agreement with the owner’s property manager.",
+      "Installed Grundfos Hydro MPC-E packaged sets with CUE variable frequency drives: three CR15-8 pumps at 15 HP on 575-volt three-phase service in one building, three CRE 10-6 pumps in another.",
+      "Fitted a pressure sustaining valve and an automatic air vent on each pump, with surge arrestors, a voltage and phase monitor, an alarm circuit and elapsed time metering.",
+      "Specified a verified performance test, so each set was proved against its duty before it shipped rather than after it was installed.",
+      "Tied the sets into the existing domestic cold water distribution and the buildings’ electrical supply, with pump run and fault indication the operators can read."
+    ],
+    "delivery": "Delivered as three replacements under one agreement with the owner’s property manager, each priced and tendered separately on its own drawings.",
+    "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760065875/Allied/1_tc9jiy.png",
+    "imageCaption": "From the Allied mechanical services media library.",
+    "heading": "The system a tower notices first",
+    "overview": "A domestic water booster is the one plumbing system a tall building notices immediately and understands least. When it is working, nobody knows it is there. When it is not, the top four floors have no shower pressure before anybody has looked at a drawing. An institutional owner replaced the sets in three downtown towers under one agreement, and the programme is as interesting as the engineering.",
+    "approach": "Take the engineering first. A booster exists because the city main cannot reach the top of the building: pressure falls as water climbs, and above a certain height it runs out. The old answer was a fixed-speed pump against a pressure tank, which cycles on and off all day and holds pressure roughly. A variable-speed multi-pump set holds a setpoint instead, bringing pumps in and out as demand changes — which matters most in a residential building, where demand collapses overnight and spikes for an hour in the morning. Three pumps rather than one also means the building keeps water when one is out for service.\n\nTwo details in these packages are worth asking for by name. A pressure sustaining valve protects the pumps from running out at the bottom of their curve when demand drops to almost nothing, and an automatic air vent on each pump keeps air out of the casings, which is what quietly destroys a booster set over years. Both are options on an order form rather than standard, which means they are also the first things cut from a cheap quote.\n\nThen the programme. One owner replacing boosters in three towers at once gets something no single replacement can buy: the same make, the same drives and the same control interface in every building, so one set of spare parts covers the portfolio and one training session covers the operators. Each building was still tendered on its own drawings and priced on its own — standardisation is the benefit, not a reason to stop pricing each job properly.",
+    "outcome": "Three buildings have variable-speed booster sets holding pressure instead of cycling against a tank, each proved against its duty before it shipped, each with pump run and fault indication their operators can read, and all three identical enough that the owner holds one set of spares rather than three.",
+    "planning": [
+      "If the top floors lose pressure before anything else, look at the booster before the distribution. It is the system most likely to be the cause and the least likely to be suspected.",
+      "Specify variable speed with more than one pump. A single fixed-speed pump against a tank holds pressure roughly and leaves the building with none when it is out for service.",
+      "Ask for the pressure sustaining valve and an air vent per pump explicitly. Both are options rather than standard, and both are what make the set last.",
+      "Require a verified performance test before shipping, so the set is proved against your duty rather than against a catalogue curve.",
+      "If you own several buildings, replace them to one standard. The same make, drives and controls across a portfolio means one spares holding and one training session, and it costs nothing extra at the time of purchase."
+    ],
+    "outcomeLine": "Grundfos Hydro MPC-E variable-speed booster sets with CUE drives in three downtown towers, standardised across one owner’s portfolio.",
+    "contractType": "Prime contractor",
+    "relatedService": "commercial-plumbing"
   }
 ]
