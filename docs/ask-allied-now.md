@@ -501,9 +501,9 @@ week two.
 Not published: the price, the work order and quote numbers, and the
 subtrades.
 
-**It carries no year.** The quote is dated April 2025 and the folder sits
-under completed projects, but after Nestor I am not treating either as a
-completion date. One word closes it.
+**Year: 2025**, confirmed. The quote was dated April 2025 and the folder sits
+under completed projects, but after Nestor neither was treated as a completion
+date until you said so.
 
 ### The other three SD48 folders have nothing in them
 
