@@ -314,5 +314,9 @@
   "/projects/chesterfield": {
     "title": "510 Chesterfield Domestic Water Repipe — Allied",
     "description": "Hot, cold and recirculation distribution replaced across 19 suites and 104 fixtures in an occupied building. North Vancouver, BC."
+  },
+  "/projects/dunbar": {
+    "title": "Dunbar Community Centre Boiler Replacement",
+    "description": "A Viessmann Vitocrossal and Vitodens 200 plant, seismically restrained, for a City of Vancouver community centre, won on public tender."
   }
 }

@@ -563,9 +563,11 @@ parcel" and "about 1,100 homes" are kept as two separate statements, never
 multiplied together, because a couple of hundred of those homes are
 non-market rather than strata. A test holds both.
 
-**Still missing: the year the first contract started.** The page says what
-the scope is and not how long it has been held, which is the weaker half of
-the claim.
+**No start year, by decision.** Asked and declined on 30 November 2026, so
+the page says what the scope is and not how long it has been held. If the
+year ever surfaces it is a one-line addition and it strengthens the claim:
+"every strata parcel since 2014" reads as reliability, where "every strata
+parcel" alone reads only as size.
 
 ### Still open
 
@@ -575,3 +577,44 @@ the claim.
 - The Google Business Profile link, which also carries the short review link
   the outreach templates need.
 - A year for `/projects/chesterfield`.
+
+---
+
+## Dunbar Community Centre published — and a first for the site
+
+`/projects/dunbar`. A boiler replacement at a City of Vancouver community
+centre, won on a public invitation to tender. **It is the site's first
+municipal client**: until now the work shown was school districts, a
+university, strata, rental housing and a police facility.
+
+The mechanical content is Viessmann — a Vitocrossal and Vitodens 200 boilers,
+certified to ASME Section IV, seismically restrained. But the page is built
+around the procurement, because that is what a municipality reading it wants
+to see you have been through: the City's form of tender asked for the legal
+name, the WorkSafeBC account, a City or inter-municipal business licence, tax
+registration, bonding and a certificate of insurance **before anyone looked
+at a price**. That is exactly the list `/rfp` now publishes, and this page is
+the proof that having it ready is the point.
+
+Three amendments during the bid period and documented change orders
+afterwards are described as normal rather than glossed over, because they are.
+
+Not published: the tender number, the boiler serials and registration, the
+prices, and anything from the asbestos survey beyond the fact that one came
+with the tender.
+
+### Two short asks
+
+- **A year for Dunbar.** The invitation to tender is dated 9 January 2017 and
+  the boilers' data reports say built 2017, but year built is not a
+  completion date. Without one the project is off the plant table on
+  `/services/boilers` — a test blocks a blank cell there — though the page
+  itself is live and linked from `/projects`.
+- **A year for `/projects/chesterfield`**, the repipe, for the same reason.
+
+### Still in the folders, unwritten
+
+737 Carnarvon, 1320 Bute, 1005 Jervis, The Essex, Peppertree, Westcliff Arms,
+Park Metro, 1265 Beach, 5562 Balsam, the Bentall booster pump, Signal Hill's
+well system and the West Van Secondary acid drain all hold real documents.
+Say the word and they get the same treatment.
