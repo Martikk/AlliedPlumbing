@@ -1019,7 +1019,7 @@
     "excerpt": "A downtown crane lift is a permitting and weather problem long before it is a lifting problem.",
     "project": "crosstown",
     "image": "/images/article-placeholder.svg",
-    "intro": "Putting a large unit on a downtown roof is not just a crane booking. A street lift in Vancouver needs a traffic management plan, a street-use permit, a noise exception for weekend work and notices to nearby residents, and several City departments have to agree on the same date. This is general planning information for owners and facility managers, not a design or a substitute for the permits your own project will need.",
+    "intro": "Putting a large unit on a downtown roof is not just a crane booking. A street lift in Vancouver needs a traffic management plan, a street-use permit, a noise exception for weekend work and notices to nearby residents, and several City departments have to agree on the same date. At Crosstown Elementary, an occupied school in downtown Vancouver, that worked out as two Sunday lifts, permitted separately. This is general planning information for owners and facility managers, not a design or a substitute for the permits your project needs.",
     "sections": [
       {
         "heading": "Treat permits as a plan, not a form",
@@ -1031,8 +1031,10 @@
       {
         "heading": "Make the roof ready before the lift",
         "paragraphs": [
-          "Structural steel, anchors, roofing around the sleepers and the inspections that follow all have to be signed off before a unit is landed. If they are compressed into the week before the crane arrives, the lift date is the thing that gives way.",
-          "On most buildings the readiness work is not mechanical at all. Roofing, framing, drywall and ceiling submittals each need specialty engineer sign-off, wind-uplift calculations and warranty documents. One submittal template, used by every trade, turns that from a series of partial packages into a single reviewable set, which is usually the difference between one review cycle and three."
+          "Structural steel, anchors, roofing around the sleepers and the inspections that follow all have to be signed off before a unit is landed. If they are compressed into the week of the lift, the lift is what moves.",
+          "It is worth being concrete about why the structural question is not a formality. The equipment is heavy in a way that drawings do not convey: the two air-to-water heat pumps we set on the roof at Herbert Spencer Elementary weigh 1,606 kg each, and a chiller of the kind that serves a school is heavier again. That load lands on a frame, the frame lands on structure, and both are somebody’s engineered design rather than a judgement made on the day.",
+          "On most buildings the readiness work is not mechanical at all. Roofing, framing, drywall and ceiling submittals each need specialty engineer sign-off, wind-uplift calculations or a shop drawing review, and each of those is a queue of its own.",
+          "Check the curbs before the units are ordered, not after the crane is booked. On a district office roof we replaced five rooftop units where four were direct replacements onto the existing curbs and the fifth — an older York — needed a new curb built and roofed in, with the ductwork cut back and reconnected to suit. One mismatch out of five turned a straight swap into a roofing and sheet metal scope. That is the normal outcome on a roof whose units were installed in different decades."
         ]
       },
       {
@@ -1045,9 +1047,10 @@
       {
         "heading": "Plan for the people in the building",
         "paragraphs": [
-          "In an occupied school, book interior access, washrooms and an on-site contact for lift day, and give staff and parents notice. Confirm the date against the building calendar rather than the project schedule: schools host elections, sports days and rentals that never appear in a construction programme.",
-          "Shutdowns usually have to happen after hours or at weekends. Agree who can approve a change on the day, because a lift that stops for a decision is still costing crane time.",
-          "Write down what happens if the lift is cancelled in the morning. Crane time, traffic control and the trades waiting on the roof are all booked against one date, and the cost of standing them down is a number worth agreeing while everyone is calm rather than at six on a wet Sunday. The same note should say who calls it, and by when."
+          "In an occupied school, book interior access, washrooms and an on-site contact for lift day, and give staff and parents notice. Confirm the date against the building calendar before it is confirmed with the crane company — a school hall booked for an assembly is a real constraint, not a preference.",
+          "Shutdowns usually have to happen after hours or at weekends. Agree who can approve a change on the day, because a lift that stops for a decision is still costing crane time, traffic control and a roof crew.",
+          "Write down what happens if the lift is cancelled in the morning. Crane time, traffic control and the trades waiting on the roof are all booked against one date, and the cost of a stand-down is better agreed in advance than argued afterwards.",
+          "Weekend work is the usual answer and it is worth saying why: it is not to avoid the school, it is to get the street. A downtown lift needs a lane or a block, and the hour at which a city will give you one is not the hour at which a school is empty. Those two constraints are solved together or not at all."
         ]
       }
     ],

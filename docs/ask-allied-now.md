@@ -642,3 +642,43 @@ Not published: supplier names, pricing, the principal's name, or anything
 from the well report.
 
 **No year**, like the last two.
+
+---
+
+## The articles are now the weakest part of the site — measured
+
+Three checks on 30 November came back clean: no duplicate titles or
+descriptions across 80 routes, no page that promises another page without
+linking it, and no article contradicting the rewritten service pages on the
+technical numbers. The one article that carries temperatures agrees with
+`/services/boilers` exactly.
+
+The fourth check did not come back clean. Counting concrete figures and named
+equipment across the 24 articles:
+
+**21 of 24 contain no figure and no named make at all.** They run 374 to 535
+words of careful, generic advice — "owners should provide available system
+drawings". The service pages they sit beside now run 2,300 to 2,700 words with
+measured data in them. The articles read like a different, blander website.
+
+The exception proves it: `condensing-boiler-efficiency-older-buildings` has 13
+concrete markers in 709 words, and it is the one that reads like the rest of
+the site.
+
+The sharpest example was `rooftop-chiller-downtown-vancouver`: zero concrete
+content, while the project it is about describes two Sunday lifts, a street
+closure and a roofing trade. **The article about the chiller was blander than
+the project page about the chiller.**
+
+### One of them is now done, as a demonstration
+
+That article went from 526 words to 743, grounded in work already published
+elsewhere on this site: the two Sunday lifts at Crosstown, the 1,606 kg weight
+of the Herbert Spencer heat pumps as an answer to why the structural question
+is not a formality, and the district office roof where four of five units
+dropped onto existing curbs and the fifth needed one built. Nothing was
+invented — every fact is already on a project page or in a folder.
+
+The other twenty can be done the same way, from material that already exists.
+It is the largest remaining quality gap on the site and the only one that
+needs nothing from you.
