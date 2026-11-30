@@ -1,5 +1,6 @@
 import { Link, useLocation } from "../lib/navigation";
 import JsonLd from "../components/JsonLd";
+import TrustStrip from "../components/TrustStrip";
 import { serviceSchema, breadcrumbSchema } from "../lib/schema";
 
 type Highlight = { label: string; value: string };
@@ -71,6 +72,8 @@ export default function ServiceTemplate({
           <p className="mt-3 max-w-2xl text-white/90">{description}</p>
         </div>
       </section>
+
+      <TrustStrip className="max-w-6xl mx-auto px-4 md:px-6 mt-10 md:mt-12" />
 
       {/* ==== OVERVIEW ==== */}
       <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">

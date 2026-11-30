@@ -1,6 +1,7 @@
 import { Link } from '../lib/navigation';
 import TeamSection from '../components/TeamSection';
 import Credentials from '../components/Credentials';
+import TrustStrip from '../components/TrustStrip';
 import projects from '../data/projects.json';
 import { RESPONSE_PROMISE, yearsInBusiness } from '../config';
 
@@ -35,6 +36,8 @@ export default function About() {
     <p className="mt-6 max-w-3xl text-xl leading-relaxed text-neutral-700">Allied Plumbing, Heating &amp; Air Conditioning has worked in Metro Vancouver buildings for more than {yearsInBusiness()} years, from 4085 2nd Avenue in Burnaby. We install, replace and maintain heating, ventilation, air conditioning, refrigeration and plumbing systems, and most of that work is in buildings that stay occupied while we are in them: schools, campuses, rental towers, strata buildings, offices and public facilities.</p>
     <p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">We do two kinds of work, and each makes us better at the other. Our service and maintenance crews look after buildings on scheduled contracts, so they see how older plants actually fail. Our projects division replaces those plants, often as prime contractor, coordinating every trade on site.</p>
     <Link to="/quote" className="btn-brand mt-6">Discuss your project <span aria-hidden>↗</span></Link></div><img src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,w_1000/v1760068156/Allied/14_urnogx.png" alt="" width={1000} height={800} className="clip-tilt rounded-2xl h-72 md:h-96 w-full object-cover" /></div>
+
+    <TrustStrip className="mt-12" />
 
     <section className="mt-12 max-w-3xl">
       <h2 className="text-3xl font-bold">The work itself</h2>

@@ -1,5 +1,6 @@
 import { Link } from '../lib/navigation';
 import projects from '../data/projects.json';
+import { districtSentence } from '../lib/evidence';
 
 /** Section 2 of the November 2026 page-copy plan: who Allied works for,
  *  which is the first thing an institutional buyer wants and the one thing
@@ -23,22 +24,13 @@ import projects from '../data/projects.json';
  *  The plan's "[200+] residential buildings on scheduled contracts" and its
  *  sixth school district are not here: neither is evidenced yet. */
 export default function WhoWeWorkFor() {
-  const districts = [
-    ...new Set(
-      projects
-        .map(project => project.client)
-        .filter(client => client.includes('School District'))
-        .map(client => client.match(/No\. (\d+)/)?.[1])
-        .filter(Boolean),
-    ),
-  ].sort((a, b) => Number(a) - Number(b));
   const institutional = projects.filter(project => project.category === 'Institutional').length;
 
   const cards = [
     {
       icon: <HatIcon />,
       title: 'Schools and institutions',
-      text: `${institutional} of the project pages on this site are institutional: boiler plants, classroom ventilation and cooling for school districts No. ${districts.slice(0, -1).join(', No. ')} and No. ${districts.at(-1)}, for Capilano University and for Collingwood School. Most of it is scheduled around the school calendar, because most of it happens while classes run.`,
+      text: `${institutional} of the project pages on this site are institutional: boiler plants, classroom ventilation and cooling for school districts ${districtSentence()}, for Capilano University and for Collingwood School. Most of it is scheduled around the school calendar, because most of it happens while classes run.`,
       to: '/projects',
       cta: 'See school projects',
     },

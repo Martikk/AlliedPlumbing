@@ -4,6 +4,7 @@ import { HOME_SLIDES } from '@/lib/lcp-preload';
 import FeatureRibbon from '@/components/FeatureRibbon';
 import WhoWeWorkFor from '@/components/WhoWeWorkFor';
 import AboutCompany from '@/components/AboutCompany';
+import TrustStrip from '@/components/TrustStrip';
 import ServicesShowcase from '@/components/ServicesShowcase';
 import ProjectsBanner from '@/components/ProjectsBanner';
 import TeamSection from '@/components/TeamSection';
@@ -20,6 +21,8 @@ export default function Home() {
       <Hero slides={HOME_SLIDES} />
 
       <FeatureRibbon className="-mt-8 md:-mt-32" />
+
+      <TrustStrip className="max-w-6xl mx-auto px-4 md:px-6 mt-10 md:mt-14" />
 
       <section className="max-w-6xl mx-auto px-4 flex flex-col gap-12">
         <WhoWeWorkFor />

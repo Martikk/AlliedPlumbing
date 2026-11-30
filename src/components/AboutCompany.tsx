@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import QualityBadges from './QualityBadges';
-import { yearsInBusiness } from '../config';
 const tabs = {
   Materials: ['Hydronic piping and equipment for boiler plants and mechanical rooms','Condensing boiler installations, pumps and heat exchangers','Ventilation equipment, unit ventilators and rooftop air handling units','Connections to existing heating and domestic hot water systems'],
   Technology: ['Direct digital control integration and system coordination','Hydronic pumps, heat exchangers and building heating equipment','Testing, balancing and commissioning coordination','Shop drawings, as-built records and operation and maintenance documents'],
@@ -44,7 +43,9 @@ export default function AboutCompany() {
       <ul ref={list} className="space-y-5 min-h-[250px]">{tabs[tab].map(text=><li key={text} className="flex gap-4 text-neutral-700 leading-relaxed"><svg aria-hidden="true" className="h-5 w-5 shrink-0 mt-1 text-neutral-900" viewBox="0 0 20 20" fill="currentColor"><path d="M7.5 13.5 3.8 9.8l1.4-1.4 2.3 2.3 6.3-6.3 1.4 1.4-7.7 7.7Z"/></svg><span>{text}</span></li>)}</ul></div>
       <div className="about-visual clip-tilt rounded-2xl overflow-hidden"><video ref={video} controls muted loop playsInline preload="none" poster="https://res.cloudinary.com/dzytbkc5l/video/upload/c_crop,ar_1:1,g_center/so_1,f_auto,q_auto:eco,w_640/v1760069369/Allied/Allied_Plumbing_Video_Script_Generation_qz6an9.jpg" src="https://res.cloudinary.com/dzytbkc5l/video/upload/c_crop,ar_1:1,g_center/q_auto/v1760069369/Allied/Allied_Plumbing_Video_Script_Generation_qz6an9.mp4" aria-label="Allied mechanical services brand video" className="h-full w-full object-cover" /></div>
     </div>
+    {/* The lone "26+ years in business" counter that used to close this
+        section is now the first cell of <TrustStrip />, higher up the same
+        page and beside three figures that are checkable the same way. */}
     <div className="mt-14"><QualityBadges /></div>
-    <div className="project-metrics company-experience mt-12"><div><strong>{yearsInBusiness()}+</strong><span>Years in business</span></div></div>
   </section>;
 }
