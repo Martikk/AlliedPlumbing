@@ -64,7 +64,7 @@ export default function ServicesShowcase() {
   return (
     <section className="relative py-10 md:py-14 rounded-3xl">
       {/* заголовок + explore */}
-      <div className="section-head-split max-w-6xl mx-auto px-4 md:px-6 mb-6 md:mb-8 flex items-end justify-between gap-4">
+      <div className="section-head-split page-shell mb-6 md:mb-8 flex items-end justify-between gap-4">
         <div>
           <div className="text-xs uppercase tracking-[0.14em] text-neutral-500 mb-2">
             Our services
@@ -83,7 +83,7 @@ export default function ServicesShowcase() {
       </div>
 
       {/* список рядов */}
-      <div className="max-w-6xl mx-auto px-4 md:px-6 space-y-10">
+      <div className="page-shell space-y-10">
         {ITEMS.map((it, i) => {
           const imgLeft = i % 2 === 0; // чередуем
           return (

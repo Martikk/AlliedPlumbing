@@ -32,7 +32,7 @@ import { LABEL, RESPONSE_PROMISE, yearsInBusiness } from '../config';
  *  finishing one cannot leave a stale number on the page. */
 export default function About() {
   const inProgress = projects.filter(project => project.status).length;
-  return <div className="max-w-6xl mx-auto px-4 md:px-6 py-8 md:py-10">
+  return <div className="page-shell py-8 md:py-10">
     <div className="grid lg:grid-cols-[1.1fr_.9fr] gap-10 items-start"><div>
     <h1 className="text-4xl md:text-5xl font-extrabold">A Burnaby mechanical contractor built on licensed trades</h1>
     <p className="mt-6 max-w-3xl text-xl leading-relaxed text-neutral-700">Allied Plumbing, Heating &amp; Air Conditioning has worked in Metro Vancouver buildings for more than {yearsInBusiness()} years, from 4085 2nd Avenue in Burnaby. We install, replace and maintain heating, ventilation, air conditioning, refrigeration and plumbing systems, and most of that work is in buildings that stay occupied while we are in them: schools, campuses, rental towers, strata buildings, offices and public facilities.</p>

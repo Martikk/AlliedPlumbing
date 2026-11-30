@@ -86,7 +86,7 @@ export default function QualityBadges() {
     'Commissioning and turnover records',
   ];
   return (
-    <div className="mx-auto max-w-6xl px-4 md:px-6">
+    <div className="page-shell">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
         {items.map((t, i) => (
           <SkewBadge key={t} title={t} delay={0.15 * i} />

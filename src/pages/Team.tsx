@@ -19,7 +19,7 @@ import team from '../data/team.json';
  *  still Q3. */
 export default function Team() {
   const withPhoto = [...team].sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)));
-  return <section className="mx-auto max-w-6xl px-4 md:px-6 py-8 md:py-10">
+  return <section className="page-shell py-8 md:py-10">
     <h1 className="text-4xl md:text-5xl font-extrabold">Our team</h1>
     <p className="mt-5 max-w-3xl text-lg leading-relaxed text-neutral-700">The people who estimate the work, run it and stand on the site while it happens. There is no sales department between you and them: estimating and delivery sit in one role here, so the division that prices a project is the division that runs it.</p>
 

@@ -20,7 +20,7 @@ export default function NotFound() {
         />
       </div>
 
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pt-20 md:pt-28 pb-12">
+      <section className="page-shell pt-20 md:pt-28 pb-12">
         {/* badge */}
         <span className="inline-flex items-center gap-2 rounded-full bg-blue-50 text-blue-700 px-3 py-1 text-xs font-medium ring-1 ring-blue-200">
           <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden>

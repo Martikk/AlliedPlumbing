@@ -177,6 +177,28 @@ body { margin: 0; }
 @starting-style {
   .mobile-dropdown[data-motion="pointer"]:not([hidden]) { opacity: 0; transform: translateY(-6px); }
 }
+/* ===================================================================
+   One page container
+   ===================================================================
+   The site stacked three widths: a 1280px header strip over a 1152px
+   body over a 780px navigation pill. On a wide display the gutters of
+   each disagree, and disagreeing gutters are what reads as "not adapted
+   to the web" — the eye sees three pages, not one. Fifty-three places
+   spelled the container by hand in five different ways.
+
+   One class instead, tuned in one place. Above 1536px it widens to
+   1440px, because a 1152px column on a 1680px display is a column of
+   wasted glass. Prose inside stays narrow on its own (max-w-3xl), so a
+   wider shell costs nothing in readability — it only lets the grids,
+   the tables and the card rows use the screen. */
+.page-shell { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1rem; }
+@media (min-width: 768px) { .page-shell { padding-inline: 1.5rem; } }
+@media (min-width: 1536px) { .page-shell { max-width: 90rem; } }
+/* A shell inside a shell is a double gutter and a narrower column, and a
+   component cannot know whether the page already wrapped it. So a nested
+   one stops being a container and just fills its parent. */
+.page-shell .page-shell { max-width: none; padding-inline: 0; }
+
 /* Press feedback. Every button and every call to action on the site had a
    hover state and nothing at all on press, which reads as a dead control on
    a phone, where there is no hover to begin with. 0.97 and 160ms is enough

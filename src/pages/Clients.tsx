@@ -17,7 +17,7 @@ import projects from '../data/projects.json';
 export default function Clients() {
   const clients = [...new Set(projects.map(project => project.client))];
   const districts = clients.filter(client => client.includes('School District'));
-  return <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">
+  return <section className="page-shell py-12 md:py-16">
     <h1 className="text-4xl md:text-5xl font-extrabold">Project clients</h1>
     <p className="mt-5 max-w-3xl text-lg leading-relaxed text-neutral-700">The {projects.length} project pages on this site were delivered for {clients.length} organisations: {districts.length} school districts, a university, an independent school, a public-safety facility, and owners of rental and strata housing. This page is a list of whose buildings we have worked in, not a list of endorsements — each name links to the scope it belongs to.</p>
 

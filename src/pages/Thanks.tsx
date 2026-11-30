@@ -113,7 +113,7 @@ export default function Thanks({ type }: { type: LeadType }) {
   const related = projects.filter(project => project.featured).slice(0, 2);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 md:px-6 py-8 md:py-12">
+    <div className="page-shell py-8 md:py-12">
       <span className="section-kicker">{copy.kicker}</span>
       <h1 className="mt-4 text-4xl md:text-5xl font-extrabold leading-tight">{copy.heading}</h1>
       <p className="mt-5 max-w-2xl text-lg leading-relaxed text-neutral-700">{copy.lead}</p>

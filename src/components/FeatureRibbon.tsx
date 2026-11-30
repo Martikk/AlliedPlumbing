@@ -54,7 +54,7 @@ export default function FeatureRibbon({ className = "" }: Props) {
   return (
     <section aria-labelledby="approach-heading"
       className={
-        "relative z-20 max-w-6xl mx-auto px-4 md:px-6 " + className
+        "relative z-20 page-shell " + className
       }
     >
       <h2 id="approach-heading" className="sr-only">How we work</h2>

@@ -19,7 +19,7 @@ export default function Contact() {
           width={1200} height={800} fetchPriority="high" className="absolute inset-0 h-[40vh] md:h-[48vh] w-full object-cover"
         />
         <div className="hero-scrim absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
-        <div className="relative max-w-6xl mx-auto px-4 md:px-6 pt-28 md:pt-36 pb-10">
+        <div className="relative page-shell pt-28 md:pt-36 pb-10">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/15 text-white px-3 py-1 text-xs ring-1 ring-white/25 backdrop-blur">
             <span className="h-2 w-2 rounded-full bg-emerald-400" /> Contact us
           </div>
@@ -48,12 +48,12 @@ export default function Contact() {
       </section>
 
       {/* ===== GLASS “LEAD” (твоя готовая форма с наклонённым бэкграундом) ===== */}
-      <div className="max-w-6xl mx-auto px-4 md:px-6 -mt-12 md:-mt-20">
+      <div className="page-shell -mt-12 md:-mt-20">
         <ContactLead />
       </div>
 
       {/* ===== CONTACT CARDS ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">
+      <section className="page-shell py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {/* 24/7 */}
           <div className="rounded-2xl border border-neutral-200/70 bg-white p-6 shadow-sm">
@@ -149,9 +149,9 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12"><h2 className="text-2xl font-bold">Help us direct your enquiry</h2><p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">For a service enquiry, include your location and a brief description of the issue. For planned work, tell us about the building, the equipment and your proposed timing. If you are unsure which service fits, describe the requirement and our team can help direct the enquiry.</p></section>
+      <section className="page-shell pb-12"><h2 className="text-2xl font-bold">Help us direct your enquiry</h2><p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">For a service enquiry, include your location and a brief description of the issue. For planned work, tell us about the building, the equipment and your proposed timing. If you are unsure which service fits, describe the requirement and our team can help direct the enquiry.</p></section>
       {/* ===== FAQ (короткий, трендовый) ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-16 md:pb-24">
+      <section className="page-shell pb-16 md:pb-24">
         <div className="mb-6">
           <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
             FAQ
@@ -167,7 +167,7 @@ export default function Contact() {
       </section>
 
       {/* ===== BOTTOM CTA ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-16">
+      <section className="page-shell pb-16">
         <div className="relative overflow-hidden rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
           <div
             className="absolute -top-10 -right-10 h-56 w-56 rounded-full blur-3xl opacity-30"

@@ -28,7 +28,7 @@ export default function GetQuote() {
           />
           <div className="hero-scrim absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent" />
         </div>
-        <div className="relative max-w-6xl mx-auto px-4 md:px-6 h-64 md:h-80 flex items-end pb-6">
+        <div className="relative page-shell h-64 md:h-80 flex items-end pb-6">
           <div>
             <h1 className="text-white text-4xl md:text-5xl font-extrabold drop-shadow">
               Tell us about your building
@@ -46,7 +46,7 @@ export default function GetQuote() {
       </section>
 
       {/* Content */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14">
+      <section className="page-shell py-10 md:py-14">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="lg:col-span-2 rounded-2xl border border-neutral-200/70 bg-white p-5 md:p-6 shadow-sm">
             <FormHeader />

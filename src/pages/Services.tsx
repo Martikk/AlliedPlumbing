@@ -42,7 +42,7 @@ export default function Services() {
           className="absolute inset-0 h-[42vh] md:h-[54vh] w-full object-cover"
         />
         <div className="hero-scrim absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
-        <div className="relative max-w-6xl mx-auto px-4 md:px-6 pt-28 md:pt-36 pb-10">
+        <div className="relative page-shell pt-28 md:pt-36 pb-10">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/15 text-white px-3 py-1 text-xs ring-1 ring-white/25 backdrop-blur">
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
             Our Services
@@ -72,7 +72,7 @@ export default function Services() {
       </section>
 
       {/* ===== SERVICE GRID ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">
+      <section className="page-shell py-12 md:py-16">
         <div className="mb-8 md:mb-10">
           <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
             What we do
@@ -143,7 +143,7 @@ export default function Services() {
       </section>
 
       {/* ===== HOW THE LINES FIT TOGETHER ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-4">
+      <section className="page-shell pb-4">
         <div className="max-w-3xl space-y-10">
           <div>
             <h2 className="text-2xl md:text-3xl font-bold">The lines are one job, split by when it happens</h2>
@@ -166,12 +166,12 @@ export default function Services() {
       </section>
 
       {/* ===== EQUIPMENT BRANDS ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-10 md:pb-14">
+      <section className="page-shell pb-10 md:pb-14">
         <LogoMarquee />
       </section>
 
       {/* ===== MINI FAQ ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12 md:pb-16">
+      <section className="page-shell pb-12 md:pb-16">
         <div className="mb-6">
           <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
             FAQ
@@ -186,7 +186,7 @@ export default function Services() {
       </section>
 
       {/* ===== BOTTOM CTA ===== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-16 md:pb-24">
+      <section className="page-shell pb-16 md:pb-24">
         <div className="relative overflow-hidden rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
           <div
             className="absolute -top-10 -right-10 h-56 w-56 rounded-full blur-3xl opacity-30"

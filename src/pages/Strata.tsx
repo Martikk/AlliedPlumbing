@@ -21,7 +21,7 @@ import { breadcrumbSchema } from '../lib/schema';
  *  nobody has checked is worse than no number. */
 export default function Strata() {
   return (
-    <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">
+    <section className="page-shell py-12 md:py-16">
       <JsonLd data={breadcrumbSchema([{ name: 'Strata and rental buildings', path: '/strata' }])} />
 
       <h1 className="text-4xl md:text-5xl font-extrabold">Mechanical services for strata corporations and rental buildings</h1>

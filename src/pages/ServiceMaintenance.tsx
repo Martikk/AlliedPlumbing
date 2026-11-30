@@ -55,7 +55,7 @@ export default function ServiceMaintenance() {
         ]}
       />
 
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-4">
+      <section className="page-shell pb-4">
         <div className="max-w-3xl">
           <h2 className="text-2xl md:text-3xl font-bold">Three programme levels</h2>
           <p className="mt-4 text-neutral-700 leading-relaxed">

@@ -28,7 +28,7 @@ export default function BlogPost() {
     author: { '@type': 'Organization', name: post.author, url: 'https://www.alliedplumbing.ca/about/' },
     publisher: { '@id': 'https://www.alliedplumbing.ca/#business' },
   };
-  return <article className="max-w-6xl mx-auto px-4 md:px-6 py-7 md:py-10">
+  return <article className="page-shell py-7 md:py-10">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema).replace(/</g,'\\u003c')}} />
     {/* Audit A-05 §4 — breadcrumb trail. Invisible to the page. */}
     <JsonLd data={breadcrumbSchema([

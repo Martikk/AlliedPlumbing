@@ -16,11 +16,11 @@ export default function Projects() {
     setParams(next, {replace:true});
   }
   return <div>
-    <section className="page-photo-hero relative overflow-hidden bg-neutral-900 text-white"><img src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,w_1600/v1760072887/Allied/Allied_1_n00b0m.png" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-black/60" /><div className="relative max-w-6xl mx-auto px-4 md:px-6 pb-12">
+    <section className="page-photo-hero relative overflow-hidden bg-neutral-900 text-white"><img src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,w_1600/v1760072887/Allied/Allied_1_n00b0m.png" alt="" className="absolute inset-0 w-full h-full object-cover" /><div className="absolute inset-0 bg-black/60" /><div className="relative page-shell pb-12">
       <h1 className="text-4xl md:text-5xl font-extrabold">Mechanical projects across BC</h1>
       <p className="mt-4 max-w-2xl text-lg leading-relaxed">School ventilation upgrades, boiler plant replacements and residential heating systems. Explore the scope and coordination behind our work.</p>
     </div></section>
-    <section className="max-w-6xl mx-auto px-4 md:px-6 py-10">
+    <section className="page-shell py-10">
       <div className="flex flex-wrap items-end justify-between gap-5">
         <label className="block w-full sm:w-80"><span className="block mb-2 font-semibold">Search projects</span><input type="search" className="input" value={query} onChange={event=>filter('q',event.target.value)} placeholder="School, location or system…" /></label>
         <div className="flex flex-wrap gap-2" aria-label="Project category">{['All','Institutional','Commercial','Residential'].map(value=><button type="button" key={value} aria-pressed={category===value} onClick={()=>filter('category',value)} className={`rounded-lg border px-4 py-3 font-semibold ${category===value?'bg-neutral-900 text-white border-neutral-900':'bg-white text-neutral-800 border-neutral-300 hover:bg-neutral-100'}`}>{value}</button>)}</div>

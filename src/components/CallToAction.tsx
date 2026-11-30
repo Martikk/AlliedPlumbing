@@ -40,7 +40,7 @@ export default function CallToAction() {
         ref={band}
         data-reveal=""
         data-revealed={shown || undefined}
-        className="relative overflow-hidden rounded-3xl max-w-6xl mx-auto"
+        className="relative overflow-hidden rounded-3xl w-full"
       >
         <img
           src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760072887/Allied/Allied_1_n00b0m.png"

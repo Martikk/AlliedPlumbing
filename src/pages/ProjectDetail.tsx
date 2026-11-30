@@ -18,7 +18,7 @@ export default function ProjectDetail() {
   // only the first article and strand the rest.
   const related=posts.filter(post=>post.project===project.id).slice(0,3);
   const projectPath = `/projects/${project.id}`;
-  return <article className="max-w-6xl mx-auto px-4 md:px-6 py-7 md:py-10">
+  return <article className="page-shell py-7 md:py-10">
     {/* Audit A-05 — structured data per template. Invisible to the page. */}
     <JsonLd data={{
       '@context': 'https://schema.org', '@type': 'Project',

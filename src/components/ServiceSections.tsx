@@ -22,7 +22,7 @@ export default function ServiceSections({ sections, cases, reading }: {
   cases?: ServiceLink[];
   reading?: ServiceLink[];
 }) {
-  return <section className="max-w-6xl mx-auto px-4 md:px-6 pb-4">
+  return <section className="page-shell pb-4">
     <div className="max-w-3xl">
       {sections.map(section => <div key={section.title} className="mb-10">
         <h2 className="text-2xl md:text-3xl font-bold">{section.title}</h2>

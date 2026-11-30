@@ -63,7 +63,7 @@ export default function ServiceTemplate({
           className="absolute inset-0 h-[44vh] md:h-[58vh] w-full object-cover"
         />
         <div className="hero-scrim absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
-        <div className="relative max-w-6xl mx-auto px-4 md:px-6 pt-28 md:pt-36 pb-10">
+        <div className="relative page-shell pt-28 md:pt-36 pb-10">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/15 text-white px-3 py-1 text-xs ring-1 ring-white/25 backdrop-blur">
             {subtitle}
           </span>
@@ -74,10 +74,10 @@ export default function ServiceTemplate({
         </div>
       </section>
 
-      <TrustStrip className="max-w-6xl mx-auto px-4 md:px-6 mt-10 md:mt-12" />
+      <TrustStrip className="page-shell mt-10 md:mt-12" />
 
       {/* ==== OVERVIEW ==== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">
+      <section className="page-shell py-12 md:py-16">
         {/* Every service page passes an empty `highlights`, which left the right half
             of this grid blank and the bullets squeezed into the left. There is
             no verified number to put in those cards — years, crew size and
@@ -124,9 +124,9 @@ export default function ServiceTemplate({
 
       {children}
 
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12"><div className="border-t border-neutral-200 pt-8 max-w-3xl"><h2 className="text-2xl md:text-3xl font-bold">What helps us review your request?</h2><p className="mt-4 text-neutral-700 leading-relaxed">Include your building address, the equipment or areas involved, a description of the issue or planned work, and any known access restrictions. If you have equipment details, drawings or photographs, tell us what is available. We can then discuss the information needed for a site review and the next steps for your scope.</p>{requestContext && <><ul className="mt-5 list-disc pl-5 space-y-2 text-neutral-700">{requestContext.questions.map(question => <li key={question}>{question}</li>)}</ul><p className="mt-5 text-sm text-neutral-600">Related project scope: <Link to={`/projects/${requestContext.project}`} className="font-semibold text-[#315cb4] underline underline-offset-4">{requestContext.title}</Link>. Scope requirements vary by building.</p></>}</div></section>
+      <section className="page-shell pb-12"><div className="border-t border-neutral-200 pt-8 max-w-3xl"><h2 className="text-2xl md:text-3xl font-bold">What helps us review your request?</h2><p className="mt-4 text-neutral-700 leading-relaxed">Include your building address, the equipment or areas involved, a description of the issue or planned work, and any known access restrictions. If you have equipment details, drawings or photographs, tell us what is available. We can then discuss the information needed for a site review and the next steps for your scope.</p>{requestContext && <><ul className="mt-5 list-disc pl-5 space-y-2 text-neutral-700">{requestContext.questions.map(question => <li key={question}>{question}</li>)}</ul><p className="mt-5 text-sm text-neutral-600">Related project scope: <Link to={`/projects/${requestContext.project}`} className="font-semibold text-[#315cb4] underline underline-offset-4">{requestContext.title}</Link>. Scope requirements vary by building.</p></>}</div></section>
       {/* ==== CTA ==== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-16 md:pb-24">
+      <section className="page-shell pb-16 md:pb-24">
         <div className="relative overflow-hidden rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
           <div
             className="absolute -top-10 -right-10 h-56 w-56 rounded-full blur-3xl opacity-30"

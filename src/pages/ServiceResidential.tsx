@@ -75,7 +75,7 @@ export default function ServiceResidential() {
 /** Manufacturer logos, named as manufacturer logos. */
 function Equipment() {
   return (
-    <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12">
+    <section className="page-shell pb-12">
       <div className="max-w-3xl">
         <h2 className="text-2xl md:text-3xl font-bold">Equipment we install</h2>
         <p className="mt-4 text-neutral-700 leading-relaxed">

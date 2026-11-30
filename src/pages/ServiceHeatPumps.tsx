@@ -125,7 +125,7 @@ export default function ServiceHeatPumps() {
           })),
         }}
       />
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12 md:pb-16">
+      <section className="page-shell pb-12 md:pb-16">
         <div className="mb-6">
           <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
             FAQ

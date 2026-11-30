@@ -74,7 +74,7 @@ export default function Careers() {
           alt=""
         />
         <div className="hero-scrim absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
-        <div className="relative max-w-6xl mx-auto px-4 md:px-6 pt-28 md:pt-36 pb-10">
+        <div className="relative page-shell pt-28 md:pt-36 pb-10">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/15 text-white px-3 py-1 text-xs ring-1 ring-white/25 backdrop-blur">
             Careers at Allied
           </span>
@@ -103,7 +103,7 @@ export default function Careers() {
       </section>
 
       {/* ========== PERKS / WHY ALLIED ========== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-16">
+      <section className="page-shell py-12 md:py-16">
         <div className="mb-8 md:mb-10">
           <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
             Why Allied
@@ -134,9 +134,9 @@ export default function Careers() {
         <p className="mt-6 max-w-3xl text-sm leading-relaxed text-neutral-600">Benefits, training arrangements, equipment and schedules depend on the role and agreed employment terms. Ask the hiring team for the current details.</p>
       </section>
 
-      <p className="max-w-6xl mx-auto px-4 md:px-6 pb-6 text-neutral-700 leading-relaxed">Explore the types of work in our service and project teams. Availability, location and requirements should be confirmed with the hiring team before you apply.</p>
+      <p className="page-shell pb-6 text-neutral-700 leading-relaxed">Explore the types of work in our service and project teams. Availability, location and requirements should be confirmed with the hiring team before you apply.</p>
       {/* ========== OPENINGS FILTERS ========== */}
-      <section id="openings" className="max-w-6xl mx-auto px-4 md:px-6 pb-6">
+      <section id="openings" className="page-shell pb-6">
         <div className="rounded-2xl border border-neutral-200 bg-white p-4 md:p-5 shadow-sm">
           <div className="flex flex-col md:flex-row gap-3 md:items-center">
             <div className="flex-1">
@@ -168,7 +168,7 @@ export default function Careers() {
       </section>
 
       {/* ========== OPENINGS LIST ========== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12 md:pb-16">
+      <section className="page-shell pb-12 md:pb-16">
         {filtered.length === 0 ? (
           <div className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6 text-neutral-700">
             No roles match your filters right now. You can still{" "}
@@ -205,7 +205,7 @@ export default function Careers() {
       </section>
 
       {/* ========== CULTURE STRIP ========== */}
-      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-12 md:pb-16">
+      <section className="page-shell pb-12 md:pb-16">
         <div className="rounded-2xl overflow-hidden border border-neutral-200">
           <div className="grid md:grid-cols-2">
             <img
