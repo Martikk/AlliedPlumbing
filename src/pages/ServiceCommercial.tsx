@@ -133,6 +133,11 @@ export default function ServiceCommercial() {
         ]}
         cases={[
           {
+            to: '/projects/chesterfield',
+            label: '510 Chesterfield Avenue',
+            note: 'every domestic hot, cold and recirculation line replaced across 19 suites and 104 fixtures, with people living in the building.',
+          },
+          {
             to: '/projects/haro',
             label: '1755 Haro Street',
             note: 'a condensing plant serving both heating and domestic hot water for an apartment building.',

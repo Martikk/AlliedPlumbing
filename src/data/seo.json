@@ -310,5 +310,9 @@
   "/projects/sd48-office": {
     "title": "Sea to Sky District Office RTU Replacement",
     "description": "Five rooftop units replaced at the district’s head office, one on a new roofed-in curb, with the district’s own electricians. Squamish, BC."
+  },
+  "/projects/chesterfield": {
+    "title": "510 Chesterfield Domestic Water Repipe — Allied",
+    "description": "Hot, cold and recirculation distribution replaced across 19 suites and 104 fixtures in an occupied building. North Vancouver, BC."
   }
 }
