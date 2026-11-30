@@ -38,6 +38,58 @@ needed on the same topic:
 | 6.2 equipment | All three | Mitsubishi, Trane and Carrier added to the About list | — |
 | new | Solar panels at Olympic Village | Added to the maintained equipment on the strata page | Solar **thermal** or **photovoltaic**? They are different scopes and a reader in the trade will notice |
 
+### Read out of the project folder, 29 November 2026
+
+Allied's `7 - PROJECTS` folder files completed work by year, which answers
+part of 3.2 directly and turns up five things nobody had asked about.
+
+**Completion years now on the site**, from `5-Projects - Complete`:
+7360 Halifax Street **2024**, 945 Jervis Street **2025**, Hillcrest Middle
+Phase 2 **2026**.
+
+**Still without a year:** Leigh, Howe Sound, Miller Park and 1755 Haro
+Street. None appears in the year folders, so they predate that filing or sit
+somewhere else.
+
+**Five projects the site calls finished sit in `4-Projects - On going`:**
+456 West 5th Avenue, Collingwood Parent Wing (listed there as "Phase I &
+II"), Capilano Birch Building, Herbert Spencer ASHP Phase 1 and Myrtle
+Philip Phase 2. Their own project stories describe commissioning, handover
+and O&M manuals delivered, so the site still calls them complete — a job
+usually sits in "on going" until the deficiency list and the holdback clear.
+**Please confirm**, because the alternative is five pages claiming work that
+is still running.
+
+**"Burnaby Center" is its own folder, and it is not Lougheed Village.** The
+Lougheed Village folder holds heat exchanger replacements, boiler cleaning,
+a section re-seal, pot feeders and venting work — service, not a plant
+replacement. So 3.6 narrows to one question: may the Burnaby Centre building
+be named? The folder also says the job is still on going.
+
+**1501 Haro Street (Paul Plaza) completed in 2025** — that is question 3.8's
+"when". Still needed: the client and what boiler went in.
+
+**Capilano University, Alder Building.** The folder holds the boiler and
+controls quotes, a pneumatic upgrade quote and installation permits dated 5
+and 6 November 2026. That confirms the page-copy plan's pneumatic-to-DDC
+claim, which had been left out for want of evidence; the boilers page now
+cites it. It also looks like a project page worth writing.
+
+**456 West 5th is filed as "VPD ICBC 456 W 5th Ave"** — which answers the
+old question about whether ICBC belongs on the clients page. Say how they
+should be described and the page can carry it.
+
+**More school districts than the site can prove.** The folder shows Laity
+View (Maple Ridge), Bear Creek (Surrey), Kumsheen (Lytton), a Langley RFQ,
+Whistler Secondary, Brackendale, Valleycliffe, Cedardale, Eagle Harbour, VSB
+Education Centre and others. That looks like the nine districts the plan
+claimed. Confirm the list and the trust strip can carry the real number.
+
+**`7- Projects - All Projects Information` holds the rest of section 2**:
+Insurance, Bonding Folder, License, Red Seal and Corporate Organization and
+Management Structure. Say the word and those get read the same way the
+licences were.
+
 Still open and still worth five minutes: **1.3** which school districts (the
 site can prove five), **1.4** staff and ticket counts, **2.1–2.6** COR,
 WorkSafeBC, bonding and memberships, **4.1–4.3** response times and contract

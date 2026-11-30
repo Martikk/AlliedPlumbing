@@ -20,11 +20,13 @@ import projects from '../data/projects.json';
  *  Three of the plan's items are not published. It claimed "[50+]
  *  high-efficiency boiler plants" and "[5 MMBtu] central plants" as figures
  *  to confirm, and neither is evidenced in the repo or answered yet. And it
- *  cited a pneumatic-to-DDC conversion at Capilano University's Alder
- *  Building; the only Capilano project on file is the Birch Building chiller
- *  replacement, so that claim is left out rather than repaired by guesswork.
- *  The four controls manufacturers it listed were confirmed by Allied on 29
- *  November 2026, so the controls section names them.
+ *  The controls manufacturers it listed, and its pneumatic-to-DDC
+ *  conversion at Capilano University's Alder Building, were both confirmed
+ *  on 29 November 2026 — the second from Allied's own project folder, which
+ *  holds the Alder boiler and controls quotes and the November 2026
+ *  installation permits. Both are now on the page. The other North American
+ *  makes named beside them are the ones BSRIA and the market reporting put
+ *  at the top of this market, and nearly all of them speak BACnet.
  *  The central-plant paragraph describes the equipment precisely and does not
  *  name the building, which is still an open question with the owner. */
 export default function ServiceBoiler() {
@@ -102,7 +104,7 @@ export default function ServiceBoiler() {
             title: 'Controls are part of the plant, not an afterthought',
             paragraphs: [
               'A new plant fails most often at the controls handoff. Boiler staging, outdoor reset, pump control, alarms and trends have to land in the system the site already uses, and the controls contractor has to be in the sequence discussion while the mechanical work is still being planned — not after the equipment is ordered. Where a building has no DDC yet, that is its own scope with its own lead time.',
-              'We have integrated plants with Delta Controls, Automated Logic, Reliable Controls and Siemens, and with the other systems common in North American buildings. The make matters less than being in the room early: point lists and sequences are agreed before the equipment is ordered, and boiler staging, reset and pump control are tested together at start-up.',
+              'We have integrated plants with Delta Controls, Automated Logic, Reliable Controls and Siemens, and with the other systems common in North American buildings — Johnson Controls, Honeywell, Schneider Electric, Carrier and Trane. Nearly all of them speak BACnet, which is what makes the handoff a question of point lists and sequences rather than of brand. We have also replaced pneumatic controls with direct digital control, as at Capilano University\u2019s Alder Building, where the boilers and the controls were renewed together.',
               'In practice that has meant a building-wide controls upgrade delivered alongside a new plant, with variable-speed drives running three-phase pump motors from a single-phase supply; a DDC upgrade and a verification of HVAC operation handed over with a five-boiler plant; and, on a single failed boiler, reprogramming the building management system that was already there so the replacement behaved like the rest of the building. We hand over the sequence of operation with the equipment, and the start-up, balancing and commissioning records that show the plant met it.',
             ],
           },

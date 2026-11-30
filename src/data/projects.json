@@ -373,7 +373,8 @@
         "text": "Follow-up permit paperwork was assembled promptly, so closeout and holdback release were not delayed."
       }
     ],
-    "relatedService": "hvac"
+    "relatedService": "hvac",
+    "year": "2026"
   },
   {
     "id": "garibaldi",
@@ -852,7 +853,8 @@
         "text": "Allied priced two boiler options and a heat-pump make-up air option from several suppliers so the owner could compare."
       }
     ],
-    "relatedService": "boilers"
+    "relatedService": "boilers",
+    "year": "2025"
   },
   {
     "id": "halifax-7360",
@@ -902,6 +904,7 @@
         "text": "On the separate riser valve project, materials were lab-tested before cutting, and hot and cold water shutdowns were announced to each building."
       }
     ],
-    "relatedService": "boilers"
+    "relatedService": "boilers",
+    "year": "2024"
   }
 ]
