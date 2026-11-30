@@ -1,3 +1,4 @@
+import CountUp from './CountUp';
 import { yearsInBusiness } from '../config';
 import { currentLicences, licensedSummary } from '../lib/credentials';
 import {
@@ -86,9 +87,16 @@ export default function TrustStrip({ className = '' }: { className?: string }) {
   return (
     <section aria-label="Allied in numbers" className={className}>
       <div className="project-metrics trust-strip">
+        {/* The figures count up once, together, when the band is first
+            scrolled to. The figure itself is rendered on the server and is
+            what sits in the DOM at rest — see CountUp, which explains why
+            that matters on a band of credentials rather than a band of
+            marketing numbers, and why there is no stagger. */}
         {items.map(item => (
           <div key={item.label}>
-            <strong>{item.figure}</strong>
+            <strong>
+              <CountUp value={item.figure} />
+            </strong>
             <span>{item.label}</span>
             <small>{item.note}</small>
           </div>

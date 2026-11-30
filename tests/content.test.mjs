@@ -1028,3 +1028,19 @@ test('the 2026 document currency and the two named contacts are published', () =
     'no title is invented for a contact who was given without one',
   );
 });
+
+/** The trust strip figures count up, and the figures are still in the HTML.
+ *
+ *  This is the test that matters on a counting animation over credentials:
+ *  the prerendered page must carry the real numbers, not zeroes waiting for
+ *  JavaScript. A reader with scripting off, and a crawler, see 26+, 250+,
+ *  150+, 21, 10 and 3 exactly as a reader with it on sees them at rest. */
+test('every trust strip figure is in the prerendered HTML, not filled in by script', () => {
+  const html = readFileSync('dist/about/index.html', 'utf8').replace(/<!-- -->/g, '');
+  const strip = html.slice(html.indexOf('project-metrics trust-strip'));
+  const figures = [...strip.matchAll(/<strong>(?:<span[^>]*>)?([^<]+)/g)].map(m => m[1].trim());
+  assert.deepEqual(figures.slice(0, 6), ['26+', '250+', '150+', '21', '10', '3']);
+  // The count is an enhancement on top, so the span carries tabular numerals
+  // and the figure text sits inside it rather than being written by script.
+  assert.ok(strip.includes('class="tabular-nums"'), 'digits do not change width as they climb');
+});
