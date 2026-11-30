@@ -51,12 +51,29 @@ export default function CareerApplication() {
       setError(reason instanceof Error ? reason.message : 'Your application could not be sent. Please try again.');
     } finally { inFlight.current = false; setSending(false); requestAnimationFrame(() => resultRef.current?.focus()); }
   }
-  return <section ref={section} id="apply" className="max-w-6xl mx-auto px-4 md:px-6 pb-16 md:pb-24 scroll-mt-6">
+  /* The dark panel exists so that white inputs read against it, and it is
+     the fallback form that has white inputs. When the hosted form is
+     configured — which it is — that form arrives as its own white card with
+     its own "Introduce yourself" heading, so the panel framed a white card
+     in black and printed the heading twice. The explainer above it is now
+     ordinary page copy, and the panel is kept for the one case it was drawn
+     for. */
+  if (APPS_SCRIPT_URL) {
+    return <section ref={section} id="apply" className="page-shell pb-16 md:pb-24 scroll-mt-6">
+      <div className="max-w-2xl">
+        <h2 className="text-2xl md:text-3xl font-bold">What happens after you apply?</h2>
+        <p className="mt-3 leading-relaxed text-neutral-700">Share your experience, qualifications, availability and the kind of work you’re interested in. Your application goes to the hiring team, and if there is a suitable opening they will call you to talk about the role. No cover letter needed — a link to your resume is enough.</p>
+      </div>
+      <div className="mt-8"><EmbeddedEnquiry type="careers" role={role} /></div>
+    </section>;
+  }
+
+  return <section ref={section} id="apply" className="page-shell pb-16 md:pb-24 scroll-mt-6">
     <div className="rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
       <div className="mb-8 max-w-2xl"><h2 className="text-2xl font-bold">What happens after you apply?</h2><p className="mt-3 text-white/85 leading-relaxed">Share your experience, qualifications, availability and the kind of work you’re interested in. Your application details are sent for review. If there is a suitable opportunity, the hiring team can contact you to discuss the role and next steps.</p></div>
       <h2 className="text-2xl md:text-4xl font-extrabold">Introduce yourself</h2>
       <p className="mt-3 max-w-2xl text-white/85 leading-relaxed">Tell us about your trade, experience and the role you’re interested in. No cover letter needed. Include a link to your resume, or email your PDF separately.</p>
-      {APPS_SCRIPT_URL ? <EmbeddedEnquiry type="careers" role={role} /> : <form method="post" action={FORMSPREE_ENDPOINT} ref={formRef} aria-busy={sending} onSubmit={submit} aria-label="Careers application" className="mt-7 grid md:grid-cols-2 gap-5">
+      {<form method="post" action={FORMSPREE_ENDPOINT} ref={formRef} aria-busy={sending} onSubmit={submit} aria-label="Careers application" className="mt-7 grid md:grid-cols-2 gap-5">
         <label>Full name<input ref={name} name="name" autoComplete="name" required maxLength={150} className="input mt-2 !bg-white !text-neutral-900" /></label>
         <label>Email<input name="email" type="email" autoComplete="email" required maxLength={254} className="input mt-2 !bg-white !text-neutral-900" /></label>
         <label>Phone (optional)<input name="phone" type="tel" autoComplete="tel" maxLength={40} className="input mt-2 !bg-white !text-neutral-900" /></label>
