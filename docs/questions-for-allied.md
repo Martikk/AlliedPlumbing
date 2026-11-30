@@ -608,3 +608,43 @@ the correspondence, and the strata's plan number and management company.
    the number, and the SD48 jobs in the same folder (Pemberton Secondary,
    Squamish Elementary, the district office RTU and the Howe Sound library)
    are also unwritten.
+
+## Three thin project pages deepened, 30 November 2026
+
+Read from the mechanical specifications and turnover folders in
+`5-Projects - Complete/1-Completed Shared Folders`. These were the thinnest
+project pages on the site; all three were written originally from a portfolio
+summary rather than from the project documents.
+
+| Page | Was | Now | What the documents added |
+|---|---|---|---|
+| `/projects/miller-park` | 283 words | 783 | Four **IBC SL 40-399** boilers at 399 MBH gross input each, fully modulating on forced draft; two **Navien NPE-240A** instantaneous domestic hot water heaters, 199 MBH at 98 per cent; a new chimney, natural gas piping, domestic water and sanitary drainage, a packaged rooftop heat pump, horizontal unit ventilators, pumps and expansion tanks, and DDC with a written sequence of operation |
+| `/projects/leigh` | 339 words | 800 | The rooftop unit is a **hybrid**: a DX circuit at 31.3 MBH heating and 37.1 MBH total cooling, SEER 16, **and** a 34.7 MBH hydronic coil off the school's plant. 1,050 cfm supply of which 545 cfm outdoor air, 0.75 HP at 208/3/60. Vertical **and** horizontal unit ventilators |
+| `/projects/ridgeview` | 334 words | 759 | Gym air handling, reheat coils, fluid coils, pumps and expansion tanks, grilles, diffusers, louvers, motorised dampers and relief hood; Trane controls; and the full turnover manual index, which the page now lists section by section |
+
+Two locations were corrected from "School District No. 43, BC", which is not
+a place, to **Coquitlam, BC** — the specifications' own cover pages.
+
+**Not published:** the consulting engineer named on all three specifications,
+the firm that compiled the Ridgeview turnover manual, the commissioning and
+balancing firms, and the contract form and prices. Whether an engineer may be
+named is already an open question above.
+
+### Now open, from this reading
+
+8. **Ridgeview's phases.** The site dates the project 2022 and describes the
+   plant and the classroom conversion. The shared folder holds a Phase 2
+   turnover package whose submittals are dated February to June 2020, so the
+   phase numbering and the years do not line up. Which phase was which, and
+   when did each finish? The page currently says "two phases" without
+   assigning a year to the second, which is accurate but vague.
+9. **Leigh and Miller Park phase numbering.** Both specifications are headed
+   "HVAC Upgrade – Phase 1", and the lost-projects folder holds a "Leigh
+   Elementary Phase 3" and a "Miller Park Phase 2". Were later phases built by
+   someone else, or not built?
+10. **The remaining thin pages.** `/projects/myrtle-philip` (251 words),
+    `/projects/howe-sound` (275), `/projects/hillcrest` (280),
+    `/projects/garibaldi` (317), `/projects/glenayre` (323),
+    `/projects/nestor` (328) and `/projects/herbert-spencer` (351) are all
+    still written from the portfolio summary. Folders exist for each; the next
+    pass can do for them what this one did for these three.

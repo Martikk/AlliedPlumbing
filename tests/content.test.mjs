@@ -588,3 +588,62 @@ test('no project page claims a school district outside the stated list', () => {
   );
   assert.ok(withPages.has('74'), 'Gold Trail must now have a project page');
 });
+
+/** The three pages deepened from the districts' own mechanical
+ *  specifications on 30 November 2026, each from the equipment schedules in
+ *  the turnover folders. They were the thinnest project pages on the site at
+ *  283, 334 and 339 words against 548 to 857 for the ones written this week.
+ *
+ *  What is pinned here is the equipment, because that is what the schedules
+ *  evidence and what a reader can check, and the two locations that were
+ *  corrected from "School District No. 43, BC" — which is not a place — to
+ *  Coquitlam, the specifications' own cover page. */
+test('the deepened project pages carry the equipment their specifications schedule', () => {
+  const byId = id => projects.find(project => project.id === id);
+  const text = id => JSON.stringify(byId(id));
+
+  assert.equal(byId('miller-park').location, 'Coquitlam, BC');
+  assert.equal(byId('leigh').location, 'Coquitlam, BC');
+
+  assert.ok(/IBC SL 40-399/.test(text('miller-park')), 'four boilers, with the model');
+  assert.ok(/Navien NPE-240A/.test(text('miller-park')), 'instantaneous domestic hot water');
+  assert.ok(/chimney/i.test(text('miller-park')), 'the new plant needed one');
+
+  assert.ok(/hydronic heating coil/.test(text('leigh')), 'the rooftop unit is a hybrid');
+  assert.ok(/SEER 16/.test(text('leigh')));
+  assert.ok(/1,050 cfm/.test(text('leigh')), 'the scheduled airflow, not a tonnage');
+
+  assert.ok(/valve schedule/.test(text('ridgeview')), 'the turnover index is the point');
+  assert.ok(/seismic schedules/.test(text('ridgeview')));
+
+  // The specifications name a consulting engineer, and the turnover manual a
+  // compiler. Naming another firm's work is their decision, not ours, and
+  // whether an engineer may be named is still an open question with Allied.
+  const all = [text('miller-park'), text('leigh'), text('ridgeview')].join(' ');
+  for (const name of ['SMcN', 'Perfection Aire', 'Westar', 'Kane']) {
+    assert.ok(!all.includes(name), `${name} is a third party and is not ours to publish`);
+  }
+});
+
+/** A blank line in a project's prose is a paragraph break on the page.
+ *
+ *  Before this, overview, approach and outcome each rendered as one <p>, so
+ *  the longer prose on the deepened pages ran together into a single block.
+ *  A string with no blank line must still render as exactly one paragraph, so
+ *  that every project written before today is untouched. */
+test('project prose splits on blank lines and leaves single-paragraph projects alone', () => {
+  const count = id =>
+    (readFileSync(`dist/projects/${id}/index.html`, 'utf8').match(
+      /<div class="article-copy">[\s\S]*?<h2>Scope of work/,
+    ) ?? [''])[0].split('<p>').length - 1;
+  // haro's overview is one paragraph in the data and must stay one on the page
+  const haro = projects.find(project => project.id === 'haro');
+  assert.ok(!/\n\s*\n/.test(haro.overview));
+  assert.equal(count('haro'), 1, 'an unsplit overview renders as one paragraph');
+  // miller-park's approach carries a blank line, so its section gains one
+  const miller = projects.find(project => project.id === 'miller-park');
+  assert.ok(/\n\s*\n/.test(miller.approach), 'the data carries the break');
+  const html = readFileSync('dist/projects/miller-park/index.html', 'utf8');
+  const role = html.match(/Allied[^<]*role and coordination<\/h2>([\s\S]*?)<\/section>/)[1];
+  assert.ok(role.split('<p>').length - 1 >= 3, 'the role section renders its paragraphs');
+});
