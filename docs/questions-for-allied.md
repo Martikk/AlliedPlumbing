@@ -648,3 +648,36 @@ named is already an open question above.
     `/projects/nestor` (328) and `/projects/herbert-spencer` (351) are all
     still written from the portfolio summary. Folders exist for each; the next
     pass can do for them what this one did for these three.
+
+## Myrtle Philip deepened, and three findings, 30 November 2026
+
+`/projects/myrtle-philip` went from 251 words to 820, read from the
+issued-for-construction mechanical specification dated 23 June 2026 in
+`4-Projects - On going/SD48 (Sea-to-Sky) - Myrtle Philip HVAC Upgrade PH 2`.
+The page already said "Phase 2" and already named the buffer tank, pumps and
+VFDs, so the specification confirmed and extended it rather than contradicting
+it. Added: duct-mounted hydronic coils, hydronic terminal units, pipe and
+equipment insulation, firestopping and smoke seals, pipe cleaning and chemical
+treatment, and — the part the page now leads on — that the DDC was specified
+as a **points list** and a **written sequence of operation for the plant
+systems**, not as a brand.
+
+### Now open, from this reading
+
+11. **Is Myrtle Philip Phase 2 finished?** The folder is under
+    `4-Projects - On going`, the tender award letter is dated 9 June 2026 and
+    the issued-for-construction drawings 23 June 2026, with a change notice
+    six days later. You said earlier that the projects filed under "on going"
+    are closed, and the page is published as complete on that basis. Please
+    confirm, because the page now describes the work in detail and the
+    difference between "we did this" and "we are doing this" matters to a
+    bidders list.
+12. **Hillcrest and Garibaldi cannot be deepened from their folders.** The
+    Hillcrest Phase 2 estimate workbooks are empty templates and the Garibaldi
+    theatre RTU shared folder holds only an O&M index. Both pages are still
+    written from the portfolio summary. What was the scope on each?
+13. **Still thin, still unwritten from documents:** `/projects/howe-sound`
+    (275 words), `/projects/hillcrest` (280), `/projects/garibaldi` (317),
+    `/projects/glenayre` (323), `/projects/nestor` (328) and
+    `/projects/herbert-spencer` (351). Glenayre and Nestor are published as in
+    progress, so they can only be deepened on scope, not on outcome.

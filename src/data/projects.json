@@ -833,22 +833,28 @@
     "category": "Institutional",
     "location": "Whistler, BC",
     "client": "School District No. 48 (Sea to Sky)",
-    "summary": "A heating and ventilation upgrade for a mountain-community school in Whistler.",
+    "summary": "A low-temperature hydronic distribution upgrade with a buffer tank, variable-speed pumping and duct-mounted coils, specified down to the control points list.",
     "scope": [
-      "Hydronic buffer tank, pumps and variable frequency drives.",
-      "Sheet metal and ventilation modifications.",
-      "Glycol system work, controls, testing, adjusting and balancing."
+      "Installed a hydronic buffer tank, system pumps and variable frequency drives.",
+      "Installed hydronic piping and accessories, duct-mounted hydronic coils and terminal units.",
+      "Carried out the glycol system work, with pipe cleaning and chemical treatment of the system the new equipment inherits.",
+      "Completed the sheet metal and ventilation modifications, ductwork, hoods and duct accessories.",
+      "Delivered the direct digital controls against a specified points list and written sequences of operation for the plant systems, with control valves.",
+      "Carried out seismic control, pipe and equipment insulation, and firestopping and smoke seals.",
+      "Closed out with testing, adjusting, balancing and commissioning services, submittals, operator training and the operation and maintenance manuals."
     ],
-    "heading": "Working in a mountain town",
-    "overview": "Delivering in Whistler meant planning crews, deliveries and inspections around distance and a short construction season.",
-    "approach": "Allied scheduled out-of-town crews and deliveries, and managed manufacturing delays and scope changes with the design team.",
+    "heading": "A buffer tank, and a points list in the contract",
+    "overview": "Phase 2 of Myrtle Philip Community School’s HVAC upgrade is a distribution and controls project rather than an equipment swap: hydronic piping and pumps, a buffer tank, duct-mounted coils, terminal units, glycol, and a direct digital control system specified down to its points list. It is in Whistler, which decided the programme before any of that decided the scope.",
+    "approach": "Two things in this specification are worth pointing at, because they are the parts that decide whether a hydronic system behaves after handover.\n\nThe first is the buffer tank. A plant with more capacity than the building’s smallest load will short-cycle — firing, satisfying a small demand in a minute, and stopping, over and over, which wears the equipment and holds no stable temperature. A buffer tank gives that plant somewhere to put heat it has already made, so it runs in longer, steadier cycles. Paired with variable-speed pumping, it is what lets a system follow a shoulder-season load instead of hunting around it.\n\nThe second is that the controls were specified as a points list and a written sequence of operation for the plant systems, not as a brand and a promise. That is the difference between commissioning a control system against a document and accepting whatever was programmed. It is also what makes the building maintainable by someone who was not there.\n\nWhistler decided the rest. Crews, deliveries and inspections were planned around the distance from the Lower Mainland and a short construction season, and a change notice arrived within days of the issued-for-construction drawings — which is normal, and the reason a remote programme carries its own contingency rather than borrowing from the next day.",
     "planning": [
-      "HVAC upgrades for remote and resort-area schools.",
-      "Trade schedules built around travel and weather.",
-      "Commissioning and handover."
+      "Ask whether the plant needs a buffer tank before blaming the boilers for short-cycling. It is cheaper than the equipment it protects and it is what lets variable-speed pumping do its job.",
+      "Specify the DDC points list and the sequence of operation in the contract. A control system accepted as programmed is one nobody can later prove wrong.",
+      "On a remote site, plan crews, deliveries and inspections as their own schedule, and carry a contingency that does not assume a supply house down the road.",
+      "Expect a change notice early. On a project of this kind the drawings and the building disagree somewhere, and the time to price that is while the trade schedule is still being written.",
+      "Put pipe cleaning and chemical treatment in the scope. New equipment inherits the old system’s water, and that is the one thing a warranty will not cover."
     ],
-    "delivery": "",
-    "outcome": "The system was started up and the O&M manuals were delivered to the district.",
+    "delivery": "Delivered with out-of-town crews and planned deliveries, around a short mountain construction season.",
+    "outcome": "The school received its hydronic distribution, buffer tank, variable-speed pumping, duct coils and terminal units, with the control system started up against the specified sequences and the balancing and commissioning records to show it met them. The operation and maintenance manuals went to the district, which on a system with a points list in the contract means the next person to open the building system can read what it was meant to do.",
     "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760071290/Allied/10_kubptf.png",
     "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
     "featured": false,
@@ -875,7 +881,8 @@
         "text": "These were priced and agreed with the design team as the work progressed."
       }
     ],
-    "relatedService": "hvac"
+    "relatedService": "hvac",
+    "outcomeLine": "A hydronic buffer tank, variable-speed pumping, duct-mounted coils and DDC delivered against a specified points list — School District No. 48 (Sea to Sky), Whistler."
   },
   {
     "id": "jervis",
