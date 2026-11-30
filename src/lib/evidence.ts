@@ -19,8 +19,24 @@ import { yearsInBusiness } from '../config';
  *  repository does not, and until it does these functions report the floor
  *  that can be shown rather than the number that was hoped for. */
 
-/** District numbers taken from the client names, low to high. */
+/** Every BC school district Allied has worked for, low to high.
+ *
+ *  Five are evidenced by a project page on this site. The other four —
+ *  Surrey, Burnaby, Maple Ridge and Gold Trail — come from the completed
+ *  projects in Allied's own folder: Bear Creek Elementary in Surrey, Gilmore
+ *  and Stoney Creek in Burnaby, Laity View in Maple Ridge and Kumsheen
+ *  Secondary in Lytton. Each school's district was checked against the
+ *  district's own listing rather than assumed from the town.
+ *
+ *  So the list is stated rather than derived, and `data/company-figures.json`
+ *  records which of the two kinds of evidence each one rests on. */
 export function schoolDistricts(): string[] {
+  return figures.schoolDistricts.map(district => String(district.no));
+}
+
+/** The districts that have a project page here, which is the subset a
+ *  reader can click through and check. */
+export function districtsWithProjects(): string[] {
   const numbers = projects
     .map(project => project.client)
     .filter(client => client.includes('School District'))
@@ -29,12 +45,13 @@ export function schoolDistricts(): string[] {
   return [...new Set(numbers)].sort((a, b) => Number(a) - Number(b));
 }
 
-/** The same districts written out: "No. 39, No. 40 … and No. 48". */
+/** The same districts written out: "No. 36, 39 … and 74". Nine numbers do
+ *  not want the word "No." nine times. */
 export function districtSentence(): string {
   const districts = schoolDistricts();
   if (districts.length === 0) return '';
   if (districts.length === 1) return `No. ${districts[0]}`;
-  return `No. ${districts.slice(0, -1).join(', No. ')} and No. ${districts.at(-1)}`;
+  return `No. ${districts.slice(0, -1).join(', ')} and ${districts.at(-1)}`;
 }
 
 /** Projects with a page on this site. */

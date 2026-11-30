@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import projects from '../data/projects.json';
-import { districtSentence } from '../lib/evidence';
+import { districtSentence, schoolDistricts } from '../lib/evidence';
 
 /** Section 2 of the November 2026 page-copy plan: who Allied works for,
  *  which is the first thing an institutional buyer wants and the one thing
@@ -30,7 +30,7 @@ export default function WhoWeWorkFor() {
     {
       icon: <HatIcon />,
       title: 'Schools and institutions',
-      text: `${institutional} of the project pages on this site are institutional: boiler plants, classroom ventilation and cooling for school districts ${districtSentence()}, for Capilano University and for Collingwood School. Most of it is scheduled around the school calendar, because most of it happens while classes run.`,
+      text: `We have worked for ${schoolDistricts().length} BC school districts — ${districtSentence()} — and ${institutional} of the project pages here are institutional: boiler plants, classroom ventilation and cooling, for those districts and for Capilano University and Collingwood School. Most of it is scheduled around the school calendar, because most of it happens while classes run.`,
       to: '/projects',
       cta: 'See school projects',
     },

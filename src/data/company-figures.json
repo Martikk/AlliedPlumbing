@@ -12,5 +12,52 @@
     "Resort Municipality of Whistler — plumbing contractor",
     "District of West Vancouver — HVAC and refrigeration contractor"
   ],
-  "corCertified": true
+  "corCertified": true,
+  "schoolDistricts": [
+    {
+      "no": 36,
+      "name": "Surrey",
+      "evidence": "folder"
+    },
+    {
+      "no": 39,
+      "name": "Vancouver",
+      "evidence": "project page"
+    },
+    {
+      "no": 40,
+      "name": "New Westminster",
+      "evidence": "project page"
+    },
+    {
+      "no": 41,
+      "name": "Burnaby",
+      "evidence": "folder"
+    },
+    {
+      "no": 42,
+      "name": "Maple Ridge – Pitt Meadows",
+      "evidence": "folder"
+    },
+    {
+      "no": 43,
+      "name": "Coquitlam",
+      "evidence": "project page"
+    },
+    {
+      "no": 45,
+      "name": "West Vancouver",
+      "evidence": "project page"
+    },
+    {
+      "no": 48,
+      "name": "Sea to Sky",
+      "evidence": "project page"
+    },
+    {
+      "no": 74,
+      "name": "Gold Trail",
+      "evidence": "folder"
+    }
+  ]
 }

@@ -90,6 +90,66 @@ Insurance, Bonding Folder, License, Red Seal and Corporate Organization and
 Management Structure. Say the word and those get read the same way the
 licences were.
 
+### Settled 30 November 2026
+
+**Project values are not going on the site. Ever.** Allied's decision, and
+it closes question 3.1 for good: no contract value, no band, no "about
+$900K". The permission letter the plan drafted for owners is not being sent
+either. Anyone who needs a number asks for it with a submission, which is
+what the procurement page already says about references.
+
+What that leaves worth asking an owner for is narrower and easier: a
+sentence they are happy to be quoted on, and permission to photograph a
+mechanical room.
+
+**Nine school districts, confirmed and published.** The site proved five
+from its project pages. Four more came out of the completed-projects folder
+and were checked against each district's own listing rather than guessed
+from the town:
+
+| District | School in the folder |
+|---|---|
+| No. 36 Surrey | Bear Creek Elementary |
+| No. 41 Burnaby | Gilmore Community School, Stoney Creek |
+| No. 42 Maple Ridge – Pitt Meadows | Laity View Elementary |
+| No. 74 Gold Trail | Kumsheen Secondary, Lytton |
+
+So the trust strip says 9, and `company-figures.json` records which of the
+nine rest on a project page and which on the folder. School District 35
+(Langley) is **not** counted: the folder holds an RFQ, not a job.
+
+**Emergency cover is 24/7**, which the site already says on every page. No
+arrival-time target is published, and that is still the right call unless
+dispatch can meet a number every time rather than most times. If it can,
+say "on site within N hours in Metro Vancouver" and the procurement page
+will carry it.
+
+### The tickets that exist in BC, so 1.4 can be answered
+
+Count the people, not the certificates — someone may hold three.
+
+**Red Seal trades** (interprovincial, the ones that apply here):
+Plumber · Steamfitter/Pipefitter · Sheet Metal Worker · Refrigeration and
+Air Conditioning Mechanic · Gasfitter is **not** a Red Seal trade in BC.
+
+**Technical Safety BC certificates of qualification** (BC-only, and the ones
+that decide who may legally do the work):
+Gasfitter Class A — no limit on input · Gasfitter Class B — appliances up to
+400,000 BTU/h · Gasfitter Class C — propane, limited · Refrigeration
+Operator and Power Engineer classes, if anyone holds them.
+
+**Other certifications that show up on a prequalification form:**
+Cross-connection control (backflow) tester · Plumbing Official · Asbestos
+abatement (as of 2024, BC requires licensed abatement contractors) ·
+Confined space, fall protection, first aid.
+
+**Apprentices:** SkilledTradesBC registration, by trade and by level.
+
+Allied has already said: **15+ Red Seal**. The remaining numbers are the
+gasfitter classes, the backflow testers, the refrigeration mechanics, the
+registered apprentices, and the total head count split into field and
+office.
+
 ### Answered 30 November 2026 — and now on the site
 
 Allied's reply to the folder read: the documents exist, they are simply
