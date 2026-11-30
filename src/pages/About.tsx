@@ -4,7 +4,8 @@ import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
 import { corCertified, redSealOnStaff } from '../lib/evidence';
 import projects from '../data/projects.json';
-import { LABEL, RESPONSE_PROMISE, yearsInBusiness } from '../config';
+import { LABEL, PHONE, PHONE_HREF, RESPONSE_PROMISE, SERVICE_AREA_SENTENCE, yearsInBusiness } from '../config';
+import { licensedSummary } from '../lib/credentials';
 
 /** The page someone reads when they are deciding whether to trust Allied with
  *  a building. At 189 words it could not do that, and it was the thinnest page
@@ -41,7 +42,15 @@ export default function About() {
 
     <TrustStrip className="mt-12" />
 
-    <section className="mt-12 max-w-3xl">
+    {/* A reading measure is 50 to 75 characters, so the prose stays at
+        max-w-3xl however wide the page is. What was wrong on a large
+        display was not the measure but what sat beside it: nothing. The
+        right-hand column now carries the four facts a reader of this page
+        is checking for and the two ways to act on them, and it follows
+        them down the page. */}
+    <div className="mt-12 grid items-start gap-10 lg:grid-cols-[minmax(0,48rem)_minmax(0,1fr)] lg:gap-16">
+      <div className="min-w-0">
+    <section className="max-w-3xl">
       <h2 className="text-3xl font-bold">The work itself</h2>
       <p className="mt-4 leading-relaxed text-neutral-700">On site the work is mechanical: boiler plant replacements, air-source heat pump conversions, rooftop chillers, classroom and gymnasium ventilation, domestic hot water plants, make-up air units, and the gas fitting, piping and controls that tie them together. We also carry out the plumbing and the preventive maintenance that keep those systems running after the project closes, so the handover records stay with the people who hold them.</p>
       <ul className="mt-6 space-y-3 text-neutral-700">
@@ -87,6 +96,40 @@ export default function About() {
       <p className="mt-4 leading-relaxed text-neutral-700">We train our own trades, and most of our site supervisors started with Allied as apprentices. The qualifications held by the people who run the work are listed against each name below.</p>
       <p className="mt-6"><Link to="/careers" className="font-semibold text-red-800 underline underline-offset-4">Working at Allied</Link></p>
     </section>
+
+      </div>
+
+      <aside className="lg:sticky lg:top-28">
+        <div className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6">
+          <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-neutral-500">At a glance</h2>
+          <dl className="mt-4 space-y-4 text-sm">
+            <div>
+              <dt className="text-neutral-600">In business</dt>
+              <dd className="mt-0.5 font-semibold text-neutral-900">More than {yearsInBusiness()} years, from Burnaby</dd>
+            </div>
+            <div>
+              <dt className="text-neutral-600">Licensed by Technical Safety BC</dt>
+              <dd className="mt-0.5 font-semibold text-neutral-900">{licensedSummary() || 'See the register'}</dd>
+            </div>
+            <div>
+              <dt className="text-neutral-600">On the crews</dt>
+              <dd className="mt-0.5 font-semibold text-neutral-900">More than {redSealOnStaff()} Red Seal journeypersons</dd>
+            </div>
+            <div>
+              <dt className="text-neutral-600">Where we work</dt>
+              <dd className="mt-0.5 font-semibold text-neutral-900">{SERVICE_AREA_SENTENCE.replace('Serving ', '')}</dd>
+            </div>
+          </dl>
+          <Link to="/quote" className="btn-brand mt-6 w-full justify-center">{LABEL.quote}</Link>
+          <p className="mt-3 text-center text-sm text-neutral-600">
+            or call <a href={PHONE_HREF} className="font-semibold text-neutral-900 underline underline-offset-4">{PHONE}</a>
+          </p>
+          <p className="mt-5 border-t border-neutral-200 pt-4 text-sm leading-relaxed text-neutral-600">
+            Prequalifying us? The <Link to="/rfp" className="font-semibold text-red-800 underline underline-offset-4">procurement page</Link> has the company facts, the licences and the insurance in one place.
+          </p>
+        </div>
+      </aside>
+    </div>
 
     <div className="mt-12"><TeamSection /></div>
 
