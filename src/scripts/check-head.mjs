@@ -123,6 +123,12 @@ const routes = Object.keys(seo).length;
   const horizon = new Date(today.getTime() + 60 * 86_400_000).toISOString().slice(0, 10);
   const now = today.toISOString().slice(0, 10);
   for (const licence of credentials.licences) {
+    // Allied has stated this one is renewed under a new licence. The number
+    // and term are not on file, so the page keeps the term the register last
+    // showed and keeps saying when it was read. Repeating the warning every
+    // build after the answer has been given is how a real warning stops
+    // being read.
+    if (licence.renewalStatedOn) continue;
     if (licence.expires <= now)
       warnings.push(`${licence.number} expired on ${licence.expires} and is no longer published`);
     else if (licence.expires <= horizon)

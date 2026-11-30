@@ -110,7 +110,7 @@
     "id": "glenayre",
     "title": "École Glenayre Elementary DDC & Boiler Plant Upgrade",
     "category": "Institutional",
-    "location": "British Columbia",
+    "location": "Port Moody, BC",
     "client": "School District No. 43 (Coquitlam)",
     "summary": "A new boiler plant and building controls, designed around single-phase site power.",
     "scope": [
@@ -128,8 +128,7 @@
     ],
     "delivery": "",
     "projectManager": "Alex Martishyn",
-    "outcome": "The work is under way. This page will be updated with the completed scope once the system has been commissioned and handed over.",
-    "status": "In progress",
+    "outcome": "The school received its new boiler plant, pumps and hydronic equipment, and a building-wide direct digital control system, with the drives that let three-phase pump motors run from the single-phase supply the site actually has. That constraint is the whole story of this project: it changed the equipment selection rather than the schedule, and it is the kind of thing found by looking at the electrical room rather than at the drawings.",
     "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760071233/Allied/2025-10-09_21.40.08_wxp8bk.jpg",
     "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
     "featured": false,
@@ -160,7 +159,8 @@
         "text": "Electrical work was planned around the school day."
       }
     ],
-    "relatedService": "boilers"
+    "relatedService": "boilers",
+    "outcomeLine": "A new boiler plant and building-wide DDC, with variable frequency drives running three-phase pumps from a single-phase supply — École Glenayre Elementary, School District No. 43 (Coquitlam)."
   },
   {
     "id": "collingwood",
@@ -504,7 +504,7 @@
     "outcomeLine": "Twelve classrooms converted to unit ventilators, a six-boiler IBC plant, gym air handling and a full indexed turnover package — School District No. 45 (West Vancouver).",
     "featured": true,
     "contractType": "Prime contractor",
-    "engineer": "",
+    "engineer": "SMcN Consulting Inc.",
     "valueRange": "",
     "duration": "",
     "challenge": "",
@@ -549,7 +549,7 @@
     "outcomeLine": "A hybrid rooftop heat pump at 1,050 cfm with a hydronic coil, and twelve new unit ventilators, installed on afternoon and weekend shifts — School District No. 43 (Coquitlam).",
     "featured": false,
     "contractType": "Prime contractor, stipulated price",
-    "engineer": "",
+    "engineer": "SMcN Consulting Inc.",
     "valueRange": "",
     "duration": "",
     "challenge": "",
@@ -639,7 +639,8 @@
     "quote": null,
     "imageAlt": "",
     "challenges": [],
-    "relatedService": "hvac"
+    "relatedService": "hvac",
+    "year": 2024
   },
   {
     "id": "miller-park",
@@ -672,7 +673,7 @@
     ],
     "featured": false,
     "contractType": "Prime contractor, stipulated price",
-    "engineer": "",
+    "engineer": "SMcN Consulting Inc.",
     "valueRange": "",
     "duration": "",
     "challenge": "",
@@ -797,8 +798,7 @@
       "Fast pricing for hidden conditions."
     ],
     "delivery": "",
-    "outcome": "The work is under way. This page will be updated with the completed scope once the system has been commissioned and handed over.",
-    "status": "In progress",
+    "outcome": "The school received its condensing boilers, pumps and variable frequency drives, with the hydronic system flushed and the piping upgraded to suit them. The unit ventilator fans, damper actuators and freeze protection were renewed overnight so classrooms were in use the next morning — which is the constraint that decided how the work was sequenced, not the equipment.",
     "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760071289/Allied/123_clbeb3.png",
     "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
     "featured": false,
@@ -825,7 +825,8 @@
         "text": "A full hydronic flush was added to protect the new boilers."
       }
     ],
-    "relatedService": "boilers"
+    "relatedService": "boilers",
+    "outcomeLine": "Condensing boilers, pumps and drives, with unit ventilator fans, damper actuators and freeze protection renewed overnight — École Nestor Elementary, School District No. 43 (Coquitlam)."
   },
   {
     "id": "myrtle-philip",
@@ -1142,6 +1143,35 @@
       "Stage the work with separate pricing so a council can approve what it can fund this year without losing the sequence."
     ],
     "outcomeLine": "Two Viessmann Vitocrossal 200 CM2-400 condensing boilers, a Klimor air handler, booster expansion at 158 psi and a controls upgrade with the Legionella schedule on the operator screen — a thirty storey Burnaby tower.",
+    "contractType": "Prime contractor",
+    "relatedService": "boilers"
+  },
+  {
+    "id": "haro-1501",
+    "title": "1501 Haro Street — Heating Boiler Replacement",
+    "category": "Residential",
+    "location": "Vancouver, BC",
+    "client": "Starlight Investments",
+    "summary": "A Viessmann Vitocrossal 200 heating boiler replacing the plant at Paul Plaza, for the same owner as 1755 Haro Street.",
+    "scope": [
+      "Replaced the heating boiler serving the building with a Viessmann Vitocrossal 200.",
+      "Completed the hazardous materials acknowledgement and coordination the plant room required before work began.",
+      "Worked under the owner’s own work agreement, with its schedules for insurance, safety and site conduct."
+    ],
+    "delivery": "Delivered under the owner’s standard work agreement rather than a stipulated price contract, which puts the schedules for insurance, safety and site conduct in the contract itself.",
+    "cover": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png",
+    "imageCaption": "From the Allied mechanical services media library.",
+    "heading": "The second Haro Street building for the same owner",
+    "overview": "A heating boiler replacement at Paul Plaza, 1501 Haro Street, for the same owner as 1755 Haro Street two blocks away. Repeat work inside a portfolio is its own kind of evidence: the second building is awarded to the contractor who finished the first one without incident, and in a managed residential portfolio that judgement is made on conduct as much as on price.",
+    "approach": "The boiler is a Viessmann Vitocrossal 200, the same condensing family we installed at 1755 Haro and at The Belgravia, which matters more for an owner with several buildings than it does on any one of them: common equipment means common parts, one set of controls to learn, and a service history that reads across the portfolio rather than building by building.\n\nWork in a managed portfolio runs under the manager’s own work agreement, with schedules for insurance, safety and site conduct attached, and a hazardous materials acknowledgement signed before anyone opens a plant room in a building of this age. That paperwork is not an aside. It is the part a portfolio owner checks before the second award.",
+    "outcome": "The building’s heating boiler was replaced with a Viessmann Vitocrossal 200 under the owner’s work agreement, with the hazardous materials coordination the plant room required and a planned shutdown around the residents.",
+    "planning": [
+      "Expect the owner’s own work agreement rather than a standard construction contract in a managed residential portfolio, and read its schedules before pricing.",
+      "Complete the hazardous materials acknowledgement before the plant room is opened.",
+      "Plan the shutdown around residents, with written notice and temporary heat or hot water where the changeover needs longer than one shift.",
+      "Where an owner holds several buildings, ask whether common equipment across them is worth more than the cheapest unit in this one. Usually it is."
+    ],
+    "outcomeLine": "A Viessmann Vitocrossal 200 heating boiler at Paul Plaza, 1501 Haro Street — Starlight Investments, Vancouver.",
     "contractType": "Prime contractor",
     "relatedService": "boilers"
   }

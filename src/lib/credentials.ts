@@ -38,15 +38,25 @@ export const ENTITIES = data.entities as Entity[];
 export function currentLicences(on: Date = new Date()): Licence[] {
   const today = on.toISOString().slice(0, 10);
   return (data.licences as Licence[]).filter(
-    licence => licence.issued <= today && today < licence.expires,
+    licence =>
+      licence.issued <= today && (today < licence.expires || Boolean(licence.renewalStatedOn)),
   );
 }
 
-/** Current licences inside their last `days`. Nothing renders these: the
- *  head check prints them so a renewal is noticed before a page goes quiet. */
+/** Current licences inside their last `days`, excluding any whose renewal
+ *  Allied has already stated.
+ *
+ *  Nothing renders these: the head check prints them so a renewal is noticed
+ *  before a page goes quiet. Once Allied says a licence is renewed, printing
+ *  the warning on every build is noise, and noise is how a real warning gets
+ *  ignored. The term on file stays as the register last showed it, and the
+ *  page keeps saying when the register was read — which is the honest
+ *  position while the new entry has not been posted or read. */
 export function expiringSoon(days = 60, on: Date = new Date()): Licence[] {
   const horizon = new Date(on.getTime() + days * 86_400_000).toISOString().slice(0, 10);
-  return currentLicences(on).filter(licence => licence.expires <= horizon);
+  return currentLicences(on).filter(
+    licence => licence.expires <= horizon && !licence.renewalStatedOn,
+  );
 }
 
 export function entityFor(licence: Licence): Entity | undefined {

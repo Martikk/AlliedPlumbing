@@ -56,7 +56,10 @@ test('published articles have complete content and indexed routes', () => {
  *  status IS a completion claim — which is why the in-progress four are
  *  checked by their status rather than by their wording. */
 test('unfinished projects claim no completion, and withheld client names stay out', () => {
-  const running = ['crosstown', 'crosstown-phase-2', 'nestor', 'glenayre'];
+  // Glenayre and Nestor were running until Allied confirmed both finished on
+  // 30 November 2026. Their pages now describe completed work, so they moved
+  // out of this list rather than the list being relaxed.
+  const running = ['crosstown', 'crosstown-phase-2'];
   for (const id of running) {
     const project = projects.find(item => item.id === id);
     assert.equal(project.status, 'In progress', `${id} must not read as finished`);
@@ -82,10 +85,21 @@ test('unfinished projects claim no completion, and withheld client names stay ou
   }
   assert.ok(projects.some(item => item.client === 'Collingwood School'));
 
-  // 1501 Haro Street is held back: its client and equipment are unconfirmed.
-  // 1755 Haro Street is a different building and stays published.
-  assert.ok(!projects.some(item => /1501 Haro/.test(item.title)));
+  // 1501 Haro Street was held back for a week on two counts, and Allied
+  // settled both on 30 November 2026: the boiler is a Viessmann Vitocrossal
+  // 200, and the owner may be named on a new page. So it is published, and
+  // what this now checks is that it carries both answers.
+  const haro1501 = projects.find(item => /1501 Haro/.test(item.title));
+  assert.ok(haro1501, '1501 Haro is published now that its owner and boiler are confirmed');
+  assert.equal(haro1501.client, 'Starlight Investments');
+  assert.ok(/Vitocrossal 200/.test(JSON.stringify(haro1501)));
   assert.ok(projects.some(item => item.title === '1755 Haro Street'));
+  // The consent was for a new page. 945 Jervis and 7360 Halifax were written
+  // under the earlier answer and are left exactly as they stand, because
+  // nobody asked for them to be rewritten.
+  for (const id of ['jervis', 'halifax-7360']) {
+    assert.equal(projects.find(item => item.id === id).client, 'Private rental housing owner');
+  }
 
   // Every project names a service that exists, which is what ProjectDetail
   // now reads instead of a hand-maintained list of ids.
@@ -616,11 +630,19 @@ test('the deepened project pages carry the equipment their specifications schedu
   assert.ok(/valve schedule/.test(text('ridgeview')), 'the turnover index is the point');
   assert.ok(/seismic schedules/.test(text('ridgeview')));
 
-  // The specifications name a consulting engineer, and the turnover manual a
-  // compiler. Naming another firm's work is their decision, not ours, and
-  // whether an engineer may be named is still an open question with Allied.
+  // Allied cleared the consulting engineer to be named on 30 November 2026,
+  // so the three specifications credit the firm that wrote them. Everyone
+  // else in those folders stays unnamed: the turnover manual's compiler and
+  // the commissioning and balancing firms were never part of that answer.
+  for (const id of ['miller-park', 'leigh', 'ridgeview']) {
+    assert.equal(
+      projects.find(project => project.id === id).engineer,
+      'SMcN Consulting Inc.',
+      `${id} credits the consulting engineer`,
+    );
+  }
   const all = [text('miller-park'), text('leigh'), text('ridgeview')].join(' ');
-  for (const name of ['SMcN', 'Perfection Aire', 'Westar', 'Kane']) {
+  for (const name of ['Perfection Aire', 'Westar', 'Kane']) {
     assert.ok(!all.includes(name), `${name} is a third party and is not ours to publish`);
   }
 });
@@ -709,4 +731,66 @@ test('the answers of 30 November are published as derived figures, not typed one
       `${city} is stated without a category until a copy is on file`,
     );
   }
+});
+
+/** A project credits its consulting engineer only where Allied cleared it.
+ *
+ *  The field existed in the data from the start and nothing ever rendered it,
+ *  so setting it did nothing until now. Projects without an engineer on file
+ *  must render no credit line at all rather than an empty one. */
+test('the engineer credit renders where there is one and nowhere else', () => {
+  for (const project of projects) {
+    // React brackets an interpolated value with comment markers, so they come
+    // out before the text is matched.
+    const html = readFileSync(`dist/projects/${project.id}/index.html`, 'utf8')
+      .replace(/<!-- -->/g, '');
+    const line = 'Mechanical design and specification by';
+    if (project.engineer) {
+      assert.ok(
+        html.includes(`${line} ${project.engineer}`),
+        `${project.id} must credit ${project.engineer}`,
+      );
+    } else {
+      assert.ok(!html.includes(line), `${project.id} has no engineer and must credit none`);
+    }
+  }
+});
+
+/** The tenth school district, and the three kinds of evidence behind the
+ *  published figure.
+ *
+ *  Allied confirmed on 30 November 2026 that the SD63 project was theirs and
+ *  the folder is simply lost, so the figure goes from nine to ten. Saanich is
+ *  the only entry resting on Allied's word alone, and it is marked that way
+ *  in the data rather than being quietly mixed in with the ones a reader can
+ *  check. */
+test('the school district figure is ten, and says what each one rests on', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  assert.equal(figures.schoolDistricts.length, 10);
+  const saanich = figures.schoolDistricts.find(district => district.no === 63);
+  assert.ok(saanich, 'SD63 Saanich is the tenth');
+  assert.equal(saanich.evidence, 'stated', 'its folder is lost, so it rests on Allied’s word');
+  for (const district of figures.schoolDistricts) {
+    assert.ok(['folder', 'project page', 'stated'].includes(district.evidence));
+  }
+  const about = readFileSync('dist/about/index.html', 'utf8');
+  assert.ok(about.includes('63'), 'the district list on /about includes No. 63');
+});
+
+/** A licence whose renewal Allied has stated keeps its place.
+ *
+ *  LBP0208185's term on file runs out on 14 December 2026 and Allied says it
+ *  is renewed under a new licence whose number is not on file. The page keeps
+ *  showing it and keeps saying when the register was read, which is the
+ *  honest position; the head check stops warning, because a warning repeated
+ *  after it has been answered is how a real warning gets ignored. */
+test('a stated renewal keeps the licence published and quietens the check', () => {
+  const credentials = JSON.parse(readFileSync('src/data/credentials.json', 'utf8'));
+  const renewed = credentials.licences.find(licence => licence.renewalStatedOn);
+  assert.ok(renewed, 'one licence carries a stated renewal');
+  assert.equal(renewed.number, 'LBP0208185');
+  // The term on file is untouched: it is what the register last showed.
+  assert.equal(renewed.expires, '2026-12-14');
+  const about = readFileSync('dist/about/index.html', 'utf8');
+  assert.ok(about.includes('Technical Safety BC'), 'the credentials section still renders');
 });

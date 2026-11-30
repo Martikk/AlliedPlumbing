@@ -151,3 +151,48 @@ documents already in the folders without any reply:
 - `/projects/hillcrest` — a written quote and a scope workbook
 
 `/projects/howe-sound` is the exception, and it is question 17.
+
+---
+
+## Second batch of answers, 30 November 2026 — applied
+
+| Answer | What changed on the site |
+|---|---|
+| **Photographs: yes, handled manually** | Permission recorded. Allied is placing them step by step, so nothing was published from the folders. |
+| **14 — Starlight may be named** | `/projects/haro-1501` is **published**, closing audit Q10 together with the boiler below. 945 Jervis and 7360 Halifax are left exactly as they stand: the consent was for a new page and nobody asked for the old ones to be rewritten. Say the word and they change too. |
+| **15 — the engineer may be named** | The three school pages written from the specifications now credit **SMcN Consulting Inc.** The field existed in the data from the start and nothing rendered it; it does now. The turnover manual's compiler and the commissioning and balancing firms stay unnamed — they were not part of this answer. |
+| **17 — Howe Sound finished 2024** | Published. |
+| **19 — Glenayre and Nestor finished** | Both moved from "in progress" to completed work, with outcome paragraphs written from their documented scope. |
+| **21 — Garibaldi is one project** | Recorded. Portree Way and 38430 Buckley Avenue are that project's addresses, not separate jobs. |
+| **22 — Glenayre is in Port Moody** | Published. Audit Q11 closed; the page no longer says "British Columbia". |
+| **1501 Haro: Viessmann Vitocrossal 200** | On the page, and in the plant table on `/services/boilers`. |
+| **29 — SD63 was ours, the folder is lost** | **The headline figure went from nine school districts to ten.** Saanich is marked in the data as resting on Allied's word rather than on a folder or a page, which is the only one of the ten that does. |
+| **Licence LBP0208185 renewed under a new licence** | The warning is off. The page keeps the licence and keeps saying when the register was read. |
+
+### Still needed, and short
+
+- **a. One boiler every two months — plants or appliances?** Still the one that
+  matters most, because it is sixty plants on a page a bidders list reads.
+- **b. Which Liam, and at what address?**
+- **c. Nick on the five maintenance numbers.**
+- **d. The certificates themselves** — 2026 insurance, WorkSafeBC clearance,
+  Surrey and North Vancouver licences. These still gate the prequalification
+  pack PDF.
+- **e. Completion years.** "2023" was given after Howe Sound's 2024, and it
+  cannot be applied to the rest, because the documents disagree with it:
+  Leigh and Miller Park are Phase 1 specifications dated September 2020,
+  Stoney Creek is filed under 2024, Maple Creek under 2025, and The
+  Belgravia's booster commissioning report is dated 16 December 2024. Which
+  of those is 2023 — or is 2023 the year for a different project in the list?
+  Those pages carry no year until this is settled.
+- **f. The new licence number** for the boiler, pressure vessel and
+  refrigeration licence, so the register entry can be read once and the term
+  on file replaced. Not a nag — one number, once.
+- **g. Dominion 500 Royal Avenue.** Two Viessmann Vitocrossal 200 boilers is
+  enough for the equipment line but not for a page: who was the client, and
+  is it residential, commercial or institutional?
+- **h. The Google Business Profile and LinkedIn URLs.** "Add" was the answer,
+  but no addresses came with it. Paste the two links and they go into the
+  structured data.
+- **i. Herbert Spencer phase 2** — the heat pump make and capacity. The answer
+  was cut off mid-word.
