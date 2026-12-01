@@ -188,14 +188,14 @@ export default function ServiceCommercial() {
       />
       <section className="page-shell pb-4">
         <div className="mb-6">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             FAQ
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">
             What building managers ask us first
           </h2>
         </div>
-        <div className="divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+        <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
           {FAQ.map(item => (
             <FaqItem key={item.q} question={item.q}>
               {item.a}

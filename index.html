@@ -10,6 +10,10 @@
       content="Plumbing, heating, boiler plants and HVAC for schools, strata and commercial buildings across Metro Vancouver. 24/7: 604-731-1000."
     />
     <meta name="theme-color" content="#d61e1e" />
+    <!-- There is no dark theme. Declaring it here rather than only in CSS
+         means UA form controls and scrollbars are painted light from the
+         first paint, instead of switching once the stylesheet arrives. -->
+    <meta name="color-scheme" content="light" />
 
     <!-- CANONICAL — rewritten per route by the prerender step. -->
     <link rel="canonical" href="https://www.alliedplumbing.ca/" />

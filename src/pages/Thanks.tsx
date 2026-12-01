@@ -116,10 +116,10 @@ export default function Thanks({ type }: { type: LeadType }) {
     <div className="page-shell py-8 md:py-12">
       <span className="section-kicker">{copy.kicker}</span>
       <h1 className="mt-4 text-4xl md:text-5xl font-extrabold leading-tight">{copy.heading}</h1>
-      <p className="mt-5 max-w-2xl text-lg leading-relaxed text-neutral-700">{copy.lead}</p>
+      <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-700">{copy.lead}</p>
 
       {type === 'service' && (
-        <p className="mt-5 max-w-2xl rounded-xl border border-red-200 bg-red-50 p-5 leading-relaxed text-neutral-800">
+        <p className="mt-5 max-w-2xl rounded-xl border border-red-200 bg-red-50 p-5 leading-relaxed text-slate-800">
           If water is leaking, the building has no heat, or you can smell gas, call{' '}
           <a href="tel:+16047311000" data-cta-location="page" className="font-bold underline underline-offset-4">
             {PHONE}
@@ -145,7 +145,7 @@ export default function Thanks({ type }: { type: LeadType }) {
             <li key={title} className="border-t border-slate-300 pt-5">
               <span className="text-sm font-semibold text-slate-600">0{index + 1}</span>
               <h3 className="mt-3 text-xl font-bold">{title}</h3>
-              <p className="mt-3 text-neutral-700 leading-relaxed">{text}</p>
+              <p className="mt-3 text-slate-700 leading-relaxed">{text}</p>
             </li>
           ))}
         </ol>
@@ -157,7 +157,7 @@ export default function Thanks({ type }: { type: LeadType }) {
             <Link
               key={link.to}
               to={link.to}
-              className="font-semibold text-red-800 underline underline-offset-4"
+              className="font-semibold text-[var(--brand-ink)] underline underline-offset-4"
             >
               {link.label}
             </Link>
@@ -184,13 +184,13 @@ export default function Thanks({ type }: { type: LeadType }) {
                       className="w-full h-56 md:h-60 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                     />
                   </div>
-                  <div className="clip-tilt mt-3 rounded-xl bg-neutral-100 px-5 py-4">
-                    <h3 className="font-semibold text-neutral-800 leading-relaxed">
+                  <div className="clip-tilt mt-3 rounded-xl bg-slate-100 px-5 py-4">
+                    <h3 className="font-semibold text-slate-800 leading-relaxed">
                       {project.title}
                     </h3>
                   </div>
                 </Link>
-                <p className="mt-3 px-2 text-sm leading-relaxed text-neutral-600">
+                <p className="mt-3 px-2 text-sm leading-relaxed text-slate-600">
                   {project.outcomeLine ?? project.summary}
                 </p>
               </article>

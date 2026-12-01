@@ -64,7 +64,7 @@ export default function Careers() {
 
 
   return (
-    <div className="bg-white text-neutral-900">
+    <div className="bg-white text-slate-900">
 
       {/* ========== HERO ========== */}
       <section className="page-photo-hero relative overflow-hidden">
@@ -88,7 +88,7 @@ export default function Careers() {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
               href="#openings"
-              className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-5 py-3 font-semibold shadow hover:bg-slate-200"
             >
               View openings <span aria-hidden>↘</span>
             </a>
@@ -105,7 +105,7 @@ export default function Careers() {
       {/* ========== PERKS / WHY ALLIED ========== */}
       <section className="page-shell py-12 md:py-16">
         <div className="mb-8 md:mb-10">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             Why Allied
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">What you can expect</h2>
@@ -131,13 +131,13 @@ export default function Careers() {
           <Perk title="Clear coordination" body="Mechanical work involves field teams, project managers, consultants and supporting trades. Communication about access, drawings and sequencing is part of the job." icon={<HatIcon />} />
           <Perk title="A practical hiring conversation" body="Share your trade qualifications, experience, availability and preferred type of work. Role requirements, location and employment terms are discussed before an offer." icon={<ShieldIcon />} />
         </div>
-        <p className="mt-6 max-w-3xl text-sm leading-relaxed text-neutral-600">Benefits, training arrangements, equipment and schedules depend on the role and agreed employment terms. Ask the hiring team for the current details.</p>
+        <p className="mt-6 max-w-3xl text-sm leading-relaxed text-slate-600">Benefits, training arrangements, equipment and schedules depend on the role and agreed employment terms. Ask the hiring team for the current details.</p>
       </section>
 
-      <p className="page-shell pb-6 text-neutral-700 leading-relaxed">Explore the types of work in our service and project teams. Availability, location and requirements should be confirmed with the hiring team before you apply.</p>
+      <p className="page-shell pb-6 text-slate-700 leading-relaxed">Explore the types of work in our service and project teams. Availability, location and requirements should be confirmed with the hiring team before you apply.</p>
       {/* ========== OPENINGS FILTERS ========== */}
       <section id="openings" className="page-shell pb-6">
-        <div className="rounded-2xl border border-neutral-200 bg-white p-4 md:p-5 shadow-sm">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 md:p-5 shadow-sm">
           <div className="flex flex-col md:flex-row gap-3 md:items-center">
             <div className="flex-1">
               <label className="sr-only" htmlFor="search">Search jobs</label>
@@ -146,7 +146,7 @@ export default function Careers() {
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder="Search title, location, team…"
-                className="w-full rounded-lg border border-neutral-300 bg-white px-3 py-2 shadow-sm outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900"
+                className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm outline-none focus:border-slate-900 focus:ring-1 focus:ring-slate-900"
               />
             </div>
             <div className="w-full md:w-60">
@@ -155,7 +155,7 @@ export default function Careers() {
                 id="team"
                 value={team}
                 onChange={(e) => setTeam(e.target.value as Opening["team"] | "All")}
-                className="w-full rounded-lg border border-neutral-300 bg-white px-3 py-2 shadow-sm outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900"
+                className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm outline-none focus:border-slate-900 focus:ring-1 focus:ring-slate-900"
               >
                 <option>All</option>
                 {TEAMS.map((name) => (
@@ -170,7 +170,7 @@ export default function Careers() {
       {/* ========== OPENINGS LIST ========== */}
       <section className="page-shell pb-12 md:pb-16">
         {filtered.length === 0 ? (
-          <div className="rounded-2xl border border-neutral-200 bg-neutral-50 p-6 text-neutral-700">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 text-slate-700">
             No roles match your filters right now. You can still{" "}
             <a href="#apply" className="underline">send us your resume</a> — we’re always
             meeting great people.
@@ -178,24 +178,24 @@ export default function Careers() {
         ) : (
           <ul className="space-y-4">
             {filtered.map((o) => (
-              <li key={o.id} className="rounded-2xl border border-neutral-200 bg-white p-5 shadow-sm hover:shadow-md transition">
+              <li key={o.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm hover:shadow-md transition">
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
                   <div>
                     <div className="text-lg md:text-xl font-semibold">{o.title}</div>
-                    <div className="text-sm text-neutral-600 mt-1">
+                    <div className="text-sm text-slate-600 mt-1">
                       {o.team} · {o.level} · {o.location} · {o.type}
                     </div>
-                    <ul className="mt-3 flex flex-wrap gap-2 text-sm text-neutral-700">
+                    <ul className="mt-3 flex flex-wrap gap-2 text-sm text-slate-700">
                       {o.highlights.map((h) => (
-                        <li key={h} className="rounded-full border border-neutral-200 px-3 py-1 bg-neutral-50">{h}</li>
+                        <li key={h} className="rounded-full border border-slate-200 px-3 py-1 bg-slate-50">{h}</li>
                       ))}
                     </ul>
                   </div>
                   <a
                     href={`?job=${encodeURIComponent(o.title)}#apply`}
-                    className="inline-flex items-center justify-center rounded-lg bg-neutral-900 text-white px-5 py-2.5 font-semibold hover:brightness-110"
+                    className="inline-flex items-center justify-center rounded-lg bg-slate-900 text-white px-5 py-2.5 font-semibold hover:brightness-110"
                   >
-                    Apply now <span aria-hidden className="ml-2">↗</span>
+                    Apply now
                   </a>
                 </div>
               </li>
@@ -206,7 +206,7 @@ export default function Careers() {
 
       {/* ========== CULTURE STRIP ========== */}
       <section className="page-shell pb-12 md:pb-16">
-        <div className="rounded-2xl overflow-hidden border border-neutral-200">
+        <div className="rounded-2xl overflow-hidden border border-slate-200">
           <div className="grid md:grid-cols-2">
             <img
               src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png"
@@ -215,11 +215,11 @@ export default function Careers() {
             />
             <div className="p-6 md:p-8">
               <h3 className="text-2xl md:text-3xl font-extrabold">Teams that teach</h3>
-              <p className="mt-2 text-neutral-700">
+              <p className="mt-2 text-slate-700">
                 You’ll work with people who care about doing it right — and who’ll share what they
                 know. Tool talks, lunch-and-learns, and real responsibility as you grow.
               </p>
-              <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-neutral-800">
+              <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-800">
                 <li className="flex items-center gap-2"><Dot /> Site-specific safety planning</li>
                 <li className="flex items-center gap-2"><Dot /> School project experience</li>
                 <li className="flex items-center gap-2"><Dot /> Equipment for the agreed scope</li>
@@ -239,18 +239,18 @@ export default function Careers() {
 
 function Perk({ title, body, icon }: { title: string; body: string; icon: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-neutral-200 bg-white p-5 shadow-sm">
-      <div className="h-10 w-10 grid place-items-center rounded-lg bg-neutral-100 text-neutral-900">
+    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+      <div className="h-10 w-10 grid place-items-center rounded-lg bg-slate-100 text-slate-900">
         {icon}
       </div>
       <h3 className="mt-3 text-lg font-semibold">{title}</h3>
-      <p className="mt-1 text-neutral-700">{body}</p>
+      <p className="mt-1 text-slate-700">{body}</p>
     </div>
   );
 }
 
 function Dot() {
-  return <span className="inline-block h-2 w-2 rounded-full bg-neutral-300" />;
+  return <span className="inline-block h-2 w-2 rounded-full bg-slate-300" />;
 }
 
 function BadgeIcon() {

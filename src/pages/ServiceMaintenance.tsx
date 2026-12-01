@@ -101,7 +101,7 @@ export default function ServiceMaintenance() {
           <h2 className="text-2xl md:text-3xl font-bold">
             The compliance calendar nobody owns
           </h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             Four recurring obligations attach to the mechanical systems in a typical commercial or
             institutional building in British Columbia. Three of them are law and one is guidance;
             all four are the owner&rsquo;s responsibility rather than the regulator&rsquo;s or the
@@ -116,7 +116,7 @@ export default function ServiceMaintenance() {
         <div className="mt-6 overflow-x-auto">
           <table className="w-full min-w-[52rem] border-collapse text-left text-sm">
             <thead>
-              <tr className="border-b border-neutral-300">
+              <tr className="border-b border-slate-300">
                 <th scope="col" className="py-3 pr-4 font-bold">What</th>
                 <th scope="col" className="py-3 pr-4 font-bold">How often</th>
                 <th scope="col" className="py-3 pr-4 font-bold">What it needs</th>
@@ -125,17 +125,17 @@ export default function ServiceMaintenance() {
             </thead>
             <tbody>
               {OBLIGATIONS.map(row => (
-                <tr key={row.what} className="border-b border-neutral-200 align-top">
+                <tr key={row.what} className="border-b border-slate-200 align-top">
                   <td className="py-3 pr-4 font-semibold">{row.what}</td>
-                  <td className="py-3 pr-4 text-neutral-700">{row.when}</td>
-                  <td className="py-3 pr-4 text-neutral-700">{row.needs}</td>
-                  <td className="py-3 text-neutral-700">{row.source}</td>
+                  <td className="py-3 pr-4 text-slate-700">{row.when}</td>
+                  <td className="py-3 pr-4 text-slate-700">{row.needs}</td>
+                  <td className="py-3 text-slate-700">{row.source}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p className="mt-6 max-w-3xl text-neutral-700 leading-relaxed">
+        <p className="mt-6 max-w-3xl text-slate-700 leading-relaxed">
           Two of these have a deadline attached to a finding rather than to a date, which is the
           detail most likely to catch a building out. A failed backflow assembly needs a repair or
           replacement and a retest before the file closes, and on a fire line or a boiler make-up
@@ -148,7 +148,7 @@ export default function ServiceMaintenance() {
       <section className="page-shell pb-4">
         <div className="max-w-3xl">
           <h2 className="text-2xl md:text-3xl font-bold">Three programme levels</h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             Most buildings land on one of these three. They differ in how often we come and how
             deep each visit goes; every level produces the same written record, because a visit
             nobody can read afterwards is a visit you paid for twice.
@@ -158,15 +158,15 @@ export default function ServiceMaintenance() {
           {LEVELS.map(level => (
             <article
               key={level.name}
-              className="flex flex-col rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm"
+              className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
             >
               <h3 className="text-xl font-bold">{level.name}</h3>
               <p className="mt-1 text-sm font-semibold text-slate-600">{level.visits}</p>
-              <p className="mt-3 text-neutral-700 leading-relaxed">{level.fit}</p>
-              <ul className="mt-5 space-y-3 text-sm text-neutral-700 leading-relaxed">
+              <p className="mt-3 text-slate-700 leading-relaxed">{level.fit}</p>
+              <ul className="mt-5 space-y-3 text-sm text-slate-700 leading-relaxed">
                 {level.includes.map(item => (
                   <li key={item} className="flex gap-2.5">
-                    <svg className="mt-[3px] h-4 w-4 shrink-0 text-[#5272c4]" viewBox="0 0 20 20" fill="currentColor" aria-hidden>
+                    <svg className="mt-[3px] h-4 w-4 shrink-0 text-[var(--brand)]" viewBox="0 0 20 20" fill="currentColor" aria-hidden>
                       <path d="M7.5 13.5 3.8 9.8l1.4-1.4 2.3 2.3 6.3-6.3 1.4 1.4-7.7 7.7Z" />
                     </svg>
                     <span>{item}</span>
@@ -177,13 +177,13 @@ export default function ServiceMaintenance() {
           ))}
         </div>
         <div className="mt-8 max-w-3xl space-y-4">
-          <p className="text-neutral-700 leading-relaxed">
+          <p className="text-slate-700 leading-relaxed">
             Response targets and after-hours labour rates are agreed in the contract rather than
             advertised here. A number on a web page that dispatch cannot hold in February is worth
             less than none.
           </p>
           <h3 className="pt-2 text-xl font-bold">Contract terms, in plain words</h3>
-          <p className="text-neutral-700 leading-relaxed">
+          <p className="text-slate-700 leading-relaxed">
             A twelve-month term that renews annually, with a written notice period either side. A
             fixed annual price covers the scheduled visits. Anything found during a visit is
             quoted before it is done, except for a small pre-approved threshold you set, so a
@@ -192,11 +192,11 @@ export default function ServiceMaintenance() {
             programme is written.
           </p>
           <h3 className="pt-2 text-xl font-bold">Who to ask</h3>
-          <p className="text-neutral-700 leading-relaxed">
+          <p className="text-slate-700 leading-relaxed">
             Maintenance programmes are written by {MAINTENANCE.name} —{' '}
             <a
               href={`mailto:${MAINTENANCE.email}`}
-              className="font-semibold text-red-800 underline underline-offset-4"
+              className="font-semibold text-[var(--brand-ink)] underline underline-offset-4"
             >
               {MAINTENANCE.email}
             </a>
@@ -205,7 +205,7 @@ export default function ServiceMaintenance() {
             about us.
           </p>
           <h3 className="pt-2 text-xl font-bold">The records belong to the building</h3>
-          <p className="text-neutral-700 leading-relaxed">
+          <p className="text-slate-700 leading-relaxed">
             Inventories, visit reports and as-builts are yours. If you change contractors, we hand
             them over — no fee, no delay. That is worth asking of whoever maintains your building
             now, because the answer decides how much of your building&rsquo;s history survives the
@@ -234,14 +234,14 @@ export default function ServiceMaintenance() {
       />
       <section className="page-shell pb-4">
         <div className="mb-6">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             FAQ
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">
             What building managers ask before signing a programme
           </h2>
         </div>
-        <div className="divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+        <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
           {FAQ.map(item => (
             <FaqItem key={item.q} question={item.q}>
               {item.a}

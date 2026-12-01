@@ -54,7 +54,7 @@ export default function WhoWeWorkFor() {
     <section className="pt-10 md:pt-14">
       <div className="mb-7 md:mb-9 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <div className="text-xs uppercase tracking-[0.14em] text-neutral-500 mb-2">
+          <div className="text-xs uppercase tracking-[0.14em] text-slate-500 mb-2">
             Who we work for
           </div>
           <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">
@@ -64,13 +64,13 @@ export default function WhoWeWorkFor() {
         </div>
         <Link
           to="/clients"
-          className="shrink-0 inline-flex items-center gap-2 rounded-lg bg-[#315cb4] text-white px-4 py-2 text-sm font-semibold hover:brightness-110 transition"
+          className="shrink-0 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[var(--ink)] text-white px-4 py-2 text-sm font-semibold hover:bg-slate-700 transition"
         >
-          See our clients <span aria-hidden>↗</span>
+          See our clients
         </Link>
       </div>
 
-      <p className="max-w-3xl text-neutral-700 leading-relaxed">
+      <p className="max-w-3xl text-slate-700 leading-relaxed">
         Almost all of our work happens in a building that cannot close while we are in it. That is
         the constraint everything else is organised around.
       </p>
@@ -79,16 +79,16 @@ export default function WhoWeWorkFor() {
         {cards.map(card => (
           <article
             key={card.title}
-            className="group flex flex-col rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm transition-shadow duration-300 hover:shadow-xl focus-within:ring-2 focus-within:ring-red-500"
+            className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow duration-300 hover:shadow-xl focus-within:ring-2 focus-within:ring-[var(--brand)]"
           >
-            <div className="grid h-11 w-11 place-items-center rounded-xl bg-neutral-100 text-neutral-900">
+            <div className="grid h-11 w-11 place-items-center rounded-xl bg-slate-100 text-slate-900">
               {card.icon}
             </div>
             <h3 className="mt-4 text-xl font-bold">{card.title}</h3>
-            <p className="mt-3 text-neutral-600 leading-relaxed">{card.text}</p>
+            <p className="mt-3 text-slate-600 leading-relaxed">{card.text}</p>
             <Link
               to={card.to}
-              className="mt-auto pt-4 inline-block self-start text-sm font-semibold text-[#315cb4] underline underline-offset-4"
+              className="mt-auto inline-flex min-h-11 items-center self-start pt-4 text-sm font-semibold text-[var(--brand-ink)] underline underline-offset-4"
             >
               {card.cta}
             </Link>
@@ -96,9 +96,9 @@ export default function WhoWeWorkFor() {
         ))}
       </div>
 
-      <p className="mt-8 max-w-3xl rounded-2xl bg-neutral-50 p-5 text-sm text-neutral-700 leading-relaxed">
+      <p className="mt-8 max-w-3xl rounded-2xl bg-slate-50 p-5 text-sm text-slate-700 leading-relaxed">
         Every project page is open to read. If you are prequalifying contractors, the{' '}
-        <Link to="/rfp" className="font-semibold text-[#315cb4] underline underline-offset-4">
+        <Link to="/rfp" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
           procurement page
         </Link>{' '}
         has the company facts and the licences in one place.

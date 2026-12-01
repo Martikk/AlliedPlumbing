@@ -78,7 +78,7 @@ function Equipment() {
     <section className="page-shell pb-12">
       <div className="max-w-3xl">
         <h2 className="text-2xl md:text-3xl font-bold">Equipment we install</h2>
-        <p className="mt-4 text-neutral-700 leading-relaxed">
+        <p className="mt-4 text-slate-700 leading-relaxed">
           Selection follows the building rather than the badge, but these are the makes we fit and service most often in houses and small multi-family buildings. If you already have a preference, or a warranty that depends on one, tell us before the quote.
         </p>
         <div className="mt-6 flex flex-wrap items-center gap-8">

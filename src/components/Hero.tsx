@@ -16,7 +16,7 @@ export default function Hero({ slides, intervalMs = 5500 }: Props) {
   const carousel = useCarousel(slides.length, intervalMs, visible);
   const [loaded,setLoaded]=useState<number[]>([0]);
   useEffect(() => { setLoaded(previous => previous.includes(carousel.index) ? previous : [...previous,carousel.index]); }, [carousel.index]);
-  return <section ref={section} aria-label="Plumbing, heating and HVAC services" aria-roledescription="carousel" className="relative w-full overflow-hidden bg-neutral-900" onFocusCapture={carousel.pause} onMouseEnter={carousel.pause}>
+  return <section ref={section} aria-label="Plumbing, heating and HVAC services" aria-roledescription="carousel" className="relative w-full overflow-hidden bg-slate-900" onFocusCapture={carousel.pause} onMouseEnter={carousel.pause}>
     <div className="absolute inset-0">
       {/* No 1600w rung. Cloudinary's c_limit never upscales, so for these
           sources w_1600 and w_1024 return byte-identical files — the browser
@@ -32,12 +32,12 @@ export default function Hero({ slides, intervalMs = 5500 }: Props) {
       <h1 className="max-w-4xl text-white font-extrabold leading-tight text-4xl md:text-6xl lg:text-7xl">Mechanical contractor for buildings<br className="hidden md:block" />{' '}that can&rsquo;t shut down</h1>
       <p className="mt-6 max-w-2xl text-lg text-white leading-relaxed">Boiler plants, heat pump conversions, cooling and plumbing for schools, strata and commercial buildings across Metro Vancouver and the Sea to Sky. We plan the shutdowns, coordinate every trade against one schedule, and hand over a building that has been tested and documented.</p>
       <div className="mt-8 flex flex-wrap gap-3">
-        <Link to="/quote" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">{LABEL.quote}</Link>
-        <a href="tel:+16047311000" className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 py-3 font-semibold text-neutral-900 hover:bg-neutral-100">Call 604-731-1000</a>
+        <Link to="/quote" className="inline-flex min-h-12 items-center rounded-lg bg-[var(--brand)] px-5 py-3 font-semibold text-white hover:bg-[var(--brand-hover)]">{LABEL.quote}</Link>
+        <a href="tel:+16047311000" className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 py-3 font-semibold text-slate-900 hover:bg-slate-100">Call 604-731-1000</a>
       </div>
     </div>
-    {slides.length > 1 && <div className="absolute bottom-12 md:bottom-36 right-4 md:right-6 flex flex-wrap items-center gap-1">
-      {slides.map((_, index) => <button key={index} type="button" onClick={() => carousel.select(index)} aria-label={`Show image ${index + 1}`} aria-pressed={carousel.index === index} className="grid h-11 w-9 place-items-center"><span className={`h-2 w-6 rounded-full ${index === carousel.index ? 'bg-white' : 'bg-white/50'}`} /></button>)}
+    {slides.length > 1 && <div className="absolute bottom-12 md:bottom-36 right-4 md:right-6 flex flex-wrap items-center gap-2">
+      {slides.map((_, index) => <button key={index} type="button" onClick={() => carousel.select(index)} aria-label={`Show image ${index + 1}`} aria-pressed={carousel.index === index} className="grid h-11 w-11 place-items-center"><span className={`h-2 w-6 rounded-full ${index === carousel.index ? 'bg-white' : 'bg-white/50'}`} /></button>)}
       {!carousel.reducedMotion && <button type="button" onClick={carousel.toggle} aria-label={carousel.paused ? 'Play background slideshow' : 'Pause background slideshow'} className="min-h-11 px-3 rounded-lg bg-black/70 text-sm font-semibold text-white">{carousel.paused ? 'Play' : 'Pause'}</button>}
     </div>}
   </section>;

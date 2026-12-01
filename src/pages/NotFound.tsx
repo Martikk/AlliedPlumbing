@@ -6,10 +6,10 @@ export default function NotFound() {
   const { pathname } = useLocation();
 
   return (
-    <div className="relative min-h-[88vh] bg-white text-neutral-900 overflow-hidden">
+    <div className="relative min-h-[88vh] bg-white text-slate-900 overflow-hidden">
       {/* soft background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute inset-0 bg-gradient-to-b from-neutral-50 to-white" />
+        <div className="absolute inset-0 bg-gradient-to-b from-slate-50 to-white" />
         <div
           className="absolute -top-24 -left-24 h-[26rem] w-[26rem] rounded-full blur-3xl opacity-40"
           style={{ background: "radial-gradient(closest-side,#93c5fd 25%,transparent)" }}
@@ -35,9 +35,9 @@ export default function NotFound() {
             <div className="relative rounded-2xl bg-white/65 backdrop-blur p-6 ring-1 ring-white shadow-[0_20px_60px_-25px_rgba(2,6,23,.2)]">
               <Plumbing404Illustration />
               <PipeDivider />
-              <div className="mt-4 text-sm text-neutral-600">
+              <div className="mt-4 text-sm text-slate-600">
                 We couldn’t find:{" "}
-                <span className="font-mono text-neutral-900">{pathname}</span>
+                <span className="font-mono text-slate-900">{pathname}</span>
               </div>
             </div>
           </div>
@@ -47,7 +47,7 @@ export default function NotFound() {
             <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">
               Uh-oh, that page sprung a leak.
             </h1>
-            <p className="mt-3 text-neutral-600 max-w-prose">
+            <p className="mt-3 text-slate-600 max-w-prose">
               The link you followed may be broken or the page may have been moved.
               Let’s get you back on flow.
             </p>
@@ -55,25 +55,25 @@ export default function NotFound() {
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
               <Link
                 to="/"
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-neutral-900 text-white px-5 py-3 font-semibold shadow hover:brightness-110"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-slate-900 text-white px-5 py-3 font-semibold shadow hover:brightness-110"
               >
-                Go home <span aria-hidden>↗</span>
+                Go home
               </Link>
               <Link
                 to="/services"
-                className="inline-flex items-center justify-center gap-2 rounded-lg border border-neutral-300 bg-white px-5 py-3 font-semibold hover:bg-neutral-100"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 font-semibold hover:bg-slate-100"
               >
                 View services
               </Link>
               <Link
                 to="/projects"
-                className="inline-flex items-center justify-center gap-2 rounded-lg border border-neutral-300 bg-white px-5 py-3 font-semibold hover:bg-neutral-100"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 font-semibold hover:bg-slate-100"
               >
                 Our projects
               </Link>
               <Link
                 to="/quote"
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#5272c4] text-white px-5 py-3 font-semibold hover:brightness-110"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[var(--brand)] text-white px-5 py-3 font-semibold hover:bg-[var(--brand-hover)]"
               >
                 {LABEL.quote}
               </Link>
@@ -82,20 +82,20 @@ export default function NotFound() {
             {/* quick search */}
             <form action="/search" className="mt-6" role="search" aria-label="Site search">
               <label htmlFor="q" className="sr-only">Search</label>
-              <div className="flex rounded-xl border border-neutral-200 bg-white/80 backdrop-blur focus-within:ring-2 focus-within:ring-[#5272c4]">
+              <div className="flex rounded-xl border border-slate-200 bg-white/80 backdrop-blur focus-within:ring-2 focus-within:ring-[var(--focus)]">
                 <input
                   id="q"
                   name="q"
                   placeholder="Search site…"
                   className="w-full rounded-l-xl bg-transparent px-4 py-2.5 outline-none"
                 />
-                <button className="rounded-r-xl bg-neutral-900 text-white px-4 py-2.5 font-semibold hover:brightness-110">
+                <button className="rounded-r-xl bg-slate-900 text-white px-4 py-2.5 font-semibold hover:brightness-110">
                   Search
                 </button>
               </div>
             </form>
 
-            <p className="mt-4 text-sm text-neutral-600">
+            <p className="mt-4 text-sm text-slate-600">
               Still stuck? Call{" "}
               <a className="underline underline-offset-2" href="tel:+16047311000" data-cta-location="page">
                 604-731-1000
@@ -187,12 +187,12 @@ function Plumbing404Illustration() {
 
 function PipeDivider() {
   return (
-    <div className="mt-4 flex items-center gap-2 text-neutral-400">
-      <span className="h-1 w-10 rounded-full bg-neutral-300" />
-      <span className="h-2 w-2 rounded-full bg-neutral-400" />
-      <span className="h-1 flex-1 rounded-full bg-neutral-200" />
-      <span className="h-2 w-2 rounded-full bg-neutral-400" />
-      <span className="h-1 w-10 rounded-full bg-neutral-300" />
+    <div className="mt-4 flex items-center gap-2 text-slate-400">
+      <span className="h-1 w-10 rounded-full bg-slate-300" />
+      <span className="h-2 w-2 rounded-full bg-slate-400" />
+      <span className="h-1 flex-1 rounded-full bg-slate-200" />
+      <span className="h-2 w-2 rounded-full bg-slate-400" />
+      <span className="h-1 w-10 rounded-full bg-slate-300" />
     </div>
   );
 }

@@ -49,7 +49,7 @@ export default function Credentials() {
   return (
     <section id="credentials" className="scroll-mt-24">
       <h2 className="text-3xl font-bold">Licences and safety record</h2>
-      <p className="mt-4 leading-relaxed text-neutral-700">
+      <p className="mt-4 leading-relaxed text-slate-700">
         Regulated mechanical work in British Columbia is licensed by Technical Safety BC. Every
         licence below is active, and the scope wording is the register&rsquo;s own rather than ours.
         The register is public and searchable by company name, so the numbers, the terms and the
@@ -66,7 +66,7 @@ export default function Credentials() {
             {licences.map(licence => (
               <div
                 key={licence.number}
-                className="group relative overflow-hidden rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm transition hover:shadow-md"
+                className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:shadow-md"
               >
                 {/* A seal, not a photograph of one: a quiet brand-coloured
                     wash behind the corner so the card reads as a credential
@@ -99,7 +99,7 @@ export default function Credentials() {
                     </span>
                   )}
                 </dt>
-                <dd className="relative mt-3 border-t border-neutral-100 pt-3 text-neutral-700 leading-relaxed">
+                <dd className="relative mt-3 border-t border-slate-100 pt-3 text-slate-700 leading-relaxed">
                   {licence.scope}
                 </dd>
               </div>
@@ -109,20 +109,20 @@ export default function Credentials() {
       ))}
 
       {clean && (
-        <p className="mt-6 leading-relaxed text-neutral-700">
+        <p className="mt-6 leading-relaxed text-slate-700">
           Both records show no enforcement actions and no overdue non-compliances. Technical Safety
           BC publishes enforcement history from 1 January 2022 onwards, so that is the period those
           counts cover.
         </p>
       )}
 
-      <p className="mt-4 leading-relaxed text-neutral-700">
+      <p className="mt-4 leading-relaxed text-slate-700">
         The two company names are not an error on this page. The register holds the gas licence
         under Allied Plumbing and Heating Ltd. and the boiler, pressure vessel and refrigeration
         licences under Allied Plumbing Heating &amp; Air Conditioning Ltd., so each one is listed
         beside the name that holds it.
       </p>
-      <p className="mt-4 leading-relaxed text-neutral-700">
+      <p className="mt-4 leading-relaxed text-slate-700">
         A gas contractor licence carries no class of its own — its scope is set by the certificate
         of qualification held by whoever does the work. Those are the Red Seal and Gasfitter Class
         A and B tickets listed against each person further down this page.
@@ -130,7 +130,7 @@ export default function Credentials() {
       <p className="mt-5">
         <a
           href={CREDENTIALS_SOURCE_URL}
-          className="font-semibold text-red-800 underline underline-offset-4"
+          className="font-semibold text-[var(--brand-ink)] underline underline-offset-4"
           rel="noopener"
         >
           Look us up on Technical Safety BC&rsquo;s register
@@ -142,7 +142,7 @@ export default function Credentials() {
 
 function Seal() {
   return (
-    <svg viewBox="0 0 24 24" className="h-5 w-5 text-red-800" fill="currentColor" aria-hidden>
+    <svg viewBox="0 0 24 24" className="h-5 w-5 text-[var(--brand-ink)]" fill="currentColor" aria-hidden>
       <path d="M12 2 4 5v6.2c0 4.9 3.4 9.5 8 10.8 4.6-1.3 8-5.9 8-10.8V5l-8-3Zm0 2.2 6 2.2v4.8c0 3.8-2.5 7.5-6 8.7-3.5-1.2-6-4.9-6-8.7V6.4l6-2.2Zm-1 11.1-3-3 1.4-1.4L11 12.5l4.6-4.6L17 9.3l-6 6Z" />
     </svg>
   );

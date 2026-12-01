@@ -13,10 +13,10 @@ function SkewBadge({ title, delay = 0 }: BadgeProps) {
         className="absolute -top-5 left-1/2 -translate-x-1/2 z-10"
         aria-hidden
       >
-        <div className="relative grid place-items-center h-10 w-10 rounded-full bg-white shadow ring-1 ring-neutral-200">
+        <div className="relative grid place-items-center h-10 w-10 rounded-full bg-white shadow ring-1 ring-slate-200">
           {/* пульсирующее кольцо */}
           <span
-            className="absolute inset-0 rounded-full bg-neutral-900/10 animate-ring"
+            className="absolute inset-0 rounded-full bg-slate-900/10 animate-ring"
             style={{ animation: `pulseRing 2.4s ease-out ${delay}s infinite` }}
           />
           {/* чек */}
@@ -50,7 +50,7 @@ function SkewBadge({ title, delay = 0 }: BadgeProps) {
         />
 
         <div
-          className="px-8 py-8 text-center text-neutral-700 font-semibold text-lg"
+          className="px-8 py-8 text-center text-slate-700 font-semibold text-lg"
           style={{
             transform: 'translateZ(30px)',
           }}

@@ -48,7 +48,7 @@ export default function GetQuote() {
       {/* Content */}
       <section className="page-shell py-10 md:py-14">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2 rounded-2xl border border-neutral-200/70 bg-white p-5 md:p-6 shadow-sm">
+          <div className="lg:col-span-2 rounded-2xl border border-slate-200/70 bg-white p-5 md:p-6 shadow-sm">
             <FormHeader />
             <EnquiryForm defaultType="quote" title="Your enquiry" titleHidden chrome={false} className="mt-4" />
           </div>
@@ -72,13 +72,13 @@ function FormHeader() {
   return (
     <div className="flex items-start justify-between gap-4">
       <div>
-        <span className="inline-block text-xs px-2 py-1 rounded-full bg-neutral-100 text-neutral-600">
+        <span className="inline-block text-xs px-2 py-1 rounded-full bg-slate-100 text-slate-600">
           {LABEL.quote}
         </span>
-        <h2 className="mt-2 text-2xl md:text-3xl font-extrabold text-neutral-900">
+        <h2 className="mt-2 text-2xl md:text-3xl font-extrabold text-slate-900">
           What to include
         </h2>
-        <p className="text-neutral-600 mt-1">
+        <p className="text-slate-600 mt-1">
           The more specific the description, the faster we can price it: what is happening, where the equipment sits, and any access or scheduling restrictions. For an emergency, call 604-731-1000 rather than filling this in.
         </p>
       </div>
@@ -93,9 +93,9 @@ function FormHeader() {
 
 function TrustCard() {
   return (
-    <div className="rounded-2xl border border-neutral-200/70 bg-white p-5 shadow-sm">
-      <h3 className="font-semibold text-neutral-900">Why Allied</h3>
-      <ul className="mt-3 space-y-2 text-sm text-neutral-700">
+    <div className="rounded-2xl border border-slate-200/70 bg-white p-5 shadow-sm">
+      <h3 className="font-semibold text-slate-900">Why Allied</h3>
+      <ul className="mt-3 space-y-2 text-sm text-slate-700">
         <li className="flex items-start gap-2">
           <Check /> Site-specific safety planning
         </li>
@@ -132,9 +132,9 @@ function TrustCard() {
 
 function ContactCard() {
   return (
-    <div className="rounded-2xl border border-neutral-200/70 bg-white p-5 shadow-sm">
-      <h3 className="font-semibold text-neutral-900">Talk to a human</h3>
-      <p className="text-sm text-neutral-600 mt-1">
+    <div className="rounded-2xl border border-slate-200/70 bg-white p-5 shadow-sm">
+      <h3 className="font-semibold text-slate-900">Talk to a human</h3>
+      <p className="text-sm text-slate-600 mt-1">
         Dispatch line operates 24/7 for emergencies.
       </p>
       <div className="mt-4 space-y-2">
@@ -145,7 +145,7 @@ function ContactCard() {
           quote@allied-plumbing.ca
         </a>
       </div>
-      <div className="mt-4 text-xs text-neutral-500">
+      <div className="mt-4 text-xs text-slate-500">
         Address: 4085 2nd Ave, Burnaby, BC V5C 3X1
       </div>
     </div>
@@ -182,7 +182,7 @@ function SmallMap() {
   return (
     <div
       ref={container}
-      className="rounded-2xl overflow-hidden border border-neutral-200/70 shadow-sm bg-neutral-100"
+      className="rounded-2xl overflow-hidden border border-slate-200/70 shadow-sm bg-slate-100"
     >
       {near ? (
         <iframe
@@ -193,7 +193,7 @@ function SmallMap() {
           referrerPolicy="no-referrer-when-downgrade"
         />
       ) : (
-        <div className="h-56 grid place-items-center text-sm text-neutral-600">
+        <div className="h-56 grid place-items-center text-sm text-slate-600">
           4085 2nd Avenue, Burnaby
         </div>
       )}
@@ -203,7 +203,7 @@ function SmallMap() {
 
 function Check() {
   return (
-    <svg viewBox="0 0 20 20" className="h-5 w-5 text-neutral-900" fill="currentColor" aria-hidden>
+    <svg viewBox="0 0 20 20" className="h-5 w-5 text-slate-900" fill="currentColor" aria-hidden>
       <path d="M7.5 13.5 3.8 9.8l1.4-1.4 2.3 2.3 6.3-6.3 1.4 1.4-7.7 7.7Z" />
     </svg>
   );

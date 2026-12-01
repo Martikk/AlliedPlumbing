@@ -132,7 +132,7 @@ export default function ServiceBoiler() {
       <section className="page-shell pb-10">
         <div className="max-w-3xl">
           <h2 className="text-2xl md:text-3xl font-bold">Plants we have replaced</h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             We have replaced about {boilerPlantsReplaced()} boiler plants in the last ten years —
             roughly one every two months. These are the ones with a page: each describes the scope,
             the coordination it needed and the problems that came up on the way. Years are shown
@@ -145,7 +145,7 @@ export default function ServiceBoiler() {
         <div className="mt-6 overflow-x-auto">
           <table className="w-full min-w-[46rem] border-collapse text-left text-sm">
             <thead>
-              <tr className="border-b border-neutral-300">
+              <tr className="border-b border-slate-300">
                 <th scope="col" className="py-3 pr-4 font-bold">Project</th>
                 <th scope="col" className="py-3 pr-4 font-bold">Owner</th>
                 <th scope="col" className="py-3 pr-4 font-bold">Plant</th>
@@ -154,18 +154,18 @@ export default function ServiceBoiler() {
             </thead>
             <tbody>
               {PLANTS.map(row => (
-                <tr key={row.id} className="border-b border-neutral-200 align-top">
+                <tr key={row.id} className="border-b border-slate-200 align-top">
                   <td className="py-3 pr-4 font-semibold">
                     <Link
                       to={`/projects/${row.id}`}
-                      className="text-[#315cb4] underline underline-offset-4"
+                      className="text-[var(--brand-ink)] underline underline-offset-4"
                     >
                       {row.name}
                     </Link>
                   </td>
-                  <td className="py-3 pr-4 text-neutral-700">{row.owner}</td>
-                  <td className="py-3 pr-4 text-neutral-700">{row.plant}</td>
-                  <td className="py-3 text-neutral-700">{row.when}</td>
+                  <td className="py-3 pr-4 text-slate-700">{row.owner}</td>
+                  <td className="py-3 pr-4 text-slate-700">{row.plant}</td>
+                  <td className="py-3 text-slate-700">{row.when}</td>
                 </tr>
               ))}
             </tbody>
@@ -191,14 +191,14 @@ export default function ServiceBoiler() {
       />
       <section className="page-shell pb-4">
         <div className="mb-6">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             FAQ
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">
             Questions owners and councils ask first
           </h2>
         </div>
-        <div className="divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+        <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
           {FAQ.map(item => (
             <FaqItem key={item.q} question={item.q}>
               {item.a}

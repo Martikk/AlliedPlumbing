@@ -70,24 +70,24 @@ function Group({
 }) {
   return (
     <div className="mt-6 first:mt-0">
-      <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-neutral-500">{title}</h3>
+      <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500">{title}</h3>
       <ul className="mt-3 grid gap-3 sm:grid-cols-2">
         {items.map((ticket, index) => (
           <li
             key={ticket.name}
             className={`ticket-tile flex items-center gap-4 rounded-xl border p-4 ${
-              accent ? 'border-red-200 bg-red-50/40' : 'border-neutral-200 bg-white'
+              accent ? 'border-red-200 bg-red-50/40' : 'border-slate-200 bg-white'
             }`}
             style={{ '--ticket-step': `${(offset + index) * 35}ms` } as React.CSSProperties}
           >
             <span
               className={`grid h-12 w-12 shrink-0 place-items-center rounded-lg text-xl font-extrabold tabular-nums ${
-                accent ? 'bg-red-700 text-white' : 'bg-neutral-900 text-white'
+                accent ? 'bg-[var(--brand)] text-white' : 'bg-slate-900 text-white'
               }`}
             >
               {ticket.count}
             </span>
-            <span className="text-sm font-semibold leading-snug text-neutral-900">
+            <span className="text-sm font-semibold leading-snug text-slate-900">
               {ticket.name}
             </span>
           </li>

@@ -18,7 +18,7 @@ export default function ContactLead() {
           <a
             href="tel:+16047311000"
             data-cta-location="page"
-            className="inline-block mt-6 text-xl font-bold underline underline-offset-4"
+            className="inline-flex min-h-11 items-center mt-6 text-xl font-bold underline underline-offset-4"
           >
             604-731-1000
           </a>

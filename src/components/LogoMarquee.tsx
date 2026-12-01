@@ -18,7 +18,7 @@ export default function LogoMarquee() {
     return()=>{observer.disconnect();document.removeEventListener('visibilitychange',update);};
   },[]);
   return <section ref={section} aria-label="Equipment brands" className="py-8 md:py-12">
-    <div className="flex flex-wrap justify-between items-center gap-4 mb-6"><p className="text-sm font-semibold text-slate-600">Equipment we work with</p><button type="button" className="brand-pause rounded-lg border border-neutral-300 px-4 min-h-11 text-sm font-semibold" aria-pressed={paused} onClick={()=>setPaused(value=>!value)}>{paused?'Resume':'Pause'} logo animation</button></div>
+    <div className="flex flex-wrap justify-between items-center gap-4 mb-6"><p className="text-sm font-semibold text-slate-600">Equipment we work with</p><button type="button" className="brand-pause rounded-lg border border-slate-300 px-4 min-h-11 text-sm font-semibold" aria-pressed={paused} onClick={()=>setPaused(value=>!value)}>{paused?'Resume':'Pause'} logo animation</button></div>
     <div className="brand-window"><div className="brand-track" data-paused={paused || !active}>{[false,true,true].map((duplicate,index)=><div className="brand-group" aria-hidden={duplicate || undefined} key={index}>{logos.map(logo=><div key={logo.name} className="brand-logo"><img src={`https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,w_360/${logo.src}`} alt={duplicate?'':logo.name} width={logo.width} height={logo.height} decoding="async" loading="lazy" /></div>)}</div>)}</div></div>
   </section>;
 }

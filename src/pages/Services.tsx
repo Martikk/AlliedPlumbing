@@ -20,7 +20,7 @@ import { canonicalURL } from '../lib/site-url';
  *  search could match and nothing a buyer could check. */
 export default function Services() {
   return (
-    <div className="bg-white text-neutral-900">
+    <div className="bg-white text-slate-900">
       {/* Google stopped showing FAQ rich results for sites outside government
           and health in 2023, so this is not a rich-result play. It is read by
           Bing and by answer engines, and the questions are already on the
@@ -57,9 +57,9 @@ export default function Services() {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <Link
               to="/quote"
-              className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-5 py-3 font-semibold shadow hover:bg-slate-200"
             >
-              {LABEL.quote} <span aria-hidden>↗</span>
+              {LABEL.quote}
             </Link>
             <a
               href="tel:+16047311000" data-cta-location="page"
@@ -74,13 +74,13 @@ export default function Services() {
       {/* ===== SERVICE GRID ===== */}
       <section className="page-shell py-12 md:py-16">
         <div className="mb-8 md:mb-10">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             What we do
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">
             Seven lines, one mechanical contractor
           </h2>
-          <p className="mt-2 text-neutral-600 max-w-prose">
+          <p className="mt-2 text-slate-600 max-w-prose">
             {/* Audit H-04 removed "certified technicians" from the quote page
                 because no certification is named anywhere (Q3). It was still
                 standing here and on the residential page, which made that fix
@@ -147,20 +147,20 @@ export default function Services() {
         <div className="max-w-3xl space-y-10">
           <div>
             <h2 className="text-2xl md:text-3xl font-bold">The lines are one job, split by when it happens</h2>
-            <p className="mt-4 text-neutral-700 leading-relaxed">A building does not experience these as separate services. It experiences a plant that is installed once, commissioned once, maintained for twenty years and occasionally fails at an inconvenient hour. The split above is a split in time, not in responsibility, and the reason it matters is that each stage leaves something the next one needs.</p>
-            <p className="mt-4 text-neutral-700 leading-relaxed">A project hands over the equipment data, the as-built drawings, the sequence of operation and the commissioning records. A maintenance programme starts from those rather than from a fresh survey of a building we have just finished. An out-of-hours call is faster when the person taking it can see what was installed, how it was set up and what was already deteriorating at the last visit. Where a building comes to us with none of that, the first visits are partly a survey, and we say so instead of pricing them as routine.</p>
+            <p className="mt-4 text-slate-700 leading-relaxed">A building does not experience these as separate services. It experiences a plant that is installed once, commissioned once, maintained for twenty years and occasionally fails at an inconvenient hour. The split above is a split in time, not in responsibility, and the reason it matters is that each stage leaves something the next one needs.</p>
+            <p className="mt-4 text-slate-700 leading-relaxed">A project hands over the equipment data, the as-built drawings, the sequence of operation and the commissioning records. A maintenance programme starts from those rather than from a fresh survey of a building we have just finished. An out-of-hours call is faster when the person taking it can see what was installed, how it was set up and what was already deteriorating at the last visit. Where a building comes to us with none of that, the first visits are partly a survey, and we say so instead of pricing them as routine.</p>
           </div>
 
           <div>
             <h2 className="text-2xl md:text-3xl font-bold">Which page you want</h2>
-            <ul className="mt-4 list-disc pl-5 space-y-3 text-neutral-700 leading-relaxed">
-              <li><strong>A school district or campus with a capital project</strong> — start at <Link to="/services/boilers" className="font-semibold text-[#315cb4] underline underline-offset-4">boiler plants</Link> or <Link to="/services/hvac" className="font-semibold text-[#315cb4] underline underline-offset-4">HVAC</Link>, then the <Link to="/rfp" className="font-semibold text-[#315cb4] underline underline-offset-4">tender page</Link> for what a complete package needs.</li>
-              <li><strong>A strata council or rental owner</strong> — <Link to="/services/commercial-plumbing" className="font-semibold text-[#315cb4] underline underline-offset-4">commercial plumbing</Link> covers domestic hot water, risers, booster sets and backflow; <Link to="/services/boilers" className="font-semibold text-[#315cb4] underline underline-offset-4">boiler plants</Link> covers the heating side.</li>
-              <li><strong>A building operator who wants the plant looked after</strong> — <Link to="/services/maintenance" className="font-semibold text-[#315cb4] underline underline-offset-4">preventive maintenance</Link>, and what a visit report should contain to be worth filing.</li>
-              <li><strong>Something failing right now</strong> — <Link to="/services/emergency" className="font-semibold text-[#315cb4] underline underline-offset-4">emergency service</Link>, though the short version is to call rather than fill in a form.</li>
-              <li><strong>A house or a small multi-family building</strong> — <Link to="/services/residential-plumbing" className="font-semibold text-[#315cb4] underline underline-offset-4">residential plumbing</Link>.</li>
+            <ul className="mt-4 list-disc pl-5 space-y-3 text-slate-700 leading-relaxed">
+              <li><strong>A school district or campus with a capital project</strong> — start at <Link to="/services/boilers" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">boiler plants</Link> or <Link to="/services/hvac" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">HVAC</Link>, then the <Link to="/rfp" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">tender page</Link> for what a complete package needs.</li>
+              <li><strong>A strata council or rental owner</strong> — <Link to="/services/commercial-plumbing" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">commercial plumbing</Link> covers domestic hot water, risers, booster sets and backflow; <Link to="/services/boilers" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">boiler plants</Link> covers the heating side.</li>
+              <li><strong>A building operator who wants the plant looked after</strong> — <Link to="/services/maintenance" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">preventive maintenance</Link>, and what a visit report should contain to be worth filing.</li>
+              <li><strong>Something failing right now</strong> — <Link to="/services/emergency" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">emergency service</Link>, though the short version is to call rather than fill in a form.</li>
+              <li><strong>A house or a small multi-family building</strong> — <Link to="/services/residential-plumbing" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">residential plumbing</Link>.</li>
             </ul>
-            <p className="mt-4 text-neutral-700 leading-relaxed">If you would rather see the work than read about it, every <Link to="/projects" className="font-semibold text-[#315cb4] underline underline-offset-4">project page</Link> describes a real scope, the trades it had to be coordinated against and the problems that came up, and the <Link to="/clients" className="font-semibold text-[#315cb4] underline underline-offset-4">clients page</Link> lists whose buildings those were.</p>
+            <p className="mt-4 text-slate-700 leading-relaxed">If you would rather see the work than read about it, every <Link to="/projects" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">project page</Link> describes a real scope, the trades it had to be coordinated against and the problems that came up, and the <Link to="/clients" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">clients page</Link> lists whose buildings those were.</p>
           </div>
         </div>
       </section>
@@ -173,12 +173,12 @@ export default function Services() {
       {/* ===== MINI FAQ ===== */}
       <section className="page-shell pb-12 md:pb-16">
         <div className="mb-6">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             FAQ
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">How we work</h2>
         </div>
-        <div className="divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+        <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
           {FAQ.map((f) => (
             <FaqItem key={f.q} question={f.q}>{f.a}</FaqItem>
           ))}
@@ -187,11 +187,7 @@ export default function Services() {
 
       {/* ===== BOTTOM CTA ===== */}
       <section className="page-shell pb-16 md:pb-24">
-        <div className="relative overflow-hidden rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
-          <div
-            className="absolute -top-10 -right-10 h-56 w-56 rounded-full blur-3xl opacity-30"
-            style={{ background: "radial-gradient(closest-side,#60a5fa 30%,transparent)" }}
-          />
+        <div className="relative overflow-hidden rounded-2xl bg-slate-900 text-white p-6 md:p-10">
           <h2 className="text-2xl md:text-4xl font-extrabold">Need help today?</h2>
           <p className="mt-2 text-white/80 max-w-prose">
             Request an assessment or call our team to discuss availability.
@@ -199,7 +195,7 @@ export default function Services() {
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <Link
               to="/quote"
-              className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-5 py-3 font-semibold shadow hover:bg-slate-200"
             >
               {LABEL.quote}
             </Link>
@@ -234,19 +230,19 @@ function ServiceCard({
   return (
     <Link
       to={to}
-      className="group relative overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm hover:shadow-lg transition"
+      className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:shadow-lg transition"
     >
       <div className="relative">
         <img src={img} alt="" className="h-52 w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-90" />
         <div className="absolute bottom-3 left-3 inline-flex items-center gap-2 rounded-full bg-white/85 backdrop-blur px-3 py-1 text-xs font-semibold ring-1 ring-black/5">
-          Learn more ↗
+          Learn more
         </div>
       </div>
       <div className="p-5">
         <h3 className="text-xl font-semibold">{title}</h3>
-        <p className="mt-2 text-neutral-600">{blurb}</p>
-        <ul className="mt-3 text-sm text-neutral-700 space-y-1">
+        <p className="mt-2 text-slate-600">{blurb}</p>
+        <ul className="mt-3 text-sm text-slate-700 space-y-1">
           {bullets.map((b) => (
             <li key={b} className="flex items-start gap-2">
               <Check />
@@ -261,7 +257,7 @@ function ServiceCard({
 
 function Check() {
   return (
-    <svg viewBox="0 0 20 20" className="h-5 w-5 text-neutral-900" fill="currentColor" aria-hidden>
+    <svg viewBox="0 0 20 20" className="h-5 w-5 text-slate-900" fill="currentColor" aria-hidden>
       <path d="M7.5 13.5 3.8 9.8l1.4-1.4 2.3 2.3 6.3-6.3 1.4 1.4-7.7 7.7Z" />
     </svg>
   );

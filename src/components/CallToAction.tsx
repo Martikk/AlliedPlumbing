@@ -52,7 +52,7 @@ export default function CallToAction() {
           decoding="async"
         />
 
-        <div className="absolute inset-0 bg-neutral-900/60 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-slate-900/60 backdrop-blur-[1px]" />
 
         <div className="relative z-10 flex flex-col items-center justify-center text-center text-white py-20 px-6">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-6">
@@ -63,9 +63,9 @@ export default function CallToAction() {
 
           <Link
             to="/quote"
-            className="inline-flex items-center border border-white/80 text-white font-semibold rounded-md px-6 py-2 hover:bg-white hover:text-neutral-900 transition"
+            className="inline-flex min-h-11 items-center border border-white/80 text-white font-semibold rounded-md px-6 py-2 hover:bg-white hover:text-slate-900 transition"
           >
-            {LABEL.quote} <span aria-hidden className="ml-2">↗</span>
+            {LABEL.quote}
           </Link>
         </div>
       </div>

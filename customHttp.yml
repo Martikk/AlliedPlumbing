@@ -34,9 +34,32 @@ customHeaders:
       - key: Cache-Control
         value: 'public, max-age=3600'
 
-  # Security headers, applied everywhere. No CSP yet: the site loads
-  # Cloudinary, Google Fonts-free but GA4 and an Apps Script iframe on
-  # /careers/, so a CSP needs its own pass and a report-only run first.
+  # Security headers, applied everywhere.
+  #
+  # The CSP is REPORT-ONLY on purpose, which is the pass this file's previous
+  # note said it needed. Nothing is blocked: a browser that would have blocked
+  # something logs it to the console instead, so the allowlist below can be
+  # confirmed against the live site — including the paths that are easy to
+  # miss, /careers/ with its Apps Script iframe and /quote/ with its map —
+  # before anything starts failing for a visitor. There is no report endpoint,
+  # so the reports land in the console and nowhere else.
+  #
+  # To enforce it, rename the key to Content-Security-Policy. Do that only
+  # after walking /, /quote/, /contact/, /careers/ and a project page with the
+  # console open and seeing no violations.
+  #
+  # Where each source comes from:
+  #   img      res.cloudinary.com — every photograph; data: — the inline SVGs
+  #   script   googletagmanager (GA4, and only once consent is granted),
+  #            challenges.cloudflare.com (Turnstile, src/lib/turnstile.ts)
+  #   connect  formspree.io (src/lib/forms.ts), script.google.com (the Apps
+  #            Script enquiry backend), the GA4 beacon hosts
+  #   frame    www.google.com (the ?output=embed map on /quote/ and /contact/),
+  #            script.google.com and googleusercontent.com (the careers form),
+  #            challenges.cloudflare.com (the Turnstile widget)
+  #   style    'unsafe-inline' is needed while React renders style={{...}}
+  #            attributes; the stylesheet itself is a 'self' file
+  #   font     'self' only, because the site loads no webfonts at all
   - pattern: '**'
     headers:
       - key: Strict-Transport-Security
@@ -47,3 +70,6 @@ customHeaders:
         value: 'strict-origin-when-cross-origin'
       - key: Permissions-Policy
         value: 'camera=(), microphone=(), geolocation=(), interest-cohort=()'
+      - key: Content-Security-Policy-Report-Only
+        value: "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://formspree.io https://script.google.com; img-src 'self' data: https://res.cloudinary.com; script-src 'self' https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://formspree.io https://script.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://challenges.cloudflare.com; frame-src https://www.google.com https://script.google.com https://*.googleusercontent.com https://challenges.cloudflare.com; upgrade-insecure-requests"
+

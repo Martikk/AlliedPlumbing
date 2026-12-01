@@ -3,9 +3,15 @@
    reads them directly. Components must not contain hex colours or arbitrary
    pixel values; add a token here instead.
 
-   OPEN QUESTION Q1: --brand / --navy are taken from the colours already in use
-   on the live site (theme-color #d61e1e, emergency strip #df241d). Confirm the
-   exact values against the logo source file and update only this block. */
+   One red, and it means "act": the filled primary button, an inline link in
+   prose (--brand-ink, which passes AA as text), and the emergency strip. The
+   strip used to be #df241d, 4.76:1 under white text; --brand is 5.17:1, so
+   collapsing the two reds also bought a little contrast. Three button blues
+   (#3866c3, #315cb4, #5272c4) are gone; --focus is the only blue left.
+
+   OPEN QUESTION Q1: --brand is taken from the colour already in use on the
+   live site (theme-color #d61e1e). Confirm it against the logo source file
+   and update only this block. */
 
 :root {
   /* ---- colour -------------------------------------------------------- */
@@ -15,8 +21,11 @@
 
   --ink: #0f172a; /* every heading */
   --body: #334155; /* body copy, 10.4:1 on white */
-  --muted: #4b5563; /* captions, step numbers, eyebrows — 7.5:1 */
-  --line: #e2e8f0;
+  --muted: #475569; /* captions, step numbers, eyebrows — 7.6:1 */
+  --line: #e2e8f0; /* hairline separators — decorative, not a boundary */
+  /* Control boundaries are non-text contrast: WCAG 1.4.11 wants 3:1, and the
+     #a3a3a3 these used to be measures 2.5:1 on white. 4.8:1. */
+  --line-strong: #64748b;
   --surface: #ffffff;
   --surface-alt: #f8fafc; /* replaces the old light-blue section background */
   --surface-ink: #0f172a; /* dark sections */

@@ -215,6 +215,10 @@ export default function EnquiryForm({
 
   return (
     <form
+      /* `noValidate` and `required` together on purpose: the fields carry the
+         required state so assistive technology reads it, while validation and
+         the error copy stay here rather than becoming browser bubbles the
+         page cannot word, place or translate. */
       noValidate
       onSubmit={onSubmit}
       onFocusCapture={onFirstFocus}
@@ -344,6 +348,7 @@ export default function EnquiryForm({
               maxLength={120}
               value={values.name}
               onChange={event => set('name', event.target.value)}
+              required
               aria-invalid={Boolean(errors.name)}
               aria-describedby={describedBy('name')}
             />
@@ -361,6 +366,7 @@ export default function EnquiryForm({
               maxLength={254}
               value={values.email}
               onChange={event => set('email', event.target.value)}
+              required
               aria-invalid={Boolean(errors.email)}
               aria-describedby={describedBy('email')}
             />
@@ -394,6 +400,7 @@ export default function EnquiryForm({
               name="propertyType"
               value={values.propertyType}
               onChange={event => set('propertyType', event.target.value as EnquiryValues['propertyType'])}
+              required
               aria-invalid={Boolean(errors.propertyType)}
               aria-describedby={describedBy('propertyType')}
             >
@@ -434,6 +441,7 @@ export default function EnquiryForm({
                 name="service"
                 value={values.service}
                 onChange={event => set('service', event.target.value as ServiceKey)}
+                required
                 aria-invalid={Boolean(errors.service)}
                 aria-describedby={describedBy('service')}
               >
@@ -478,6 +486,7 @@ export default function EnquiryForm({
               maxLength={254}
               value={values.address}
               onChange={event => set('address', event.target.value)}
+              required
               aria-invalid={Boolean(errors.address)}
               aria-describedby={describedBy('address')}
             />

@@ -1,61 +1,66 @@
 import { responsiveImage, imageCandidates } from '../lib/images';
 import { Link } from '../lib/navigation';
+import { SERVICE_LINKS, type ServiceKey } from '../lib/site-links';
 
+/* The title and the destination come from SERVICE_LINKS, which lib/site-links
+   calls the one place the service lines live. This grid used to spell them
+   itself, in Title Case, so the homepage said "Air Conditioning & HVAC" while
+   /services, the navigation and the enquiry form's Service select all said
+   "HVAC and ventilation" — four names for one service line, and the one a
+   visitor saw first was the one no other page used. The blurb and the
+   photograph stay here: they are this grid's own copy. */
 type Item = {
-  title: string;
+  key: ServiceKey;
   blurb: string;
-  href: string;
   img: string;
 };
 
+const LINK = Object.fromEntries(SERVICE_LINKS.map(service => [service.key, service])) as Record<
+  ServiceKey,
+  (typeof SERVICE_LINKS)[number]
+>;
+
 const ITEMS: Item[] = [
   {
-    title: 'Preventive Maintenance',
+    key: 'maintenance',
     blurb:
       'Monthly, quarterly, annual programs with trend reviews, DDC checks and reporting.',
-    href: '/services/maintenance',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760069670/Allied/maintance_grwetv.png',
   },
   {
-    title: 'Plumbing (Residential)',
+    key: 'residential-plumbing',
     blurb:
       'Repairs, fixture replacements, rough-ins, repipes, tank & tankless water heaters.',
-    href: '/services/residential-plumbing',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068156/Allied/14_urnogx.png',
   },
   {
-    title: 'Plumbing (Commercial)',
+    key: 'commercial-plumbing',
     blurb:
       'Backflows, PRVs, booster pumps, DHW plants, tenant improvements, strata & schools.',
-    href: '/services/commercial-plumbing',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760065875/Allied/1_tc9jiy.png',
   },
   {
-    title: 'Air Conditioning & HVAC',
+    key: 'hvac',
     blurb:
       'RTU, MUA, AHU, unit ventilators, heat pumps, VRF — with DDC integration.',
-    href: '/services/hvac',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760065875/Allied/5_jovqeo.png',
   },
   {
-    title: 'Heating & Boiler Plants',
+    key: 'boilers',
     blurb:
       'Condensing boilers, burners, VFD pumps, HX, tanks, safety and controls.',
-    href: '/services/boilers',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png', // поменяй на подходящее фото, если нужно
   },
   {
-    title: 'Heat Pump Conversions',
+    key: 'heat-pump-conversions',
     blurb:
       'Air-source heat pump and hybrid plants that cut gas use in buildings that already exist.',
-    href: '/services/heat-pump-conversions',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760065876/Allied/3_gk4dl8.png',
   },
   {
-    title: '24/7 Emergency Service',
+    key: 'emergency',
     blurb:
       'On-call for leaks, no-heat and DHW outages, gas issues and RTU/MUA failures.',
-    href: '/services/emergency',
     img: 'https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760077645/Allied/Screenshot_2025-10-09_at_11.27.02_PM_nnu7cg.png',
   },
 ];
@@ -66,7 +71,7 @@ export default function ServicesShowcase() {
       {/* заголовок + explore */}
       <div className="section-head-split page-shell mb-6 md:mb-8 flex items-end justify-between gap-4">
         <div>
-          <div className="text-xs uppercase tracking-[0.14em] text-neutral-500 mb-2">
+          <div className="text-xs uppercase tracking-[0.14em] text-slate-500 mb-2">
             Our services
           </div>
           <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">
@@ -76,9 +81,9 @@ export default function ServicesShowcase() {
         </div>
         <Link
           to="/services"
-          className="shrink-0 inline-flex items-center gap-2 rounded-lg bg-[#315cb4] text-white px-4 py-2 text-sm font-semibold hover:brightness-110 transition"
+          className="shrink-0 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[var(--ink)] text-white px-4 py-2 text-sm font-semibold hover:bg-slate-700 transition"
         >
-          Explore all <span aria-hidden>↗</span>
+          Explore all
         </Link>
       </div>
 
@@ -88,14 +93,14 @@ export default function ServicesShowcase() {
           const imgLeft = i % 2 === 0; // чередуем
           return (
             <article
-              key={it.href}
+              key={it.key}
               className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-stretch"
             >
               {/* изображение */}
               <Link
-                to={it.href}
-                  aria-label={`View ${it.title} services`}
-                className={`group block rounded-2xl overflow-hidden bg-neutral-200 shadow-sm ring-1 ring-black/5 hover:shadow-lg transition ${
+                to={LINK[it.key].to}
+                  aria-label={`View ${LINK[it.key].label} services`}
+                className={`group block rounded-2xl overflow-hidden bg-slate-200 shadow-sm ring-1 ring-black/5 hover:shadow-lg transition ${
                   imgLeft ? '' : 'lg:order-2'
                 }`}
               >
@@ -112,30 +117,30 @@ export default function ServicesShowcase() {
               <div className={`flex ${imgLeft ? 'lg:pl-6' : 'lg:pr-6 lg:order-1'}`}>
                 {/* номер + вертикальная линия */}
                 <div className="hidden md:flex flex-col items-center pr-5">
-                  <span className="text-neutral-600 font-semibold tracking-widest">
+                  <span className="text-slate-600 font-semibold tracking-widest">
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <span className="mt-2 h-full w-px bg-neutral-200" />
+                  <span className="mt-2 h-full w-px bg-slate-200" />
                 </div>
 
                 {/* текст + кнопка + горизонтальная линия */}
                 <div className="flex-1 flex flex-col justify-center">
                   <h3 className="text-xl md:text-2xl font-semibold">
-                    {it.title}
+                    {LINK[it.key].label}
                   </h3>
-                  <p className="mt-2 text-neutral-600 leading-relaxed">
+                  <p className="mt-2 text-slate-600 leading-relaxed">
                     {it.blurb}
                   </p>
 
                   <div className="mt-4 flex items-center gap-4">
                     <Link
-                      to={it.href}
-                      className="inline-flex items-center gap-2 rounded-lg border border-neutral-300 bg-white px-3.5 py-2 text-sm font-medium hover:bg-neutral-100 transition"
+                      to={LINK[it.key].to}
+                      className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-medium hover:bg-slate-100 transition"
                     >
-                      View details <span aria-hidden>↗</span>
+                      View details
                     </Link>
                     {/* тонкая линия справа, как в рефе */}
-                    <div className="hidden md:block h-px flex-1 bg-neutral-200" />
+                    <div className="hidden md:block h-px flex-1 bg-slate-200" />
                   </div>
                 </div>
               </div>

@@ -25,6 +25,7 @@ export type CtaLocation =
   | 'header'
   | 'hero'
   | 'mobile_bar'
+  | 'sticky_header'
   | 'mobile_menu'
   | 'footer'
   | 'page';

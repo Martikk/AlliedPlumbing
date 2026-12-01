@@ -38,7 +38,7 @@ export default function ServiceTemplate({
   const key = path.split('/').pop() || '';
   const requestContext = context[key];
   return (
-    <div className="bg-white text-neutral-900">
+    <div className="bg-white text-slate-900">
       {/* Audit A-05 — structured data per template. Invisible to the page. */}
       <JsonLd
         data={serviceSchema({
@@ -88,11 +88,11 @@ export default function ServiceTemplate({
             <h2 className="text-2xl md:text-4xl font-extrabold mb-3">
               What We Deliver
             </h2>
-            <ul className="space-y-2 text-neutral-700">
+            <ul className="space-y-2 text-slate-700">
               {bullets.map((b) => (
                 <li key={b} className="flex items-start gap-2">
                   <svg
-                    className="h-5 w-5 text-[#5272c4] mt-[2px]"
+                    className="h-5 w-5 text-[var(--brand)] mt-[2px]"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                   >
@@ -108,12 +108,12 @@ export default function ServiceTemplate({
             {highlights.map((h) => (
               <div
                 key={h.label}
-                className="rounded-2xl border border-neutral-200 p-5 text-center bg-neutral-50 hover:bg-neutral-100 transition"
+                className="rounded-2xl border border-slate-200 p-5 text-center bg-slate-50 hover:bg-slate-100 transition"
               >
-                <div className="text-2xl md:text-3xl font-extrabold text-[#5272c4]">
+                <div className="text-2xl md:text-3xl font-extrabold text-[var(--ink)]">
                   {h.value}
                 </div>
-                <div className="text-sm md:text-base text-neutral-700">
+                <div className="text-sm md:text-base text-slate-700">
                   {h.label}
                 </div>
               </div>
@@ -124,14 +124,10 @@ export default function ServiceTemplate({
 
       {children}
 
-      <section className="page-shell pb-12"><div className="border-t border-neutral-200 pt-8 max-w-3xl"><h2 className="text-2xl md:text-3xl font-bold">What helps us review your request?</h2><p className="mt-4 text-neutral-700 leading-relaxed">Include your building address, the equipment or areas involved, a description of the issue or planned work, and any known access restrictions. If you have equipment details, drawings or photographs, tell us what is available. We can then discuss the information needed for a site review and the next steps for your scope.</p>{requestContext && <><ul className="mt-5 list-disc pl-5 space-y-2 text-neutral-700">{requestContext.questions.map(question => <li key={question}>{question}</li>)}</ul><p className="mt-5 text-sm text-neutral-600">Related project scope: <Link to={`/projects/${requestContext.project}`} className="font-semibold text-[#315cb4] underline underline-offset-4">{requestContext.title}</Link>. Scope requirements vary by building.</p></>}</div></section>
+      <section className="page-shell pb-12"><div className="border-t border-slate-200 pt-8 max-w-3xl"><h2 className="text-2xl md:text-3xl font-bold">What helps us review your request?</h2><p className="mt-4 text-slate-700 leading-relaxed">Include your building address, the equipment or areas involved, a description of the issue or planned work, and any known access restrictions. If you have equipment details, drawings or photographs, tell us what is available. We can then discuss the information needed for a site review and the next steps for your scope.</p>{requestContext && <><ul className="mt-5 list-disc pl-5 space-y-2 text-slate-700">{requestContext.questions.map(question => <li key={question}>{question}</li>)}</ul><p className="mt-5 text-sm text-slate-600">Related project scope: <Link to={`/projects/${requestContext.project}`} className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">{requestContext.title}</Link>. Scope requirements vary by building.</p></>}</div></section>
       {/* ==== CTA ==== */}
       <section className="page-shell pb-16 md:pb-24">
-        <div className="relative overflow-hidden rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
-          <div
-            className="absolute -top-10 -right-10 h-56 w-56 rounded-full blur-3xl opacity-30"
-            style={{ background: "radial-gradient(closest-side,#60a5fa 30%,transparent)" }}
-          />
+        <div className="relative overflow-hidden rounded-2xl bg-slate-900 text-white p-6 md:p-10">
           <h3 className="text-2xl md:text-4xl font-extrabold">Need help today?</h3>
           <p className="mt-2 text-white/80 max-w-prose">
             Request a service visit or discuss a project with our team. For urgent assistance, call.
@@ -139,9 +135,9 @@ export default function ServiceTemplate({
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <Link
               to="/quote"
-              className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-5 py-3 font-semibold shadow hover:bg-slate-200"
             >
-              {LABEL.quote} <span aria-hidden>↗</span>
+              {LABEL.quote}
             </Link>
             <a
               href="tel:+16047311000" data-cta-location="page"

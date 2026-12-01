@@ -835,7 +835,10 @@ test('a stated renewal keeps the licence published and quietens the check', () =
  *  empty cell rather than for a year specifically. */
 test('no row of the boiler plant table ships an empty When cell', () => {
   const html = readFileSync('dist/services/boilers/index.html', 'utf8');
-  const rows = html.match(/<tr class="border-b border-neutral-200 align-top">[\s\S]*?<\/tr>/g) ?? [];
+  // Matched on structure rather than on the exact palette class: this used
+  // to name border-neutral-200, so collapsing the site to one grey ramp
+  // broke the test while the table was perfectly fine.
+  const rows = html.match(/<tr class="[^"]*align-top">[\s\S]*?<\/tr>/g) ?? [];
   assert.ok(rows.length >= 17, `the plant table lost rows: ${rows.length}`);
   for (const row of rows) {
     const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(cell =>

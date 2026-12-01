@@ -68,7 +68,7 @@ export default function FeatureRibbon({ className = "" }: Props) {
               transition-transform transition-shadow duration-300 ease-out
               motion-safe:hover:scale-[1.03] hover:shadow-xl
               motion-reduce:transform-none motion-reduce:transition-none
-              focus-within:ring-2 focus-within:ring-red-500
+              focus-within:ring-2 focus-within:ring-[var(--brand)]
             "
           >
             <div className="aspect-[16/9] overflow-hidden">
@@ -91,10 +91,10 @@ export default function FeatureRibbon({ className = "" }: Props) {
 
             <div className="p-4">
               <h3 className="font-semibold">{it.title}</h3>
-              <p className="mt-1 text-sm text-neutral-600">{it.text}</p>
+              <p className="mt-1 text-sm text-slate-600">{it.text}</p>
               <Link
                 to={it.to}
-                className="mt-3 inline-block text-sm font-semibold text-[#315cb4] underline underline-offset-4"
+                className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-[var(--brand-ink)] underline underline-offset-4"
               >
                 {it.cta}
               </Link>

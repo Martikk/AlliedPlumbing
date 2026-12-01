@@ -33,7 +33,7 @@ export default function Strata() {
           18px while its average character in this copy is 8.11px, so a ch
           measure reads about 30% longer than it sounds. 54ch lands at ~72
           characters at both 18px and 16px, which is the comfortable band. */}
-      <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-neutral-700">
+      <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-slate-700">
         When a strata&rsquo;s boiler or hot water plant fails, every owner hears about it the same
         morning. We help councils and property managers replace central plants on their own
         schedule, before that happens, and keep the systems running in the years between
@@ -41,9 +41,9 @@ export default function Strata() {
       </p>
       <div className="mt-7 flex flex-wrap gap-4">
         <Link to="/quote?type=quote&amp;service=boilers" className="btn-brand">
-          Request a strata assessment <span aria-hidden>↗</span>
+          Request a strata assessment
         </Link>
-        <a href="tel:+16047311000" data-cta-location="page" className="rounded-xl border border-neutral-300 px-5 py-3 font-semibold">
+        <a href="tel:+16047311000" data-cta-location="page" className="rounded-xl border border-slate-300 px-5 py-3 font-semibold">
           Call 604-731-1000
         </a>
       </div>
@@ -51,7 +51,7 @@ export default function Strata() {
       <div className="mt-14 max-w-[54ch] space-y-12">
         <div>
           <h2 className="text-2xl md:text-3xl font-bold">Built for how strata decisions actually get made</h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             A council does not buy a boiler plant the way a school district does. There is no
             facilities department, the people deciding are owners with day jobs, and the money
             comes out of a fund with rules attached. The work below is the part that happens
@@ -59,7 +59,7 @@ export default function Strata() {
           </p>
 
           <h3 className="mt-8 text-xl font-semibold">Quotes a council can vote on</h3>
-          <p className="mt-3 text-neutral-700 leading-relaxed">
+          <p className="mt-3 text-slate-700 leading-relaxed">
             Options side by side rather than one number: repair, like-for-like replacement, a
             high-efficiency condensing plant, and a heat pump hybrid. Each one shows installed
             cost, the warranty, the schedule, the electrical capacity it needs, and what it means
@@ -68,7 +68,7 @@ export default function Strata() {
           </p>
 
           <h3 className="mt-8 text-xl font-semibold">Tied to your depreciation report</h3>
-          <p className="mt-3 text-neutral-700 leading-relaxed">
+          <p className="mt-3 text-slate-700 leading-relaxed">
             We map the report&rsquo;s mechanical line items to the equipment actually in the room and
             to real dates, so the contingency reserve plan reflects the plant rather than a desk
             estimate. This is worth doing early for a reason that has nothing to do with
@@ -80,7 +80,7 @@ export default function Strata() {
           </p>
 
           <h3 className="mt-8 text-xl font-semibold">Owner and tenant notices</h3>
-          <p className="mt-3 text-neutral-700 leading-relaxed">
+          <p className="mt-3 text-slate-700 leading-relaxed">
             We draft the shutdown notice for your property manager to send, with the exact dates
             and hours, whether hot water is affected, and who to call. The contractor knows which
             hours are genuinely at risk, so the notice should come from the contractor and go out
@@ -89,7 +89,7 @@ export default function Strata() {
           </p>
 
           <h3 className="mt-8 text-xl font-semibold">Heat and hot water kept on</h3>
-          <p className="mt-3 text-neutral-700 leading-relaxed">
+          <p className="mt-3 text-slate-700 leading-relaxed">
             The new plant is built and piped alongside the old one while it is still running, and
             the tie-in happens in one planned shutdown, usually overnight or on a weekend. Where
             a changeover needs longer than a shift, temporary heat or a temporary hot water heater
@@ -98,7 +98,7 @@ export default function Strata() {
           </p>
 
           <h3 className="mt-8 text-xl font-semibold">Incentive paperwork</h3>
-          <p className="mt-3 text-neutral-700 leading-relaxed">
+          <p className="mt-3 text-slate-700 leading-relaxed">
             The owner applies; we supply the quotes, equipment specifications and invoices in the
             format each programme asks for. Most programmes require written pre-approval before a
             contract is signed or work starts, so the application belongs before the order rather
@@ -110,9 +110,9 @@ export default function Strata() {
 
         <div>
           <h2 className="text-2xl md:text-3xl font-bold">Plants we have replaced in occupied residential buildings</h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             At{' '}
-            <Link to="/projects/haro" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/projects/haro" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               1755 Haro Street
             </Link>{' '}
             in the West End, separate space-heating and domestic hot water plants at end of life
@@ -121,15 +121,15 @@ export default function Strata() {
             water systems. Allied did the layout in-house with the manufacturer, and our own
             gasfitters commissioned it and set up the programming.
           </p>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             At{' '}
-            <Link to="/projects/jervis" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/projects/jervis" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               945 Jervis Street
             </Link>
             , heating, domestic hot water and make-up air were renewed in an occupied rental
             high-rise — three systems in one scope, in a building nobody moved out of.
           </p>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             We also replace central plants at a larger scale. In one Burnaby complex, three
             atmospheric boilers of 6.5 million BTU/h each were replaced with three De Dietrich
             condensing boilers of 5 million BTU/h on Weishaupt burners, with new welded 8-inch
@@ -139,7 +139,7 @@ export default function Strata() {
             from a central cooling tower — kept heat and hot water throughout, and Allied
             contributed to the DDC programming for the new plant.
           </p>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             In Vancouver&rsquo;s Olympic Village we hold scheduled maintenance on {olympicVillageAllParcels() ? 'every strata parcel' : 'district-energy strata buildings, parcel by parcel'}. Every suite has its own energy transfer station taking
             heating and cooling from the city&rsquo;s district energy system — among the first installed
             in the Lower Mainland — and each parcel also runs chillers, rainwater cisterns with
@@ -150,7 +150,7 @@ export default function Strata() {
             century: six systems a technician has to understand before the first visit is worth
             anything.
           </p>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             Some context for a council reading that and wondering whether it applies to them. The
             Olympic Village is about 1,100 homes in Southeast False Creek, and the system those
             energy transfer stations connect to is the False Creek Neighbourhood Energy Utility,
@@ -172,11 +172,11 @@ export default function Strata() {
             client has said yes.
           </p>
           <p className="mt-5">
-            <Link to="/clients" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/clients" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               See the organisations we work for
             </Link>{' '}
             or{' '}
-            <Link to="/projects" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/projects" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               read the project scopes
             </Link>
             .
@@ -185,15 +185,15 @@ export default function Strata() {
 
         <div>
           <h2 className="text-2xl md:text-3xl font-bold">For property managers</h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             One contact for service calls across your portfolio, one invoice format, and visit
             reports you can forward to a council without editing them first. The inventories,
             reports and as-builts belong to the building: if you change contractors, we hand the
             records over, with no fee and no delay.
           </p>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             Between replacements, a{' '}
-            <Link to="/services/maintenance" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/services/maintenance" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               scheduled maintenance programme
             </Link>{' '}
             is what turns a 2 a.m. no-heat call into a planned visit, and what tells a council
@@ -203,33 +203,33 @@ export default function Strata() {
 
         <div>
           <h2 className="text-2xl md:text-3xl font-bold">Where to start</h2>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             Send photographs of the boiler or water heater nameplates and the mechanical page of
             your depreciation report. We will tell you what you have, what is worth repairing, and
             what replacement would cost — enough to take to a council meeting rather than enough
             to sign.
           </p>
-          <p className="mt-4 text-neutral-700 leading-relaxed">
+          <p className="mt-4 text-slate-700 leading-relaxed">
             If you are a year or more away from the decision, the planning guide below is the
             order we would work in:{' '}
-            <Link to="/blog/strata-boiler-replacement-planning" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/blog/strata-boiler-replacement-planning" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               replacing a strata boiler before it fails
             </Link>
             . For the plant itself, see{' '}
-            <Link to="/services/boilers" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/services/boilers" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               boiler plants and controls
             </Link>{' '}
             and{' '}
-            <Link to="/services/heat-pump-conversions" className="font-semibold text-red-800 underline underline-offset-4">
+            <Link to="/services/heat-pump-conversions" className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">
               heat pump conversions
             </Link>
             .
           </p>
           <div className="mt-7 flex flex-wrap gap-4">
             <Link to="/quote?type=quote&amp;service=boilers" className="btn-brand">
-              Request a strata assessment <span aria-hidden>↗</span>
+              Request a strata assessment
             </Link>
-            <Link to="/quote?type=maintenance" className="rounded-xl border border-neutral-300 px-5 py-3 font-semibold">
+            <Link to="/quote?type=maintenance" className="rounded-xl border border-slate-300 px-5 py-3 font-semibold">
               Ask about a maintenance programme
             </Link>
           </div>

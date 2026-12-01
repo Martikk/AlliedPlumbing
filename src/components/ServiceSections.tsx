@@ -26,27 +26,27 @@ export default function ServiceSections({ sections, cases, reading }: {
     <div className="max-w-3xl">
       {sections.map(section => <div key={section.title} className="mb-10">
         <h2 className="text-2xl md:text-3xl font-bold">{section.title}</h2>
-        {section.paragraphs.map(text => <p key={text} className="mt-4 text-neutral-700 leading-relaxed">{text}</p>)}
-        {section.list && <ul className="mt-4 list-disc pl-5 space-y-2 text-neutral-700 leading-relaxed">
+        {section.paragraphs.map(text => <p key={text} className="mt-4 text-slate-700 leading-relaxed">{text}</p>)}
+        {section.list && <ul className="mt-4 list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">
           {section.list.map(item => <li key={item}>{item}</li>)}
         </ul>}
       </div>)}
 
       {cases && cases.length > 0 && <div className="mb-10">
         <h2 className="text-2xl md:text-3xl font-bold">Where we have done this</h2>
-        <p className="mt-4 text-neutral-700 leading-relaxed">Each page describes the scope, the coordination it needed and the problems that came up on the way.</p>
-        <ul className="mt-4 list-disc pl-5 space-y-3 text-neutral-700 leading-relaxed">
+        <p className="mt-4 text-slate-700 leading-relaxed">Each page describes the scope, the coordination it needed and the problems that came up on the way.</p>
+        <ul className="mt-4 list-disc pl-5 space-y-3 text-slate-700 leading-relaxed">
           {cases.map(item => <li key={item.to}>
-            <Link to={item.to} className="font-semibold text-[#315cb4] underline underline-offset-4">{item.label}</Link> — {item.note}
+            <Link to={item.to} className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">{item.label}</Link> — {item.note}
           </li>)}
         </ul>
       </div>}
 
       {reading && reading.length > 0 && <div className="mb-10">
         <h2 className="text-2xl md:text-3xl font-bold">Further reading</h2>
-        <ul className="mt-4 list-disc pl-5 space-y-3 text-neutral-700 leading-relaxed">
+        <ul className="mt-4 list-disc pl-5 space-y-3 text-slate-700 leading-relaxed">
           {reading.map(item => <li key={item.to}>
-            <Link to={item.to} className="font-semibold text-[#315cb4] underline underline-offset-4">{item.label}</Link> — {item.note}
+            <Link to={item.to} className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">{item.label}</Link> — {item.note}
           </li>)}
         </ul>
       </div>}

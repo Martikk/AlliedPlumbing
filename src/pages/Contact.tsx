@@ -3,13 +3,14 @@ import { Link } from "../lib/navigation";
 import ContactLead from "@/components/ContactLead"; // твой готовый стеклянный блок с формой
 import { LABEL, PHONE } from "@/config";
 
-/** The accent blue is #5272c4, not the slightly lighter #5776c6 it used to be.
+/** There is no accent blue any more: one red means "act" and --focus is the
+ *  only blue left (critique finding 6). This used to carry #5272c4.
  *  The old value measured 4.36:1 against white, just under the 4.5:1 minimum,
  *  in both directions — white text on the button and blue text on the page
  *  (audit F-01). This is the same hue, 1.2% darker, at 4.60:1. */
 export default function Contact() {
   return (
-    <div className="bg-white text-neutral-900">
+    <div className="bg-white text-slate-900">
 
       {/* ===== HERO ===== */}
       <section className="page-photo-hero relative overflow-hidden">
@@ -33,9 +34,9 @@ export default function Contact() {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
               href={`tel:${PHONE.replace(/[^+\d]/g, "")}`}
-              className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-5 py-3 font-semibold shadow hover:bg-slate-200"
             >
-              Call {PHONE} <span aria-hidden>↗</span>
+              Call {PHONE}
             </a>
             <Link
               to="/quote"
@@ -56,38 +57,38 @@ export default function Contact() {
       <section className="page-shell py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {/* 24/7 */}
-          <div className="rounded-2xl border border-neutral-200/70 bg-white p-6 shadow-sm">
-            <div className="text-xs uppercase tracking-widest text-neutral-500">Emergency</div>
+          <div className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-sm">
+            <div className="text-xs uppercase tracking-widest text-slate-500">Emergency</div>
             <h3 className="mt-1 text-xl font-extrabold">24/7 Dispatch</h3>
-            <p className="mt-2 text-neutral-600">
+            <p className="mt-2 text-slate-600">
               Leaks, no-heat/DHW, RTU/MUA failures — we’ll triage and send a crew.
             </p>
             <a
               href={`tel:${PHONE.replace(/[^+\d]/g, "")}`}
-              className="mt-4 inline-flex items-center justify-center w-full rounded-lg bg-neutral-900 text-white px-4 py-2.5 font-semibold hover:brightness-110"
+              className="mt-4 inline-flex items-center justify-center w-full rounded-lg bg-[var(--brand)] text-white px-4 py-2.5 font-semibold hover:bg-[var(--brand-hover)]"
             >
               Call {PHONE}
             </a>
           </div>
 
           {/* Estimates */}
-          <div className="rounded-2xl border border-neutral-200/70 bg-white p-6 shadow-sm">
-            <div className="text-xs uppercase tracking-widest text-neutral-500">Estimates</div>
+          <div className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-sm">
+            <div className="text-xs uppercase tracking-widest text-slate-500">Estimates</div>
             <h3 className="mt-1 text-xl font-extrabold">Project estimates</h3>
-            <p className="mt-2 text-neutral-600">
+            <p className="mt-2 text-slate-600">
               Send drawings, photographs or a brief description so we can discuss your scope and next steps.
             </p>
             <Link
               to="/quote"
-              className="mt-4 inline-flex items-center justify-center w-full rounded-lg bg-[#5272c4] text-white px-4 py-2.5 font-semibold hover:brightness-110"
+              className="mt-4 inline-flex items-center justify-center w-full rounded-lg border border-[var(--line-strong)] bg-white text-[var(--ink)] px-4 py-2.5 font-semibold hover:bg-[var(--surface-alt)]"
             >
-              {LABEL.quote} ↗
+              {LABEL.quote}
             </Link>
           </div>
 
           {/* Email */}
-          <div className="rounded-2xl border border-neutral-200/70 bg-white p-6 shadow-sm">
-            <div className="text-xs uppercase tracking-widest text-neutral-500">Email</div>
+          <div className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-sm">
+            <div className="text-xs uppercase tracking-widest text-slate-500">Email</div>
             <h3 className="mt-1 text-xl font-extrabold">Direct Contacts</h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
@@ -114,9 +115,9 @@ export default function Contact() {
 
         {/* Address / Hours / Map */}
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
-          <div className="rounded-2xl border border-neutral-200/70 bg-white p-6 shadow-sm">
+          <div className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-sm">
             <h3 className="text-lg font-semibold">Office</h3>
-            <p className="mt-2 text-neutral-700">
+            <p className="mt-2 text-slate-700">
               4085 2nd Avenue
               <br />
               Burnaby, BC V5C 3X1
@@ -127,18 +128,18 @@ export default function Contact() {
               href="https://maps.google.com/?q=4085%202nd%20Ave%20Burnaby%20BC%20V5C%203X1"
               target="_blank"
               rel="noreferrer"
-              className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-[#5272c4]"
+              className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[var(--brand-ink)]"
             >
               Open in Maps ↗
             </a>
           </div>
 
-          <div className="rounded-2xl border border-neutral-200/70 bg-white p-6 shadow-sm">
+          <div className="rounded-2xl border border-slate-200/70 bg-white p-6 shadow-sm">
             <h3 className="text-lg font-semibold">Plan your visit</h3>
-            <p className="mt-2 text-neutral-700 text-sm leading-relaxed">Contact our team before visiting the office to confirm availability and arrange a suitable time. For urgent service, use the emergency phone line.</p>
+            <p className="mt-2 text-slate-700 text-sm leading-relaxed">Contact our team before visiting the office to confirm availability and arrange a suitable time. For urgent service, use the emergency phone line.</p>
           </div>
 
-          <div className="rounded-2xl overflow-hidden border border-neutral-200/70 shadow-sm">
+          <div className="rounded-2xl overflow-hidden border border-slate-200/70 shadow-sm">
             <iframe
               title="Allied Plumbing map"
               src="https://www.google.com/maps?q=4085%202nd%20Ave%20Burnaby%20BC%20V5C%203X1&output=embed"
@@ -149,17 +150,17 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="page-shell pb-12"><h2 className="text-2xl font-bold">Help us direct your enquiry</h2><p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">For a service enquiry, include your location and a brief description of the issue. For planned work, tell us about the building, the equipment and your proposed timing. If you are unsure which service fits, describe the requirement and our team can help direct the enquiry.</p></section>
+      <section className="page-shell pb-12"><h2 className="text-2xl font-bold">Help us direct your enquiry</h2><p className="mt-4 max-w-3xl leading-relaxed text-slate-700">For a service enquiry, include your location and a brief description of the issue. For planned work, tell us about the building, the equipment and your proposed timing. If you are unsure which service fits, describe the requirement and our team can help direct the enquiry.</p></section>
       {/* ===== FAQ (короткий, трендовый) ===== */}
       <section className="page-shell pb-16 md:pb-24">
         <div className="mb-6">
-          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-neutral-100 text-neutral-600">
+          <span className="inline-block text-xs md:text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600">
             FAQ
           </span>
           <h2 className="mt-3 text-2xl md:text-4xl font-extrabold">Common questions</h2>
         </div>
 
-        <div className="divide-y divide-neutral-200 rounded-2xl border border-neutral-200 bg-white">
+        <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
           {FAQ.map((f) => (
             <FaqItem key={f.q} question={f.q}>{f.a}</FaqItem>
           ))}
@@ -168,11 +169,7 @@ export default function Contact() {
 
       {/* ===== BOTTOM CTA ===== */}
       <section className="page-shell pb-16">
-        <div className="relative overflow-hidden rounded-2xl bg-neutral-900 text-white p-6 md:p-10">
-          <div
-            className="absolute -top-10 -right-10 h-56 w-56 rounded-full blur-3xl opacity-30"
-            style={{ background: "radial-gradient(closest-side,#60a5fa 30%,transparent)" }}
-          />
+        <div className="relative overflow-hidden rounded-2xl bg-slate-900 text-white p-6 md:p-10">
           <h3 className="text-2xl md:text-4xl font-extrabold">Ready when you are</h3>
           <p className="mt-2 text-white/80 max-w-prose">
             Call our dispatch or send a request — we’ll get you a clear plan and a fair price.
@@ -180,7 +177,7 @@ export default function Contact() {
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <a
               href={`tel:${PHONE.replace(/[^+\d]/g, "")}`}
-              className="inline-flex items-center gap-2 rounded-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow hover:bg-neutral-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-5 py-3 font-semibold shadow hover:bg-slate-200"
             >
               Call {PHONE}
             </a>

@@ -18,7 +18,7 @@ export default function FaqItem({ question, children }: { question: string; chil
       if (pointer && !details.open) requestAnimationFrame(() => {
         if (details.open && answer.current?.animate) animation.current = answer.current.animate([{opacity:0},{opacity:1}], {duration:160,easing:'cubic-bezier(0.23, 1, 0.32, 1)'});
       });
-    }}><span className="font-medium">{question}</span><span aria-hidden="true" className="faq-plus ml-4 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-neutral-100 text-neutral-700">+</span></summary>
-    <p ref={answer} className="mt-3 text-neutral-600">{children}</p>
+    }}><span className="font-medium">{question}</span><span aria-hidden="true" className="faq-plus ml-4 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-slate-100 text-slate-700">+</span></summary>
+    <p ref={answer} className="mt-3 text-slate-600">{children}</p>
   </details>;
 }
