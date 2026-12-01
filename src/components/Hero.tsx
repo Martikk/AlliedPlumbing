@@ -18,7 +18,14 @@ export default function Hero({ slides, intervalMs = 5500 }: Props) {
   useEffect(() => { setLoaded(previous => previous.includes(carousel.index) ? previous : [...previous,carousel.index]); }, [carousel.index]);
   return <section ref={section} aria-label="Plumbing, heating and HVAC services" aria-roledescription="carousel" className="relative w-full overflow-hidden bg-neutral-900" onFocusCapture={carousel.pause} onMouseEnter={carousel.pause}>
     <div className="absolute inset-0">
-      {slides.map((src, index) => loaded.includes(index) ? <img key={src} src={responsiveImage(src, 1600)} srcSet={`${responsiveImage(src, 640)} 640w, ${responsiveImage(src, 1024)} 1024w, ${responsiveImage(src, 1600)} 1600w`} sizes="100vw" alt="" width={1600} height={1000} loading={index === 0 ? 'eager' : 'lazy'} fetchPriority={index === 0 ? 'high' : 'low'} className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 motion-reduce:transition-none ${index === carousel.index ? 'opacity-100' : 'opacity-0'}`} /> : null)}
+      {/* No 1600w rung. Cloudinary's c_limit never upscales, so for these
+          sources w_1600 and w_1024 return byte-identical files — the browser
+          was picking a candidate that does not exist and the descriptor was
+          simply untrue. It also hid the real problem: the first slide is a
+          1024px square in a 1024x725 slot, so it is 2x upscaled on any HiDPI
+          screen. That needs a bigger source file, not a bigger number here.
+          Keep these candidates in step with lib/lcp-preload.ts. */}
+      {slides.map((src, index) => loaded.includes(index) ? <img key={src} src={responsiveImage(src, 1024)} srcSet={`${responsiveImage(src, 640)} 640w, ${responsiveImage(src, 1024)} 1024w`} sizes="100vw" alt="" width={1600} height={1000} loading={index === 0 ? 'eager' : 'lazy'} fetchPriority={index === 0 ? 'high' : 'low'} className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 motion-reduce:transition-none ${index === carousel.index ? 'opacity-100' : 'opacity-0'}`} /> : null)}
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/25" />
     </div>
     <div className="relative page-shell pt-28 pb-20 md:pt-36 md:pb-36 min-h-[66vh] flex flex-col justify-center">

@@ -72,8 +72,11 @@ export default function FeatureRibbon({ className = "" }: Props) {
             "
           >
             <div className="aspect-[16/9] overflow-hidden">
+              {/* The default ladder starts at 480 and jumps to 960, so a 280px
+                  slot at DPR 2 asked for 960w: 283 KB across the four cards
+                  for 230x129 boxes. A 640 rung lands on what the slot needs. */}
               <img
-                src={responsiveImage(it.src, 768)} srcSet={imageCandidates(it.src)} sizes="(min-width: 1024px) 280px, (min-width: 768px) 45vw, 100vw" width={1200} height={675}
+                src={responsiveImage(it.src, 640)} srcSet={imageCandidates(it.src, [320, 480, 640, 960])} sizes="(min-width: 1024px) 280px, (min-width: 768px) 45vw, 100vw" width={1200} height={675}
                 alt=""
                 className="
                   h-full w-full object-cover

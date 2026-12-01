@@ -43,7 +43,12 @@ function Navigation({overlay}:{overlay:boolean}) {
           that belongs in it. WorkSafeBC registration is still unevidenced
           (Q3), and the one strip on every page is the worst place to guess. */}
       {licensed && <Link to="/about#credentials" className="hidden lg:inline hover:underline">Technical Safety BC licensed: {licensed}</Link>}
-      <a href="tel:+16047311000" className="emergency-phone"><span className="hidden md:inline">24/7 Emergency Line:</span><strong>604-731-1000</strong></a>
+      {/* The label used to be `hidden md:inline`, so a phone showed the bare
+          number and the 24/7 promise was suppressed on the one device an
+          emergency caller is actually holding. A desktop visitor, who is
+          mostly browsing, got the full sentence. Short form on a phone,
+          full sentence from md up — the promise survives either way. */}
+      <a href="tel:+16047311000" className="emergency-phone"><span className="md:hidden">24/7</span><span className="hidden md:inline">24/7 Emergency Line:</span><strong>604-731-1000</strong></a>
     </div></div>
     <div className="navigation-shell"><div className="page-shell flex items-center justify-between gap-4">
       <nav aria-label="Main navigation" className="desktop-pill hidden lg:flex">{links.map(([to,label])=><NavLink key={to} to={to} className={({isActive})=>`nav-pill-link ${isActive?'nav-pill-active':''}`}>{label}</NavLink>)}</nav>

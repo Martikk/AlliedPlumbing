@@ -23,9 +23,9 @@ export default function Footer() {
           <Link to="/rfp" className="hover:underline">Tenders &amp; RFPs</Link>
           <Link to="/blog" className="hover:underline">Articles</Link><Link to="/careers" className="hover:underline">Careers</Link><Link to="/team" className="hover:underline">Team</Link><Link to="/contact" className="hover:underline">Contact</Link>
           <Link to="/privacy" className="hover:underline">Privacy</Link>
-          {/* Phones only: the floating analytics pill is hidden there because
-              it covers form fields, so the control lives here instead. */}
-          <button type="button" onClick={openCookieSettings} className="md:hidden hover:underline">Cookie settings</button>
+          {/* The only entry point to the analytics choice now that the
+              floating pill is gone, so it shows at every width. */}
+          <button type="button" onClick={openCookieSettings} className="hover:underline">Cookie settings</button>
         </nav>
       </div>
       <p className="mt-8 border-t border-neutral-200 pt-4 text-sm">© {new Date().getFullYear()} Allied Plumbing. All rights reserved.</p>

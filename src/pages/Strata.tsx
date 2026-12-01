@@ -26,7 +26,14 @@ export default function Strata() {
       <JsonLd data={breadcrumbSchema([{ name: 'Strata and rental buildings', path: '/strata' }])} />
 
       <h1 className="text-4xl md:text-5xl font-extrabold">Mechanical services for strata corporations and rental buildings</h1>
-      <p className="mt-5 max-w-3xl text-lg leading-relaxed text-neutral-700">
+      {/* 54ch, not max-w-3xl. This page is almost entirely unbroken prose —
+          the longest read on the site, aimed at a volunteer council member on
+          a laptop at 10pm — and at 768px it ran about 106 characters a line.
+          54 is measured, not guessed: the system stack's "0" is 10.88px at
+          18px while its average character in this copy is 8.11px, so a ch
+          measure reads about 30% longer than it sounds. 54ch lands at ~72
+          characters at both 18px and 16px, which is the comfortable band. */}
+      <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-neutral-700">
         When a strata&rsquo;s boiler or hot water plant fails, every owner hears about it the same
         morning. We help councils and property managers replace central plants on their own
         schedule, before that happens, and keep the systems running in the years between
@@ -41,7 +48,7 @@ export default function Strata() {
         </a>
       </div>
 
-      <div className="mt-14 max-w-3xl space-y-12">
+      <div className="mt-14 max-w-[54ch] space-y-12">
         <div>
           <h2 className="text-2xl md:text-3xl font-bold">Built for how strata decisions actually get made</h2>
           <p className="mt-4 text-neutral-700 leading-relaxed">

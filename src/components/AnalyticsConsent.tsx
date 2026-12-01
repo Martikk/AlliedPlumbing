@@ -7,14 +7,18 @@ import {
   trackAnalyticsPage,
 } from '../lib/analytics-consent';
 
-/** The floating "Analytics preferences" pill is the desktop control and is
- *  unchanged there.
+/** The consent banner shows until a choice is stored. After that, nothing:
+ *  the way back in is the footer's "Cookie settings" link, which dispatches
+ *  OPEN_EVENT, at every width.
  *
- *  On a phone it is hidden (`.analytics-pill`, see the mobile block in
- *  index.css): a fixed pill at the bottom-left of a 390 px screen sits on top
- *  of whatever is underneath it — on the quote page, directly over the form's
- *  radio buttons — and intercepts taps meant for them. Small screens reach the
- *  same control through the footer link, which dispatches OPEN_EVENT. */
+ *  There used to be a floating "Analytics preferences" pill, hidden on phones
+ *  because it covered the quote form's radio buttons and swallowed taps meant
+ *  for them. On desktop it stayed, and it was the only element on the entire
+ *  site pinned to the viewport — it overlapped body copy and footer links, and
+ *  it followed the reader down a 19,000px page while the emergency phone
+ *  number, which this business actually wants tapped, scrolled away at 160px.
+ *  A cookie control is not the thing that deserves to be permanently on
+ *  screen, so now nothing is. */
 
 export const OPEN_EVENT = 'allied:cookie-settings';
 
@@ -53,16 +57,12 @@ export default function AnalyticsConsent() {
     setSettings(false);
   }
 
-  if (consent && !settings)
-    return (
-      <button
-        type="button"
-        onClick={() => setSettings(true)}
-        className="analytics-pill fixed bottom-3 left-3 z-50 rounded-lg bg-white border border-neutral-300 px-3 py-2 text-xs shadow-sm"
-      >
-        Analytics preferences
-      </button>
-    );
+  // Once a choice is stored there is nothing to show. The floating pill that
+  // used to live here was the only element on the whole site pinned to the
+  // viewport — it followed the reader down 19,000px of homepage while the
+  // phone number did not, and it sat on top of body text and footer links.
+  // The footer link is the control now, at every width.
+  if (consent && !settings) return null;
 
   return (
     <aside

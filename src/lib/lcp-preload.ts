@@ -36,11 +36,13 @@ export const HOME_SLIDES = [
 /** `path` has no trailing slash, matching the keys in seo.json. */
 export function preloadsFor(path: string): Preload[] {
   if (path === '/') {
-    // Hero.tsx renders slide 0 at w_1600 with a 640/1024/1600 srcSet.
+    // Hero.tsx renders slide 0 at w_1024 with a 640/1024 srcSet. The 1600w
+    // rung came out of both: c_limit does not upscale, so w_1600 returned the
+    // same bytes as w_1024 for a 1024px source and the candidate was a lie.
     const first = HOME_SLIDES[0];
     return [
       {
-        srcset: `${responsiveImage(first, 640)} 640w, ${responsiveImage(first, 1024)} 1024w, ${responsiveImage(first, 1600)} 1600w`,
+        srcset: `${responsiveImage(first, 640)} 640w, ${responsiveImage(first, 1024)} 1024w`,
         sizes: '100vw',
       },
     ];

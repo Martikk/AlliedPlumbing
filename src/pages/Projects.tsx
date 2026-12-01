@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from '../lib/navigation';
+import { responsiveImage, imageCandidates } from '../lib/images';
 import projects from '../data/projects.json';
 import { LABEL } from '../config';
 
@@ -27,7 +28,9 @@ export default function Projects() {
       </div>
       <p role="status" className="mt-6 text-neutral-600">{filtered.length} {filtered.length===1?'project':'projects'}</p>
       <div className="mt-5 grid md:grid-cols-2 gap-6">{filtered.map(project=><article key={project.id} className="rounded-2xl bg-white border border-neutral-200 overflow-hidden">
-        <Link to={`/projects/${project.id}`} className="block clip-tilt rounded-2xl overflow-hidden" aria-label={`View ${project.title}`}><img src={project.cover} alt="" width={900} height={600} loading="lazy" className="h-60 w-full object-cover" /></Link>
+        {/* The cards used to render `project.cover` untransformed — full-size
+            originals into a 240px-tall card, nine of them on one page. */}
+        <Link to={`/projects/${project.id}`} className="block clip-tilt rounded-2xl overflow-hidden" aria-label={`View ${project.title}`}><img src={responsiveImage(project.cover, 640)} srcSet={imageCandidates(project.cover, [320, 480, 640, 960])} sizes="(min-width: 768px) 46vw, 92vw" alt="" width={900} height={600} loading="lazy" className="h-60 w-full object-cover" /></Link>
         <div className="p-6">
         <p className="text-sm text-neutral-600">{project.location}{project.year ? ` · ${project.year}` : ''}</p>
         <h2 className="mt-2 text-2xl font-bold"><Link to={`/projects/${project.id}`} className="hover:underline">{project.title}</Link></h2>

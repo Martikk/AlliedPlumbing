@@ -27,7 +27,7 @@
   --fs-h2: clamp(1.75rem, 3.2vw, 2.75rem);
   --fs-h3: 1.25rem;
   --fs-body: 1rem;
-  --fs-eyebrow: 0.75rem;
+  --fs-eyebrow: 0.8125rem; /* 13px: 12px uppercase tracked is unreadable */
   --lh-body: 1.6;
 
   /* ---- space and shape ----------------------------------------------- */

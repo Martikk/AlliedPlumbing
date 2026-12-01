@@ -8,10 +8,10 @@
 /* фикс под фиксированный emergency-bar */
 body { background-color: white; }
 
-/* проработка ссылок/фокуса */
-a:focus-visible, button:focus-visible {
-  outline: 2px solid #ef4444; outline-offset: 3px;
-}
+/* There is no dark theme, so say so rather than leave it unstated: without
+   this a visitor whose OS is set to dark gets UA-painted form controls and
+   scrollbars in dark against a page that is still white. */
+:root { color-scheme: light; }
 
 /* проработка prose */
 .prose :where(a):not(:where(.not-prose *)) {
@@ -44,9 +44,19 @@ html { scroll-padding-top: 1rem; }
 body { margin: 0; }
 #main:focus { outline: none; }
 #main { scroll-margin-top: 1rem; }
+/* The focus ring is two-tone, and it has to be: no single colour clears
+   WCAG 1.4.11's 3:1 against both the white page and the brand surfaces the
+   ring actually lands on. Measured against the old #ef4444 — the emergency
+   strip 1.27:1, "Send enquiry" 1.37:1, "Price a project" 1.72:1, the blue
+   buttons 1.68:1. All four fail, and they are the most important controls
+   on the site.
+   White contrasts with every brand surface (4.0:1 on the red strip) and
+   --focus contrasts with white (6.3:1), so whichever ground a control sits
+   on, one of the two bands is visible against it. */
 :where(a, button, input, textarea, select):focus-visible {
-  outline: 3px solid #b91c1c;
-  outline-offset: 3px;
+  outline: 2px solid #ffffff;
+  outline-offset: 0;
+  box-shadow: 0 0 0 5px var(--focus);
 }
 :where(button, a, input, select, textarea) { touch-action: manipulation; }
 :where(input, textarea, select) { font-size: 1rem; }
@@ -74,7 +84,9 @@ body { margin: 0; }
 /* The tint is dark, not light: a white tint raised the background to
    #e4453f, where white text is 4.02:1 and fails AA at 14px (audit F-01). */
 /* The most tapped control on the site on a bad morning, so it presses too. */
-.emergency-phone { transition: transform 160ms var(--ease-out); display: inline-flex; align-items:center; gap:.5rem; border-radius:999px; background:rgb(0 0 0 / .12); padding:.2rem .65rem; }
+/* It was 138x28 on a phone — under the 44px minimum, and the smallest target
+   on the page that matters most on a bad morning. */
+.emergency-phone { transition: transform 160ms var(--ease-out); display: inline-flex; align-items:center; gap:.5rem; min-height:44px; border-radius:999px; background:rgb(0 0 0 / .12); padding:.35rem .75rem; }
 .emergency-phone strong { background:white; color:#b91c1c; border-radius:999px; padding:.05rem .5rem; }
 .site-header { position:relative; z-index:40; background:#f3f7fb; padding-bottom:100px; }
 .site-header-home { padding-bottom:0; }
@@ -88,7 +100,10 @@ body { margin: 0; }
 .quote-nav:hover { background:#f5f5f5; }
 .mobile-dropdown { position:absolute; top:100%; left:1rem; right:1rem; margin-top:.75rem; padding:.5rem; background:white; border-radius:16px; box-shadow:0 12px 30px #0f172a25; max-height:70vh; overflow:auto; }
 .section-eyebrow { display:inline-block; padding:.4rem .8rem; border-radius:999px; background:#f5f5f5; color:#525252; font-size:.875rem; }
-.section-kicker { color:#475569; font-size:.75rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; }
+/* 12px uppercase at 0.2em was the least legible combination available, and it
+   labels six sections of the homepage. 13px and a tighter track; still a
+   kicker, now readable. */
+.section-kicker { color:#475569; font-size:var(--fs-eyebrow); font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
 .btn-brand { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; background:#3866c3; color:white; border-radius:12px; padding:.9rem 1.3rem; font-weight:700; box-shadow:0 4px 10px #315cb423; }
 .btn-brand:hover { background:#2d54a5; }
 .about-visual { height:400px; background:#0f172a; }
@@ -355,7 +370,8 @@ a.rounded-xl.font-semibold:active,
   .project-photo-card { transition: transform 160ms var(--ease-out); }
   .project-photo-card:hover { transform: translateY(-3px); }
 }
-.project-photo-card:focus-visible { outline: 3px solid #315cb4; outline-offset: 4px; }
+/* The card used to carry its own ring. The global two-tone ring already
+   reads on this pale blue panel, and two rings on one control is noise. */
 @media (prefers-reduced-motion:reduce) {
   .mobile-dropdown[data-motion="pointer"] { transition-duration: 100ms; transform: none; }
   .mobile-dropdown[data-motion="pointer"][hidden] { transform: none; }
@@ -430,12 +446,6 @@ a.rounded-xl.font-semibold:active,
     clip-path: polygon(5% 0%, 100% 0%, 95% 100%, 0% 100%) !important;
   }
 
-  /* The floating analytics pill is fixed to the bottom-left, so on a phone it
-     sits on top of whatever is there — form fields included. On small screens
-     the control moves into the footer instead (see AnalyticsConsent). */
-  .analytics-pill {
-    display: none;
-  }
 }
 
 /* The CTA band's fade-up, previously framer-motion's job. The hidden state
