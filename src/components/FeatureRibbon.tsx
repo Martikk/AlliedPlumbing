@@ -94,7 +94,7 @@ export default function FeatureRibbon({ className = "" }: Props) {
               <p className="mt-1 text-sm text-neutral-600">{it.text}</p>
               <Link
                 to={it.to}
-                className="mt-3 inline-block text-sm font-semibold text-[#315cb4] underline underline-offset-4"
+                className="mt-1 inline-flex min-h-11 items-center text-sm font-semibold text-[#315cb4] underline underline-offset-4"
               >
                 {it.cta}
               </Link>

@@ -4,6 +4,7 @@ import SiteNav from './SiteNav';
 import Footer from './Footer';
 import Head from './Head';
 import AnalyticsConsent from './AnalyticsConsent';
+import MobileActionBar from './MobileActionBar';
 import { trackEvent, type CtaLocation } from '../lib/analytics';
 
 /** Delegated tracking for J-02's `click_call` and `click_email`.
@@ -12,9 +13,8 @@ import { trackEvent, type CtaLocation } from '../lib/analytics';
  * `data-cta-location`; otherwise the event is attributed to "page". Links
  * that fire their own event set `data-tracked` so nothing is double-counted.
  *
- * The audit's sticky mobile action bar (E-02) is not mounted here — it was
- * part of the redesign that was rolled back. To bring it back, restore
- * src/components/MobileActionBar.tsx from git and render it below <Footer>. */
+ * The sticky mobile action bar (E-02) is back, rebuilt in the current
+ * styles; it renders below <Footer>. */
 function useLinkTracking() {
   useEffect(() => {
     const onClick = (event: MouseEvent) => {
@@ -41,6 +41,7 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
         {children}
       </main>
       <Footer />
+      <MobileActionBar />
       <AnalyticsConsent />
     </>
   );

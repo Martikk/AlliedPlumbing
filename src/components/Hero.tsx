@@ -28,10 +28,12 @@ export default function Hero({ slides, intervalMs = 5500 }: Props) {
       {slides.map((src, index) => loaded.includes(index) ? <img key={src} src={responsiveImage(src, 1024)} srcSet={`${responsiveImage(src, 640)} 640w, ${responsiveImage(src, 1024)} 1024w`} sizes="100vw" alt="" width={1600} height={1000} loading={index === 0 ? 'eager' : 'lazy'} fetchPriority={index === 0 ? 'high' : 'low'} className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 motion-reduce:transition-none ${index === carousel.index ? 'opacity-100' : 'opacity-0'}`} /> : null)}
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/25" />
     </div>
-    <div className="relative page-shell pt-28 pb-20 md:pt-36 md:pb-36 min-h-[66vh] flex flex-col justify-center">
+    <div className="relative page-shell pt-28 pb-28 md:pt-36 md:pb-36 min-h-[66vh] flex flex-col justify-center">
       <h1 className="max-w-4xl text-white font-extrabold leading-tight text-4xl md:text-6xl lg:text-7xl">Mechanical contractor for buildings<br className="hidden md:block" />{' '}that can&rsquo;t shut down</h1>
-      <p className="mt-6 max-w-2xl text-lg text-white leading-relaxed">Boiler plants, heat pump conversions, cooling and plumbing for schools, strata and commercial buildings across Metro Vancouver and the Sea to Sky. We plan the shutdowns, coordinate every trade against one schedule, and hand over a building that has been tested and documented.</p>
-      <div className="mt-8 flex flex-wrap gap-3">
+      {/* On phones only the first sentence shows, so both buttons sit above
+          the fold on a 390x844 screen; the rest returns from md up. */}
+      <p className="mt-5 md:mt-6 max-w-2xl text-base md:text-lg text-white leading-relaxed">Boiler plants, heat pump conversions, cooling and plumbing for schools, strata and commercial buildings across Metro Vancouver and the Sea to Sky.<span className="hidden md:inline"> We plan the shutdowns, coordinate every trade against one schedule, and hand over a building that has been tested and documented.</span></p>
+      <div data-cta-anchor className="mt-6 md:mt-8 flex flex-wrap gap-3">
         <Link to="/quote" className="inline-flex min-h-12 items-center rounded-lg bg-red-700 px-5 py-3 font-semibold text-white hover:bg-red-800">{LABEL.quote}</Link>
         <a href="tel:+16047311000" className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 py-3 font-semibold text-neutral-900 hover:bg-neutral-100">Call 604-731-1000</a>
       </div>
