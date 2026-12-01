@@ -67,28 +67,33 @@ export default function AnalyticsConsent() {
   return (
     <aside
       aria-label="Analytics preferences"
-      className="fixed bottom-3 inset-x-3 z-50 mx-auto max-w-3xl rounded-xl border border-neutral-300 bg-white p-5 shadow-lg"
+      className="fixed bottom-2 inset-x-2 md:bottom-3 md:inset-x-3 z-50 mx-auto max-w-3xl rounded-xl border border-neutral-300 bg-white p-4 md:p-5 shadow-lg"
     >
-      <h2 className="font-bold">Optional website analytics</h2>
-      <p className="mt-2 text-sm leading-relaxed text-neutral-700">
-        Allow Google Analytics to help us understand page visits and completed enquiries? Form
-        contents and resume links are not included. You can change your choice later.{' '}
+      <h2 className="font-bold text-sm md:text-base">Optional website analytics</h2>
+      {/* Shorter copy on phones: the full paragraph covered a third of a
+          390x844 screen. The privacy link carries the detail. */}
+      <p className="mt-1 md:mt-2 text-sm leading-snug md:leading-relaxed text-neutral-700">
+        <span className="md:hidden">Allow Google Analytics? Form contents are never included.</span>
+        <span className="hidden md:inline">
+          Allow Google Analytics to help us understand page visits and completed enquiries? Form
+          contents and resume links are not included. You can change your choice later.
+        </span>{' '}
         <a href="/privacy/" className="underline">
           Privacy notice
         </a>
       </p>
-      <div className="flex flex-wrap gap-3 mt-4">
+      <div className="grid grid-cols-2 md:flex md:flex-wrap gap-2 md:gap-3 mt-3 md:mt-4">
         <button
           type="button"
           onClick={() => choose('denied')}
-          className="min-h-11 rounded-lg border border-neutral-400 px-4 py-2 font-semibold"
+          className="min-h-11 rounded-lg border border-neutral-400 px-3 md:px-4 py-2 text-sm md:text-base font-semibold"
         >
           Keep analytics off
         </button>
         <button
           type="button"
           onClick={() => choose('granted')}
-          className="min-h-11 rounded-lg bg-neutral-900 text-white px-4 py-2 font-semibold"
+          className="min-h-11 rounded-lg bg-neutral-900 text-white px-3 md:px-4 py-2 text-sm md:text-base font-semibold"
         >
           Allow analytics
         </button>

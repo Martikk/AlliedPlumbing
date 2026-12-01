@@ -448,6 +448,13 @@ a.rounded-xl.font-semibold:active,
 
 }
 
+/* Room for the sticky mobile action bar so it never covers the footer. */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+}
+
 /* The CTA band's fade-up, previously framer-motion's job. The hidden state
    applies only under `html.js`, so prerendered HTML and no-JS visitors see
    the band immediately. */

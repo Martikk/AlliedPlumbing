@@ -64,7 +64,7 @@ export default function WhoWeWorkFor() {
         </div>
         <Link
           to="/clients"
-          className="shrink-0 inline-flex items-center gap-2 rounded-lg bg-[#315cb4] text-white px-4 py-2 text-sm font-semibold hover:brightness-110 transition"
+          className="shrink-0 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#315cb4] text-white px-4 py-2 text-sm font-semibold hover:brightness-110 transition"
         >
           See our clients <span aria-hidden>↗</span>
         </Link>
@@ -88,7 +88,7 @@ export default function WhoWeWorkFor() {
             <p className="mt-3 text-neutral-600 leading-relaxed">{card.text}</p>
             <Link
               to={card.to}
-              className="mt-auto pt-4 inline-block self-start text-sm font-semibold text-[#315cb4] underline underline-offset-4"
+              className="mt-auto pt-2 inline-flex min-h-11 items-center self-start text-sm font-semibold text-[#315cb4] underline underline-offset-4"
             >
               {card.cta}
             </Link>
