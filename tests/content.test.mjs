@@ -75,7 +75,14 @@ test('unfinished projects claim no completion, and withheld client names stay ou
     assert.equal(project.status, undefined, `${id} is complete, so the page says so`);
     assert.ok(project.outcome.length > 40, `${id} needs a real completed-work paragraph`);
   }
-  assert.equal(projects.find(item => item.id === 'herbert-spencer').year, 2021);
+  // 2019, corrected from 2021 on 7 December 2026 while the Attachment B
+  // questionnaire was built. The project folder is dated throughout 2019 —
+  // invitation-to-tender specification 29 April 2019, permits August 2019,
+  // operating manuals October and November 2019 — and Allied's own
+  // prequalification submissions give the boiler plant as completed
+  // 13 September 2019. The questionnaire states that date to a school board,
+  // so the site has to agree with it.
+  assert.equal(projects.find(item => item.id === 'herbert-spencer').year, 2019);
 
   // The owner cleared Collingwood School to be named and did not clear the
   // rental client for the two new buildings, so those pages describe the owner
@@ -515,10 +522,14 @@ test('the projects read from the folders publish the facts and none of the priva
   assert.equal(byId('maple-creek').client, 'School District No. 43 (Coquitlam)');
   assert.equal(byId('stoney-creek').client, 'School District No. 41 (Burnaby)');
   // Both carried no year until Allied gave 2023, asked twice and confirmed.
-  // The folder year never was evidence — 1501 Haro proved that — so these
-  // are owner-stated, like the insurance limit and the COR flag.
-  assert.equal(byId('maple-creek').year, 2023);
-  assert.equal(byId('stoney-creek').year, 2023);
+  // Both were corrected on 7 December 2026, because the tender numbers make
+  // 2023 impossible: Maple Creek was tendered as ITT No. 24-30N with its
+  // construction meeting minutes running November 2024 to February 2025, and
+  // Stoney Creek as RFT No. 240625 with its as-built drawings signed
+  // 20 November 2024. An owner-stated year is still evidence, but not against
+  // a tender number — and Attachment B states 2025 and 2024 to a school board.
+  assert.equal(byId('maple-creek').year, 2025);
+  assert.equal(byId('stoney-creek').year, 2024);
 
   // Stoney Creek is the first SD41 page, so Burnaby stops resting on a folder.
   const districts = [
@@ -557,18 +568,16 @@ test('Kumsheen and Belgravia publish their evidenced facts and nothing else', ()
   const kumsheen = byId('kumsheen');
   assert.equal(kumsheen.client, 'School District No. 74 (Gold Trail)');
   assert.equal(kumsheen.location, 'Lytton, BC');
-  // 2026, stated by Allied on 30 November 2026 along with Glenayre, Nestor,
-  // Myrtle Philip and 1501 Haro.
-  //
-  // Worth knowing if this is ever questioned: Kumsheen is the one of those
-  // five that its own paperwork does not support. Its project checklist is
-  // dated 14 September 2023, its punch lists later that month, and the
-  // folder sits under completed-2024. The other four are consistent with
-  // 2026 — Glenayre's DDC submittal is September 2026, Myrtle Philip's
-  // tender award June 2026, 1501 Haro's work agreement April 2026. The
-  // figure published is Allied's, because they were there and the folder is
-  // only paperwork, but the discrepancy is recorded rather than buried.
-  assert.equal(kumsheen.year, 2026);
+  // 2024. Allied stated 2026 on 30 November 2026, and that is the one of
+  // those five statements its own paperwork never supported: the project
+  // checklist is dated 14 September 2023, the punch lists later that month,
+  // the site meetings run from 28 June 2023 and the folder sits under
+  // completed-2024. On 7 December 2026 the Attachment B questionnaire put
+  // 2024 in front of a school board, with School District No. 74 named as a
+  // reference who can be rung to confirm it, so 2026 could not stay on a
+  // public page. A completion year in the future is also the single easiest
+  // thing on this site for an evaluator to catch.
+  assert.equal(kumsheen.year, 2024);
   const kumsheenText = JSON.stringify(kumsheen);
   assert.ok(/Samsung DVM S/.test(kumsheenText), 'the equipment is named, as it is elsewhere');
   assert.ok(/trench/.test(kumsheenText), 'the electrical scope is the point of the page');
@@ -1036,10 +1045,24 @@ test('the 2026 document currency and the two named contacts are published', () =
   const maintenance = readFileSync('dist/services/maintenance/index.html', 'utf8');
   assert.ok(maintenance.includes('Nick Fedele'));
   assert.ok(maintenance.includes('NickF@allied-plumbing.ca'));
-  // No job title was given for Nick, so none is invented.
+  // Allied gave the title on 7 December 2026, so the page states it instead of
+  // leaving a bare name. It must be the one title: Account Manager runs client
+  // accounts and writes the maintenance programmes, Accounts Manager would say
+  // he runs the books, and the books are Arshia Khoshkoo's. The team page and
+  // config.ts are held to the same string so the pair cannot drift.
+  const team = JSON.parse(readFileSync('src/data/team.json', 'utf8'));
+  const nick = team.find(member => member.name === 'Nick Fedele');
+  assert.equal(nick.role, 'Account Manager');
+  // React's SSR output splits adjacent text nodes with comment markers, so the
+  // name and the title are only adjacent once the markup is stripped.
+  const maintenanceText = maintenance.replace(/<!--.*?-->/g, '').replace(/<[^>]+>/g, '');
   assert.ok(
-    !/Nick Fedele,\s*[A-Z]/.test(maintenance.replace(/<[^>]+>/g, '')),
-    'no title is invented for a contact who was given without one',
+    maintenanceText.includes(`Nick Fedele, ${nick.role}`),
+    'the maintenance page states the title the team page gives',
+  );
+  assert.ok(
+    !/Accounts Manager/.test(JSON.stringify(team)),
+    'Accounts Manager is the accounting title and it belongs to nobody here',
   );
 });
 
@@ -1114,4 +1137,88 @@ test('every article carries something concrete', () => {
     assert.ok(CONCRETE.test(text), `${post.slug} has no figure, make or named building in it`);
     assert.ok(text.split(/\s+/).length >= 500, `${post.slug} is back under 500 words`);
   }
+});
+
+/** The eight completion years corrected on 7 December 2026, and the COR flag
+ *  withdrawn the same day.
+ *
+ *  All nine came out of building the Attachment B prequalification
+ *  questionnaire against Allied's own project folders. A completion year on
+ *  this site is not decoration: it renders as "Completed <year>" on the
+ *  project page and goes into that page's schema.org `startDate`, and the same
+ *  projects are named as references in submissions a school district can ring
+ *  to check. A public page and a signed submission disagreeing about a date is
+ *  the cheapest kind of credibility to lose.
+ *
+ *  Three of these years (Kumsheen, Maple Creek, Stoney Creek) replace figures
+ *  Allied stated on 30 November 2026. An owner's recollection is evidence, but
+ *  it loses to a tender number and a dated as-built, and it loses to what the
+ *  questionnaire now states under the company's own signature.
+ *
+ *  So each year below carries the document behind it. If one of them is ever
+ *  changed, change the questionnaire too, or the two will drift apart again. */
+test('the completion years and the COR flag match Allied’s own documents', () => {
+  const byId = id => projects.find(project => project.id === id);
+  const corrected = {
+    // tender ITT No. 24-30N; construction meetings November 2024 to February 2025
+    'maple-creek': 2025,
+    // tender RFT No. 240625; as-built drawings signed 20 November 2024
+    'stoney-creek': 2024,
+    // site meetings from 28 June 2023; folder filed under completed-2024
+    kumsheen: 2024,
+    // CCDC 2 titled "2020 HVAC UPGRADE (PHASE TWO)"; grille install 29 September
+    // 2020, which is the CCDC 11's completion date of 30 September 2020. Allied's
+    // January 2025 submission to School District No. 42 says 2022; that is the
+    // error, and this is the page that no longer repeats it.
+    ridgeview: 2020,
+    // commissioning reports 29 May 2019; tendered June 2018
+    garibaldi: 2019,
+    // IFT specification 29 April 2019; boiler plant completed 13 September 2019
+    'herbert-spencer': 2019,
+    // boiler permit July 2018, boilers 1-4 commissioned December 2018, the fifth
+    // boiler commissioned January 2019
+    'howe-sound': 2019,
+    // CCDC 2 term 12 September 2025 to 27 February 2026; total completion
+    // 13 March 2026
+    'capilano-birch': 2026,
+  };
+  for (const [id, year] of Object.entries(corrected)) {
+    const project = byId(id);
+    assert.ok(project, `${id} has left projects.json`);
+    assert.equal(project.year, year, `${id} must stay at its documented year`);
+  }
+
+  // No page may claim a completion year that has not happened yet.
+  const thisYear = new Date().getFullYear();
+  for (const project of projects) {
+    if (project.year === undefined) continue;
+    assert.ok(project.year <= thisYear,
+      `${project.id} claims to be completed in ${project.year}`);
+  }
+
+  // COR: true on Allied's instruction of 7 December 2026, after a day set
+  // false because WorkSafeBC's public register did not return Allied. The
+  // reasoning, and the four things the claim still needs behind it, are in
+  // lib/evidence.ts. This assertion is here so the flag cannot drift without
+  // somebody reading that first.
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  assert.equal(figures.corCertified, true,
+    'COR is stated by Allied; read lib/evidence.ts before changing it');
+});
+
+/** The year-bound claims, which expire without anybody touching the repo.
+ *
+ *  `/rfp` tells a bidders list that the certificate of insurance, the surety
+ *  letter and the municipal business licences are current for a stated year.
+ *  On 1 January that sentence starts saying the opposite of what it means, and
+ *  nothing in a static build notices. This test is the thing that notices. */
+test('nothing on the site claims a year that has already passed', () => {
+  const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
+  const thisYear = new Date().getFullYear();
+  assert.ok(
+    figures.documentsCurrentFor >= thisYear,
+    `documentsCurrentFor is ${figures.documentsCurrentFor} and it is ${thisYear}: ` +
+    'renew the figure against the new certificates, or drop the claim. ' +
+    'Do not raise the year just to make this pass — see lib/evidence.ts.',
+  );
 });

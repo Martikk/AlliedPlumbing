@@ -15,12 +15,21 @@ export const ESTIMATING = {
   email: 'l.dillon@allied-plumbing.ca',
 } as const;
 
-/** The named maintenance contact, given by Allied on 30 November 2026.
- *  No job title is published with it, because none was given and inventing
- *  one would be the only false thing on the page. Liam carries a title
- *  because a commissioning report in the project folder states it. */
+/** The named maintenance contact, given by Allied on 30 November 2026. The
+ *  title went unpublished until 7 December 2026, because none had been given
+ *  and inventing one would have been the only false thing on the page; Allied
+ *  gave it that day. It is Account Manager, not Accounts Manager — the
+ *  accounting function is Arshia Khoshkoo's, and the two titles are one letter
+ *  and a whole different job apart. Account Manager here means sales: Nick
+ *  brings in the work and prices the programme, and the scope behind the price
+ *  is the division manager's, which is why the maintenance page now says the
+ *  programme is priced and set up by Nick rather than written by Nick.
+ *  `data/team.json` carries the same title and a test holds the two together.
+ *  Liam carries a title because a commissioning report in the project folder
+ *  states it. */
 export const MAINTENANCE = {
   name: 'Nick Fedele',
+  role: 'Account Manager',
   email: 'NickF@allied-plumbing.ca',
 } as const;
 

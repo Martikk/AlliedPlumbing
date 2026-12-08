@@ -141,12 +141,33 @@ function countTickets(match: (ticket: Ticket) => boolean): number {
     .reduce((total, ticket) => total + ticket.count, 0);
 }
 
-/** Whether Allied holds a Certificate of Recognition. Stated by Allied on
- *  30 November 2026. COR is scored in public tenders and verified through a
- *  certifying partner, so it is the one claim here that is kept behind a
- *  flag rather than written into a page: turn it off and every mention goes
- *  with it. The certifying partner and the year are not on file, so neither
- *  is published. */
+/** Whether Allied holds a Certificate of Recognition. **True on Allied's own
+ *  instruction, restated 7 December 2026**, after being set false earlier the
+ *  same day.
+ *
+ *  The reason it was set false is still on the table and is recorded here
+ *  rather than dropped: a search of WorkSafeBC's public register of certified
+ *  employers did not return Allied. That register is what an evaluator checks,
+ *  and COR is scored in public tenders, so this is the one claim on the site
+ *  that a reader can disprove in a minute if it is wrong.
+ *
+ *  There is a plausible reason the register and the owner can both be right.
+ *  Allied trades as two companies — Allied Plumbing Heating & Air Conditioning
+ *  Ltd. holds the boiler and refrigeration licences, Allied Plumbing and
+ *  Heating Ltd. holds the gas contractor licence — and a certificate held
+ *  under the other name, or through a certifying partner that registers it
+ *  under its own, would not come back on a search for the first. Nobody has
+ *  checked which.
+ *
+ *  So what this still needs, and what a submission will be asked for anyway:
+ *  the certifying partner, the certificate number, the audit year, and the
+ *  legal name the certificate is issued to. Put them in
+ *  `company-figures.json` beside the flag when they are to hand.
+ *
+ *  The flag governs the whole claim: `pages/About.tsx` renders a paragraph and
+ *  `pages/RFP.tsx` opens its Safety row with it, and both go silent when it is
+ *  false. That is the point of keeping it behind a flag — one edit withdraws
+ *  it everywhere. */
 export function corCertified(): boolean {
   return figures.corCertified;
 }
@@ -159,7 +180,16 @@ export function corCertified(): boolean {
  *  were not supplied. The site says what that means: these are sent with a
  *  submission or on request, and the year is the year Allied says they run
  *  to. A reader who needs them asks for them, which is how prequalification
- *  works anyway. */
+ *  works anyway.
+ *
+ *  This is the one figure on the site that goes from true to false by itself,
+ *  on a date nobody is watching: "current for 2026" read in January 2027 says
+ *  the documents have lapsed. So `tests/content.test.mjs` fails the build once
+ *  this year falls behind the calendar. When that happens the fix is to renew
+ *  the figure against the new certificates — not to raise it because the year
+ *  turned over. If the renewals are not to hand, drop the claim instead: the
+ *  three lines it governs on `/rfp` already say the documents are sent with a
+ *  submission or on request, which is the part that does not expire. */
 export function documentsCurrentFor(): number {
   return figures.documentsCurrentFor;
 }

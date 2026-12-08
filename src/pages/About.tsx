@@ -21,7 +21,10 @@ import { licensedSummary } from '../lib/credentials';
  *  register through `lib/credentials.ts`, and drops a licence whose term has
  *  ended. The Red Seal count and the Certificate of Recognition arrived on
  *  30 November 2026 and are stated here through `lib/evidence.ts`, so both
- *  can be withdrawn in one place. WorkSafeBC registration and a founding
+ *  can be withdrawn in one place. The COR paragraph was pulled and restored
+ *  on 7 December 2026 — pulled because WorkSafeBC's register did not return
+ *  Allied, restored on Allied's instruction. `lib/evidence.ts` carries what
+ *  that claim still needs behind it. WorkSafeBC registration and a founding
  *  year are still not claimed, and the meta description used to claim
  *  "since the late 1990s" with nothing behind it.
  *

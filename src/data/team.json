@@ -11,7 +11,7 @@
   },
   {
     "name": "Barry Wajzer",
-    "role": "Co-owner",
+    "role": "Co-owner and Principal",
     "bio": "Co-owner, working in plumbing and gas fitting on Allied projects and service work.",
     "credentials": [
       "Red Seal Plumber",
@@ -54,19 +54,52 @@
     "image": null
   },
   {
+    "name": "Hugh Petticrew",
+    "role": "Site Foreperson, HVAC",
+    "bio": "Leads HVAC and refrigeration work on site, from equipment setting and refrigerant piping through to commissioning — and holds the gas tickets to permit and fire the plant without calling anyone in.",
+    "credentials": [
+      "Red Seal Refrigeration and Air Conditioning Mechanic",
+      "Gasfitter Class A",
+      "Gasfitter Class B"
+    ],
+    "focus": "HVAC and refrigeration installation, permitting and commissioning.",
+    "image": null
+  },
+  {
+    "name": "George Tsigov",
+    "role": "Project Foreman",
+    "bio": "Runs site supervision on plant replacements: daily crew supervision, trade coordination, shutdowns and tie-ins, pressure testing and start-up.",
+    "credentials": [
+      "Red Seal Plumber",
+      "Gasfitter Class B"
+    ],
+    "focus": "Site supervision, shutdowns, tie-ins and start-up.",
+    "image": null
+  },
+  {
     "name": "Alex Martishyn",
     "role": "Project Manager",
     "bio": "Manages project schedules, procurement, submittals and closeout documentation for HVAC/R and plumbing work, coordinating field teams, contractors and project stakeholders.",
-    "credentials": [],
+    "credentials": [
+      "Red Seal Plumber"
+    ],
     "focus": "Project schedules, procurement, technical submissions and closeout coordination.",
     "image": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760073539/Allied/09738F7C-ACFD-44A8-A508-56BC9B644BF2_y4vmko.jpg"
   },
   {
-    "name": "Nick Fedele",
-    "role": "Accounts Manager",
-    "bio": "Supports accounts and client enquiries.",
+    "name": "Arshia Khoshkoo",
+    "role": "HVAC & Plumbing Accounting Manager",
+    "bio": "Runs accounting and project administration for the plumbing and HVAC divisions, so progress claims, lien holdbacks and close-out paperwork are handled in house rather than by an outside bookkeeper.",
     "credentials": [],
-    "focus": "Accounts and client support.",
+    "focus": "Accounting, progress claims and project administration.",
+    "image": null
+  },
+  {
+    "name": "Nick Fedele",
+    "role": "Account Manager",
+    "bio": "Brings in new work and looks after client accounts. The first call on a maintenance programme or a quote comes here, and the scope behind the price is put together with the division manager for the trade.",
+    "credentials": [],
+    "focus": "New business, client accounts and maintenance programme quotes.",
     "image": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760038738/Allied/IMG_1095_ptva4x.jpg"
   }
 ]

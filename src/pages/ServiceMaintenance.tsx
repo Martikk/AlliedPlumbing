@@ -193,7 +193,8 @@ export default function ServiceMaintenance() {
           </p>
           <h3 className="pt-2 text-xl font-bold">Who to ask</h3>
           <p className="text-slate-700 leading-relaxed">
-            Maintenance programmes are written by {MAINTENANCE.name} —{' '}
+            Maintenance programmes are priced and set up by {MAINTENANCE.name},{' '}
+            {MAINTENANCE.role} —{' '}
             <a
               href={`mailto:${MAINTENANCE.email}`}
               className="font-semibold text-[var(--brand-ink)] underline underline-offset-4"
@@ -202,7 +203,10 @@ export default function ServiceMaintenance() {
             </a>
             . Send the equipment list if you have one and the building&rsquo;s age if you do
             not, and the first conversation is about what is in the building rather than
-            about us.
+            about us. The scope behind the price comes from the division manager for the
+            trade &mdash; Kyle Ellis for plumbing, heating and boiler plant, Liam Dillon for
+            HVAC and refrigeration &mdash; because the person who replaces a plant is the
+            person who knows what it needs looking at.
           </p>
           <h3 className="pt-2 text-xl font-bold">The records belong to the building</h3>
           <p className="text-slate-700 leading-relaxed">
