@@ -3,6 +3,14 @@ import { LABEL } from '../config';
 import JsonLd from "../components/JsonLd";
 import TrustStrip from "../components/TrustStrip";
 import { serviceSchema, breadcrumbSchema } from "../lib/schema";
+import { AR_MAX_WIDTH, cld, srcSet } from '../lib/images';
+
+/** The service hero, cropped to the orientation it is actually shown in:
+ *  1:1 for the portrait mobile box (412x437, so a square crops a sliver of
+ *  width and nothing of height) and 16:9 for the wide desktop one. Both beat
+ *  the 3:2 source dropped into either. */
+const HERO_TALL = { ar: '1:1' } as const;
+const HERO_WIDE = { ar: '16:9' } as const;
 
 type Highlight = { label: string; value: string };
 type Props = {
@@ -57,11 +65,32 @@ export default function ServiceTemplate({
 
       {/* ==== HERO ==== */}
       <section className="page-photo-hero relative overflow-hidden">
-        <img
-          src={heroImg}
-          alt=""
-          className="absolute inset-0 h-[44vh] md:h-[58vh] w-full object-cover"
-        />
+        {/* The one hero on the site whose box changes orientation: `h-[44vh]`
+            is 412x437 on the emulated phone — taller than it is wide — while
+            `md:h-[58vh]` across a desktop window is nearly 3:1. The sources
+            are landscape 1536x1024 or square 1024x1024, so `c_limit` cropped
+            most of their width away on mobile, and a width-based `sizes`
+            cannot fix that: the
+            mobile box is limited by HEIGHT, so asking for a 768px-wide 3:2
+            image would arrive 512px tall for a slot needing 765 and look
+            soft. Two crops behind one `<picture>` is what that asks for. The
+            `> picture > img` arm of the height rule in index.css is here for
+            the same reason. */}
+        <picture>
+          <source
+            media="(min-width: 768px)"
+            srcSet={srcSet(heroImg, AR_MAX_WIDTH, HERO_WIDE)}
+            sizes="100vw"
+          />
+          <img
+            src={cld(heroImg, 768, HERO_TALL)}
+            srcSet={srcSet(heroImg, AR_MAX_WIDTH, HERO_TALL)}
+            sizes="100vw"
+            alt=""
+            fetchPriority="high"
+            className="absolute inset-0 h-[44vh] md:h-[58vh] w-full object-cover"
+          />
+        </picture>
         <div className="hero-scrim absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
         <div className="relative page-shell pt-28 md:pt-36 pb-10">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/15 text-white px-3 py-1 text-xs ring-1 ring-white/25 backdrop-blur">

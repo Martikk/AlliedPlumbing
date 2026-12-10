@@ -1,4 +1,15 @@
-import { responsiveImage, imageCandidates } from '../lib/images';
+import { AR_MAX_WIDTH, cld, srcSet } from '../lib/images';
+
+/** The showcase slot is `h-64 md:h-72 lg:h-60 w-full` under `object-cover` —
+ *  380x256 on the viewport Lighthouse emulates, which is 3:2 to within one per
+ *  cent, and 3:2 is also the native ratio of most of these photographs. It was
+ *  `c_limit`, so the two 1024x1024 squares among them arrived whole and CSS
+ *  cropped a third of every byte away. `w_768` was being asked of `cld()`
+ *  directly, off the width ladder; 768 is a rung now.
+ *
+ *  `sizes` said a flat `560px` from 1024px up, for a slot that is half the
+ *  shell less a 40px gap — 468px at 1024 and 676px at 1536. */
+const SHOWCASE = { ar: '3:2' } as const;
 import { Link } from '../lib/navigation';
 import { SERVICE_LINKS, type ServiceKey } from '../lib/site-links';
 
@@ -105,7 +116,7 @@ export default function ServicesShowcase() {
                 }`}
               >
                 <img
-                  src={responsiveImage(it.img, 768)} srcSet={imageCandidates(it.img)} sizes="(min-width: 1024px) 560px, 100vw" width={1200} height={800}
+                  src={cld(it.img, 768, SHOWCASE)} srcSet={srcSet(it.img, AR_MAX_WIDTH, SHOWCASE)} sizes="(min-width: 1536px) 676px, (min-width: 1280px) 596px, (min-width: 1024px) calc((100vw - 88px) / 2), (min-width: 768px) calc(100vw - 48px), calc(100vw - 32px)" width={1200} height={800}
                   alt=""
                   className="h-64 md:h-72 lg:h-60 w-full object-cover transition duration-500 group-hover:scale-[1.03] group-hover:brightness-105"
                   loading="lazy"

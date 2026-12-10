@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import EnquiryForm from '../components/EnquiryForm';
 import { LABEL, PHONE, PHONE_HREF } from '../config';
-import { cld } from '../lib/images';
+import { AR_MAX_WIDTH, cld, srcSet } from '../lib/images';
 
 /** The four brand logos on this page.
  *
@@ -23,6 +23,13 @@ const LOGOS = {
   daikin: { src: 'https://res.cloudinary.com/dzytbkc5l/image/upload/v1760075323/Allied/download_y9tiqd.png', width: 360, height: 99, alt: 'Daikin' },
   ibc: { src: 'https://res.cloudinary.com/dzytbkc5l/image/upload/v1760074743/Allied/IBC-Logo-for-Gallery_hsklz0.webp', width: 360, height: 246, alt: 'IBC' },
 } as const;
+
+/** The hero: `h-64 md:h-80 w-full` under `object-cover` is 412x300 on the
+ *  viewport Lighthouse emulates, and 4:3 is the nearest ratio the ladder
+ *  offers — within three per cent, against the 1:1 the source actually is. */
+const HERO =
+  'https://res.cloudinary.com/dzytbkc5l/image/upload/v1760068155/Allied/10_kubptf.png';
+const HERO_CROP = { ar: '4:3' } as const;
 
 function BrandLogo({ logo, className }: { logo: (typeof LOGOS)[keyof typeof LOGOS]; className: string }) {
   return (
@@ -54,11 +61,19 @@ export default function GetQuote() {
       {/* Hero */}
       <section className="page-photo-hero relative overflow-hidden">
         <div className="absolute inset-0">
+          {/* This page's LCP element, and it was the single worst image on the
+              baseline URLs: a 1024x1024 square delivered whole by `c_limit`
+              into a 412x300 box, 65 KB of the 102 KB cropped off by CSS. There
+              is no preload tag to keep in step for /quote/ — `lib/lcp-preload`
+              covers only the three data-driven heroes — so `fetchpriority`
+              here is the whole of its head start. */}
           <img
-            src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png"
+            src={cld(HERO, 768, HERO_CROP)}
+            srcSet={srcSet(HERO, AR_MAX_WIDTH, HERO_CROP)}
+            sizes="100vw"
             alt=""
             width={1200}
-            height={675}
+            height={900}
             fetchPriority="high"
             className="h-64 md:h-80 w-full object-cover"
           />

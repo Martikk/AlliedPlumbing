@@ -24,7 +24,7 @@ export default function ServiceResidential() {
       title="Residential Plumbing"
       subtitle="02 / Plumbing"
       description="Repairs, fixture replacements, repipes, and tankless installations — all delivered with craftsmanship, precision, and respect for your home."
-      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068156/Allied/14_urnogx.png"
+      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/v1760068156/Allied/14_urnogx.png"
       highlights={[]}
       bullets={[
         "Repairs & rough-ins — done right the first time",

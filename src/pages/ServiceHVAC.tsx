@@ -44,7 +44,7 @@ export default function ServiceHVAC() {
       title="Commercial HVAC for schools and commercial buildings"
       subtitle="04 / Air Systems"
       description="RTU, MUA, AHU, unit ventilators, heat pumps and VRF across Metro Vancouver — designed, installed and serviced around the people still using the building, with DDC integration to Delta, Reliable and Trane."
-      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760065876/Allied/3_gk4dl8.png"
+      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/v1760065876/Allied/3_gk4dl8.png"
       highlights={[]}
       bullets={[
         'RTU / MUA / AHU installs & retrofits',

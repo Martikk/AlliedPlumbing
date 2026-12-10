@@ -1,4 +1,4 @@
-import { responsiveImage, imageCandidates } from '../lib/images';
+import { AR_MAX_WIDTH, cld, srcSet } from '../lib/images';
 import { Link } from "../lib/navigation";
 
 type Props = {
@@ -19,6 +19,9 @@ type Props = {
  *  The old cards hid their only link behind `sr-only focus:not-sr-only`, so
  *  all four scaled on hover and none of them could be clicked — and the page
  *  carried four invisible duplicate links to `/projects`. */
+/** The cards are a 16:9 slot (`aspect-[16/9]`), so the crop is too. */
+const CARD = { ar: '16:9' } as const;
+
 export default function FeatureRibbon({ className = "" }: Props) {
   const items = [
     {
@@ -74,9 +77,19 @@ export default function FeatureRibbon({ className = "" }: Props) {
             <div className="aspect-[16/9] overflow-hidden">
               {/* The default ladder starts at 480 and jumps to 960, so a 280px
                   slot at DPR 2 asked for 960w: 283 KB across the four cards
-                  for 230x129 boxes. A 640 rung lands on what the slot needs. */}
+                  for 230x129 boxes. A 640 rung lands on what the slot needs.
+
+                  The slot is 16:9 and two of these four sources are 1024x1024
+                  squares, which `c_limit` delivered whole for CSS to crop:
+                  70 KB wasted on one card alone. `ar` crops them to the slot
+                  at Cloudinary instead. `sizes` also said `100vw` where the
+                  card is actually the shell width less its 16px gutters, and
+                  on a 412px viewport that rounding was enough to climb a
+                  rung. Its `45vw` arm was wrong in the other direction: the
+                  grid goes to four columns at `md`, so from 768px the slot is
+                  a quarter of the shell, not nearly half of the window. */}
               <img
-                src={responsiveImage(it.src, 640)} srcSet={imageCandidates(it.src, [320, 480, 640, 960])} sizes="(min-width: 1024px) 280px, (min-width: 768px) 45vw, 100vw" width={1200} height={675}
+                src={cld(it.src, 640, CARD)} srcSet={srcSet(it.src, AR_MAX_WIDTH, CARD)} sizes="(min-width: 1536px) 336px, (min-width: 1280px) 296px, (min-width: 768px) calc((100vw - 96px) / 4), calc(100vw - 32px)" width={1200} height={675}
                 alt=""
                 className="
                   h-full w-full object-cover

@@ -228,6 +228,63 @@ test('the projects index matches projects.json', async () => {
   }
 });
 
+/** Audit B-08 — a cropped image may never ask for more than its source has.
+ *
+ *  `c_fill` upscales silently: `ar_16:9,w_1920` off a 1536x1024 source returns
+ *  a real 1920x1080 at 238 KB, a third of it invented. The sources here are
+ *  AI-generated at 1024x1024 or 1536x1024 and two project covers are 960x1280
+ *  photographs, so `lib/images` stops every cropped ladder at AR_MAX_WIDTH.
+ *  This is the check that it stayed stopped, over what was actually built. */
+test('no cropped image is served wider than its source can fill', () => {
+  const pages = [
+    'dist/index.html',
+    'dist/quote/index.html',
+    'dist/services/hvac/index.html',
+    'dist/projects/ridgeview/index.html',
+  ];
+  const AR_MAX_WIDTH = 960;
+  let seen = 0;
+  for (const page of pages) {
+    const html = readFileSync(page, 'utf8');
+    for (const [, width] of html.matchAll(/c_fill,g_auto,ar_[\d:]+,w_(\d+)/g)) {
+      seen += 1;
+      assert.ok(
+        Number(width) <= AR_MAX_WIDTH,
+        `${page} asks Cloudinary to fill a crop at w_${width}, above AR_MAX_WIDTH ` +
+          `(${AR_MAX_WIDTH}) — that upscales. Raise it only when the photography does.`,
+      );
+    }
+  }
+  assert.ok(seen > 0, 'no cropped images found at all — has the markup changed?');
+});
+
+/** Audit B-02/B-08 — the project cover's preload must be the image rendered.
+ *
+ *  A preload whose candidate set differs from the <img> by one character is
+ *  worse than no preload: the browser downloads the preloaded image, then
+ *  downloads a different one to display. Both come out of
+ *  `lib/images.projectCover` so they cannot drift, and this is the check on
+ *  that — over the prerendered HTML, which is where it would show. */
+test('the project cover preload is the image the page renders', () => {
+  for (const id of ['ridgeview', 'garibaldi']) {
+    const html = readFileSync(`dist/projects/${id}/index.html`, 'utf8');
+    const preloaded = html.match(/imagesrcset="([^"]+)"/);
+    const img = html.match(/<img[^>]*clip-tilt[^>]*>/);
+    assert.ok(preloaded, `/projects/${id}/ has no image preload`);
+    assert.ok(img, `/projects/${id}/ renders no cover`);
+    const rendered = img[0].match(/\ssrcSet="([^"]+)"/i);
+    assert.ok(rendered, `/projects/${id}/ renders a cover with no srcSet`);
+    assert.equal(
+      preloaded[1],
+      rendered[1],
+      `/projects/${id}/ preloads a different candidate set than it renders`,
+    );
+    const preSizes = html.match(/imagesizes="([^"]+)"/);
+    const imgSizes = img[0].match(/\ssizes="([^"]+)"/);
+    assert.equal(preSizes && preSizes[1], imgSizes && imgSizes[1], 'preload sizes differ');
+  }
+});
+
 /** One organisation, one name.
  *
  *  `/clients` groups by the raw `client` string, so "School District No. 43"

@@ -38,7 +38,7 @@ export default function ServiceBoiler() {
       title="Commercial Boiler Plant Replacement"
       subtitle="05 / Heating Systems"
       description="Condensing boiler plants for schools, strata and commercial buildings — replaced while the building stays occupied, integrated with the controls the site already runs, and proved before we leave."
-      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760068155/Allied/10_kubptf.png"
+      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/v1760068155/Allied/10_kubptf.png"
       highlights={[]}
       bullets={[
         'Condensing plants from single-boiler hot water duty to multi-boiler central plants',

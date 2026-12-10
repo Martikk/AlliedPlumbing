@@ -149,7 +149,7 @@ body { margin: 0; }
 @media (min-width:768px) { .project-metrics.trust-strip { grid-template-columns: repeat(3,minmax(0,1fr)); } }
 
 /* Photo-page navigation floats over the hero, without a separate pale band. */
-.page-photo-hero > img, .page-photo-hero > div:first-child > img { height:100%; }
+.page-photo-hero > img, .page-photo-hero > picture > img, .page-photo-hero > div:first-child > img { height:100%; }
 .page-photo-hero { min-height:360px; }
 .page-photo-hero > .relative { min-height:360px; padding-top:140px; }
 @media (max-width:767px) {

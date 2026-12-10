@@ -1,5 +1,6 @@
 import { Link, useParams } from '../lib/navigation';
 import { projects, relatedProjects } from '../lib/projects';
+import { projectCover } from '../lib/images';
 import posts from '../data/posts-index.json';
 import NotFound from './NotFound';
 import servicesSEO from '../data/seo.json';
@@ -47,7 +48,14 @@ export default function ProjectDetail() {
     <nav aria-label="Breadcrumb"><Link to="/projects" className="text-sm font-semibold text-[var(--brand-ink)] underline underline-offset-4">All projects</Link></nav>
     <div className="mt-6 grid lg:grid-cols-[1fr_.9fr] gap-9 items-center">
       <div><span className="section-kicker">{project.category}</span><h1 className="mt-4 text-4xl md:text-5xl font-extrabold leading-tight">{project.title}</h1><p className="mt-5 text-lg text-slate-700 leading-relaxed">{project.summary}</p><dl className="mt-7 flex flex-wrap gap-x-8 gap-y-4"><div><dt className="text-sm text-slate-600">Client</dt><dd className="mt-1 font-semibold">{project.client}</dd></div><div><dt className="text-sm text-slate-600">Location</dt><dd className="mt-1 font-semibold">{project.location}</dd></div>{project.status && <div><dt className="text-sm text-slate-600">Status</dt><dd className="mt-1 font-semibold">{project.status}</dd></div>}{project.year && <div><dt className="text-sm text-slate-600">Completed</dt><dd className="mt-1 font-semibold">{project.year}</dd></div>}{project.projectManager && <div><dt className="text-sm text-slate-600">Project manager</dt><dd className="mt-1 font-semibold">{project.projectManager}</dd></div>}{project.contractType && <div><dt className="text-sm text-slate-600">Role</dt><dd className="mt-1 font-semibold">{project.contractType}</dd></div>}{project.crew && <div><dt className="text-sm text-slate-600">Crew on site</dt><dd className="mt-1 font-semibold">{project.crew}</dd></div>}</dl></div>
-      <figure><img src={project.cover} alt="" width={1000} height={800} fetchPriority="high" className="clip-tilt rounded-2xl w-full h-72 md:h-96 object-cover" /><figcaption className="mt-3 px-3 text-xs text-slate-600">{project.imageCaption}</figcaption></figure>
+      {/* The cover is this page's LCP element, and `lib/images.projectCover`
+          is the one place its candidate set is built — `lib/lcp-preload` emits
+          the preload from the same function, so the two cannot drift. It used
+          to render `project.cover` raw, which carries `c_limit,w_1200` from
+          projects.json: 1200x800 of a 1536x1024 photograph for a 380x288 box.
+          width/height said 1000x800 (5:4), which was neither the box nor the
+          source. */}
+      <figure><img {...projectCover(project.cover)} alt="" width={1200} height={900} fetchPriority="high" className="clip-tilt rounded-2xl w-full h-72 md:h-96 object-cover" /><figcaption className="mt-3 px-3 text-xs text-slate-600">{project.imageCaption}</figcaption></figure>
     </div>
     <div className="mt-12 grid lg:grid-cols-[1fr_300px] gap-10">
       <div className="article-copy"><section><h2 className="!mt-0">{project.heading}</h2><Prose text={project.overview} /></section><section><h2>Scope of work</h2><ul className="mt-5 space-y-3 list-disc pl-5 text-slate-700 leading-relaxed">{project.scope.map(item=><li key={item}>{item}</li>)}</ul></section><section><h2>Allied’s role and coordination</h2><Prose text={project.approach} />{project.delivery && <p>{project.delivery}</p>}{project.engineer && <p className="!mt-4 text-sm text-slate-600">Mechanical design and specification by {project.engineer}.</p>}</section>{(project.challenges?.length ?? 0)>0 && <section><h2>Challenges and solutions</h2><dl className="mt-5 space-y-5">{project.challenges!.map(item=><div key={item.title}><dt className="font-bold text-slate-900">{item.title}</dt><dd className="mt-2 text-slate-700 leading-relaxed">{item.text}</dd></div>)}</dl></section>}<section><h2>{project.status ? 'Project status' : 'Completed work'}</h2>{/* Five projects carry a quantified one-liner that no page has ever shown. */}{project.outcomeLine && <p className="!mt-0 font-semibold text-slate-900">{project.outcomeLine}</p>}<Prose text={project.outcome} /></section>{related.length>0 && <section><h2>Related articles</h2><ul className="mt-5 space-y-3 list-disc pl-5 text-slate-700">{related.map(item=><li key={item.slug}><Link to={`/blog/${item.slug}`} className="font-semibold text-[var(--brand-ink)] underline underline-offset-4">{item.title}</Link></li>)}</ul></section>}</div>

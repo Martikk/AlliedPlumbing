@@ -675,28 +675,86 @@ per project behind a dynamic import is the fix; it has to be done with the
 prerender step in view, since `entry-server` renders these routes
 synchronously. **Open.**
 
-### `unsized-images` and `uses-responsive-images` — one fixed, one open
+### `unsized-images` and `uses-responsive-images` — both closed, one caveat
 
-Both are `warn`, so neither fails the build, and both affect CLS or image
-weight.
+Both were `warn`, so neither failed the build; both affected CLS or image weight.
 
 `unsized-images` was the four brand logos on `/quote/`: hand-written Cloudinary
 URLs at `w_1200`, no `width` or `height`, rendered into a 24 px row and a 40 px
-9.3 KB of image bytes for 96 px of logo, and four boxes the browser could not
-reserve space for until those bytes arrived — on the page a visitor is trying to
-type into. They now go through `cld()` at the ladder's 320 px rung and carry the
-intrinsic dimensions `LogoMarquee` already held. The audit scores 1 on all four
-baseline URLs. **Fixed.**
+slot. 9.3 KB of image bytes for 96 px of logo, and four boxes the browser could
+not reserve space for until those bytes arrived — on the page a visitor is
+trying to type into. They go through `cld()` at the ladder's 320 px rung now and
+carry the intrinsic dimensions `LogoMarquee` already held. **Fixed.**
 
-`uses-responsive-images` is the photographic heroes and the project covers:
-191 KB of waste on the home page, 89 KB on a project page, 65 KB on `/quote/`,
-34 KB on a service page. These are rendered at one hard-coded width because the
-LCP preload in `lib/lcp-preload` has to match the rendered candidate set
-character for character — otherwise the browser downloads one image and
-displays another. So it is a measured pass over the image templates and the
-preload together, not a one-line change, and it overlaps D-01: the sources are
-the same upscaled AI PNGs, and real photography changes what the right ladder
-is. **Open.**
+`uses-responsive-images` turned out to be the same defect in a different place,
+and not the one it looked like. The waste was not width — it was shape. B-03 has
+always said `c_fill,g_auto` with an explicit ratio for an art-directed crop and
+`c_limit` only when the source ratio should be kept, and every heavy image on
+the four baseline URLs was `c_limit` dropped into a box with a fixed ratio and
+`object-cover`. Two of the sources are 1024×1024 squares being served into 16:9
+card slots: the browser downloaded the square whole and CSS cropped 44 per cent
+of it off at the edges.
+
+So the crops are declared, the `sizes` attributes describe the slot each image
+actually lands in at every breakpoint instead of a flat guess, and the service
+hero — the one box on the site that is portrait on a phone (412×437) and nearly
+3:1 across a desktop window — gets two crops behind a `<picture>`.
+
+| Page | Image bytes | Waste | Audit |
+|---|---|---|---|
+| `/` | 490 KB → **365 KB** | 187 KB → **0** | 0 → **1** |
+| `/services/hvac/` | 78 KB → **52 KB** | 33 KB → **0** | 0 → **1** |
+| `/projects/ridgeview/` | 135 KB → **71 KB** | 87 KB → **17 KB** | 0.5 → 0.5 |
+| `/quote/` | 109 KB → **58 KB** | 71 KB → **0** | 0 → **1** |
+
+267 KB less image transfer across the four, and `unsized-images` is 1 everywhere
+and silent.
+
+**Why `/projects/ridgeview/` is left at 0.5.** The 17 KB that remains is one rung
+of the width ladder. The cover's slot is 380 px on a 412 px viewport at DPR 1.75,
+which wants 665 device pixels; the ladder offers 640 and 768, and 768 wins.
+Closing it means adding a rung chosen to land exactly on the one device
+Lighthouse emulates — tuning the ladder to the audit rather than to the people
+loading the page. Left deliberately.
+
+**The project cover and its preload are now one function.** The cover is the LCP
+element of a project page, `ProjectDetail` renders it and `lib/lcp-preload`
+preloads it from `<head>`, and a preload whose candidate set differs from the
+`<img>` by one character is worse than no preload — the browser fetches one
+image and then fetches another to display. They used to agree only because
+neither was sized. Both now call `lib/images.projectCover`, and
+`tests/content.test.mjs` compares the two in the prerendered HTML.
+
+### D-01 now has a measured ceiling
+
+Worth recording against D-01, because it is the first hard number attached to it.
+
+`c_fill` upscales without saying so: `ar_16:9,w_1920` off a 1536×1024 source
+returns a real 1920×1080 at 238 KB, a third of it invented — the exact fault
+`lib/images` was written to prevent. (`c_lfill` is not the way out: it declines
+to upscale by abandoning the ratio instead, so `ar_4:3,w_1280` off a 1024×1024
+source comes back 1024×960 and the rendered shape would change with whichever
+candidate the browser picked.)
+
+So a crop has to stop at what its source can give, and **every crop on this site
+is bound by a source of 1024 px or less** — the heroes and covers are
+AI-generated at 1024×1024 or 1536×1024, and two project covers are 960×1280
+phone photographs. Checked one by one:
+
+| Call site | Crop | Smallest source | Usable width |
+|---|---|---|---|
+| `FeatureRibbon` | 16:9 | 1024×1024 | 1024 |
+| `ServicesShowcase` | 3:2 | 1024×1024 | 1024 |
+| `ProjectDetail` cover | 4:3 | 960×1280 | 960 |
+| `/quote/` hero | 4:3 | 1024×1024 | 1024 |
+| `ServiceTemplate` hero | 1:1 / 16:9 | 1024×1024 | 1024 |
+
+`lib/images.AR_MAX_WIDTH` is therefore 960 for all of them, and
+`tests/content.test.mjs` fails the build if anything asks for more. The visible
+consequence: a desktop window wider than about 1000 px gets a hero or cover
+scaled up slightly by the browser. No transformation fixes that. Real
+photography at 2400×1350 raises the ceiling and this constant with it — which
+makes D-01 a sharpness item on desktop as well as the LCP item it already was.
 
 ---
 
