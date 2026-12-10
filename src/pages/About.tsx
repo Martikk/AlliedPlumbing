@@ -4,7 +4,7 @@ import Credentials from '../components/Credentials';
 import TrustStrip from '../components/TrustStrip';
 import TicketGrid from '../components/TicketGrid';
 import { associations, corCertified, redSealTickets, workSafeBCClearance, workSafeBCCoveredSince } from '../lib/evidence';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 import { LABEL, PHONE, PHONE_HREF, RESPONSE_PROMISE, SERVICE_AREA_SENTENCE, yearsInBusiness } from '../config';
 import { licensedSummary } from '../lib/credentials';
 

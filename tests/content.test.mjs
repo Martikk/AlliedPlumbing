@@ -171,6 +171,63 @@ test('the posts index matches posts.json', async () => {
   }
 });
 
+/** Audit B-08 — the same guard for the project corpus.
+ *
+ *  projects.json carries every case study in full, and 98 KB of its 139 KB is
+ *  prose that only `pages/ProjectDetail` renders. projects-index.json holds
+ *  the fourteen fields a card, a count or an image preload reads.
+ *
+ *  Edit projects.json, then run `npm run gen:projects`. */
+test('the projects index matches projects.json', async () => {
+  const { buildIndex, readProjects, serialise, INDEX_FIELDS } = await import(
+    '../src/scripts/generate-projects-index.mjs'
+  );
+  assert.equal(
+    serialise(buildIndex(readProjects())),
+    readFileSync('src/data/projects-index.json', 'utf8'),
+    'src/data/projects-index.json is stale — run `npm run gen:projects`',
+  );
+
+  // The index exists to keep the case-study bodies off the listing pages. If a
+  // body field ever appears here, it has stopped doing its job.
+  for (const heavy of ['overview', 'scope', 'approach', 'planning', 'outcome', 'challenges']) {
+    assert.ok(!INDEX_FIELDS.includes(heavy), `the index must not carry ${heavy}`);
+  }
+
+  // Only the page that renders a case study may import the full corpus, and it
+  // reaches it through lib/projects. Scanned across the whole tree rather than
+  // a list of today's importers: the home page picked the corpus up four times
+  // over, once through a module nobody would have thought to list.
+  const sources = [];
+  const walk = directory => {
+    for (const entry of readdirSync(directory, { withFileTypes: true })) {
+      const path = `${directory}/${entry.name}`;
+      if (entry.isDirectory()) walk(path);
+      else if (/\.tsx?$/.test(entry.name)) sources.push(path);
+    }
+  };
+  walk('src');
+  const allowed = new Set(['src/lib/projects.ts']);
+  for (const file of sources) {
+    if (allowed.has(file)) continue;
+    assert.ok(
+      !/from '[^']*data\/projects\.json'/.test(readFileSync(file, 'utf8')),
+      `${file} must import lib/projects-index, not the full corpus`,
+    );
+  }
+
+  // And lib/projects itself must stay out of anything a shared component
+  // imports, which is how the full corpus reached the home page through
+  // lib/lcp-preload.
+  for (const file of sources) {
+    if (file === 'src/pages/ProjectDetail.tsx' || allowed.has(file)) continue;
+    assert.ok(
+      !/from '[^']*lib\/projects'/.test(readFileSync(file, 'utf8')),
+      `${file} must import lib/projects-index, not lib/projects`,
+    );
+  }
+});
+
 /** One organisation, one name.
  *
  *  `/clients` groups by the raw `client` string, so "School District No. 43"

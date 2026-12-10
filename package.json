@@ -10,10 +10,11 @@
   "scripts": {
     "dev": "vite",
     "start": "vite",
-    "build": "node src/scripts/generate-posts-index.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node src/scripts/generate-sitemap.mjs",
+    "build": "node src/scripts/generate-posts-index.mjs && node src/scripts/generate-projects-index.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node src/scripts/generate-sitemap.mjs",
     "preview": "vite preview",
     "generate-sitemap": "node src/scripts/generate-sitemap.mjs",
     "gen:posts": "node src/scripts/generate-posts-index.mjs",
+    "gen:projects": "node src/scripts/generate-projects-index.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier . --write",

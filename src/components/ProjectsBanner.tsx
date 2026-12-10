@@ -1,7 +1,7 @@
 import { responsiveImage, imageCandidates } from '../lib/images';
 import { useRef } from 'react';
 import { Link } from '../lib/navigation';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 export default function ProjectsBanner() {
   const rail=useRef<HTMLDivElement>(null);
   const selected=projects.filter(project=>['garibaldi','ridgeview','leigh','haro'].includes(project.id));

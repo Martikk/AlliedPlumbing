@@ -1,6 +1,18 @@
 import data from '../data/projects.json';
+import { pickRelated } from './related-projects';
 
-/** JSON cannot express the optional shapes the case-study template needs
+/** The FULL project corpus — every case study with its overview, scope,
+ *  approach, planning and outcome. 36.5 KB gzipped, and 98 KB of its 139 KB
+ *  is prose that only the case-study template renders.
+ *
+ *  So this module belongs to `pages/ProjectDetail` alone, which is a route
+ *  chunk of its own. Everything that lists, counts, links to or previews
+ *  projects imports `lib/projects-index` instead, and must keep doing so
+ *  (audit B-08): one shared component importing this file puts all
+ *  thirty-five case studies into every route that renders it, which is how
+ *  the home page came to ship 36 KB of project prose to show four thumbnails.
+ *
+ *  JSON cannot express the optional shapes the case-study template needs
  *  (audit I-04): `quote` starts as null and `gallery` as an empty array, so
  *  TypeScript infers `null` and `never[]`. This is the one place that widens
  *  them, so no component has to carry a cast. */
@@ -30,42 +42,13 @@ export type Project = Omit<(typeof data)[number], 'gallery' | 'quote' | 'challen
 };
 
 export const projects = data as unknown as Project[];
-export const featuredProjects = projects.filter(project => project.featured);
 export function findProject(id: string | undefined) {
   return projects.find(project => project.id === id);
 }
 
-/** What to put under "More from our projects".
- *
- *  The template used to take `projects.filter(other => other.id !== id)` and
- *  slice two off the front, so seventeen of the nineteen case studies
- *  recommended the same two pages — whichever happened to be first in the
- *  JSON. A reader finishing a Burnaby boiler replacement was pointed at a
- *  downtown school chiller, and every page's internal links drained into one
- *  pair.
- *
- *  Preference order: an editorial pairing (`relatedProject`, which exists in
- *  the data and was never read by anything), then the same client, then the
- *  same service, then the same category. The last resort walks the list from
- *  this project's own position rather than from the top, so pages that share
- *  nothing still spread their links instead of piling onto the first entry. */
+/** "More from our projects" over the full corpus. The case study already has
+ *  every project in its bundle, so it picks from those rather than importing
+ *  the index for a second copy of the same thirty-five entries. */
 export function relatedProjects(project: Project, limit = 2): Project[] {
-  const picked: Project[] = [];
-  const add = (candidate: Project | undefined) => {
-    if (!candidate || candidate.id === project.id) return;
-    if (picked.length >= limit) return;
-    if (picked.some(already => already.id === candidate.id)) return;
-    picked.push(candidate);
-  };
-
-  add(projects.find(other => other.id === project.relatedProject));
-  for (const other of projects) if (other.client === project.client) add(other);
-  for (const other of projects) if (other.relatedService === project.relatedService) add(other);
-  for (const other of projects) if (other.category === project.category) add(other);
-
-  const start = projects.findIndex(other => other.id === project.id);
-  for (let step = 1; step <= projects.length; step += 1) {
-    add(projects[(start + step) % projects.length]);
-  }
-  return picked;
+  return pickRelated(projects, project, limit);
 }

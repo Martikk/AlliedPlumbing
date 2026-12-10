@@ -1,5 +1,5 @@
 import { Link } from '../lib/navigation';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 import { districtSentence, schoolDistricts } from '../lib/evidence';
 
 /** Section 2 of the November 2026 page-copy plan: who Allied works for,

@@ -1,6 +1,6 @@
 import { Link, useParams } from '../lib/navigation';
 import { posts, readingMinutes, relatedArticles } from '../lib/posts';
-import { projects, relatedProjects } from '../lib/projects';
+import { projectSummaries, relatedProjects } from '../lib/projects-index';
 import servicesSEO from '../data/seo.json';
 import NotFound from './NotFound';
 import JsonLd from '../components/JsonLd';
@@ -9,7 +9,7 @@ export default function BlogPost() {
   const {slug}=useParams();
   const post=posts.find(item=>item.slug===slug);
   if(!post)return <NotFound />;
-  const project=projects.find(item=>item.id===post.project)!;
+  const project=projectSummaries.find(item=>item.id===post.project)!;
   const servicePath = `/services/${post.relatedService}` as keyof typeof servicesSEO;
   const date = new Intl.DateTimeFormat('en-CA',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
   const review = post.review;

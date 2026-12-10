@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import ClientTestimonials from '../components/ClientTestimonials';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 
 /** 304 words, of which one sentence was written and the rest generated from
  *  `projects.json`.
