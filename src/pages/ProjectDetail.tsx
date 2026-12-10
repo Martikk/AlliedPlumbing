@@ -59,7 +59,21 @@ export default function ProjectDetail() {
           to render `project.cover` raw, which carries `c_limit,w_1200` from
           projects.json: 1200x800 of a 1536x1024 photograph for a 380x288 box.
           width/height said 1000x800 (5:4), which was neither the box nor the
-          source. */}
+          source.
+
+          `alt` is empty on purpose, and `project.imageAlt` is empty in all
+          thirty-five records for the same reason: these covers are not
+          photographs of the work. Eight distinct files cover thirty-five
+          projects, one of them on seven unrelated ones, and the figcaption
+          says so in as many words. An alt naming this project's plant would
+          describe a picture that is not of it, and an alt describing the
+          picture itself would repeat the caption to a screen reader. So the
+          image is marked decorative while it is illustrative. When a real
+          photograph of a project lands, fill that project's `imageAlt` with
+          what the photograph shows and render it here in place of the empty
+          string — the field is carried into each project's own record for
+          exactly that, and docs/image-sources-and-prompts-2026-12-07.md maps
+          which archive folder each cover should come from. */}
       <figure><img {...projectCover(project.cover)} alt="" width={1200} height={900} fetchPriority="high" className="clip-tilt rounded-2xl w-full h-72 md:h-96 object-cover" /><figcaption className="mt-3 px-3 text-xs text-slate-600">{project.imageCaption}</figcaption></figure>
     </div>
     <div className="mt-12 grid lg:grid-cols-[1fr_300px] gap-10">
