@@ -1,25 +1,32 @@
 import data from '../data/projects-index.json';
-import { pickRelated } from './related-projects';
+import { pickRelated, type Pickable } from './related-projects';
 
 /** Audit B-08 — the listing view of the project corpus.
  *
- *  `src/scripts/generate-projects-index.mjs` derives projects-index.json from
+ *  `src/scripts/generate-projects-data.mjs` derives projects-index.json from
  *  projects.json: the fourteen fields a card, a derived figure or an image
  *  preload reads, and none of the case-study prose. It is 5.6 KB gzipped
  *  against 36.5 KB for the full file.
  *
- *  Anything that lists, counts or links to projects imports THIS module.
- *  `lib/projects` loads the full corpus and belongs to ProjectDetail alone —
- *  importing it from a component that several routes share puts all
- *  thirty-five case studies back into all of their bundles, which is the
- *  regression this file exists to prevent. The JS budget in lighthouserc.json
- *  is what catches it if that happens again.
+ *  This is the ONLY list of projects any page loads. Nothing imports
+ *  projects.json at runtime: the same generator writes each case study's
+ *  prose to `src/data/projects/<id>.json`, and `lib/projects` pulls the one
+ *  record the case-study route needs. So this file is what every listing,
+ *  count, link and preview reads — and the case-study page reads it too, for
+ *  its own facts box and for "More from our projects".
+ *
+ *  Keep it that way. A field added here is paid for by every visitor who
+ *  never opens a project page, and a module that reaches past it to the
+ *  corpus puts all thirty-five case studies back into its bundle — which is
+ *  the regression this file exists to prevent. The JS budget in
+ *  lighthouserc.json and the guards in tests/content.test.mjs are what catch
+ *  it if that happens again.
  *
  *  JSON cannot express an optional field, so the generator omits a field that
  *  is absent rather than writing null, and TypeScript infers a union of
  *  shapes from the committed file. This is the one place that widens it to a
  *  single type with optional members, so no component has to carry a cast —
- *  the same job `lib/projects` does for the full corpus. */
+ *  the same job `lib/projects` does for a case study's own record. */
 export type ProjectSummary = {
   id: string;
   title: string;
@@ -64,9 +71,10 @@ export function findProjectSummary(id: string | undefined) {
   return projectSummaries.find(project => project.id === id);
 }
 
-/** "More from our projects" over the index — for the article pages, which
- *  carry the index and not the corpus. `lib/projects` binds the same picker
- *  to the full corpus for the case study itself. */
-export function relatedProjects(project: ProjectSummary, limit = 2): ProjectSummary[] {
+/** "More from our projects", on the case-study pages and the article pages
+ *  alike. Both carry this index and nothing larger, so both pick from the
+ *  same list; the picker only needs the fields in `Pickable`, which is why
+ *  the case study can pass its own merged record straight in. */
+export function relatedProjects(project: Pickable, limit = 2): ProjectSummary[] {
   return pickRelated(projectSummaries, project, limit);
 }

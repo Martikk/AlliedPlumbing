@@ -1,5 +1,6 @@
 import { Link, useParams } from '../lib/navigation';
-import { projects, relatedProjects } from '../lib/projects';
+import { readProject } from '../lib/projects';
+import { relatedProjects } from '../lib/projects-index';
 import { projectCover } from '../lib/images';
 import posts from '../data/posts-index.json';
 import NotFound from './NotFound';
@@ -10,7 +11,11 @@ import { breadcrumbSchema, ORG_ID } from '../lib/schema';
 import { canonicalURL } from '../lib/site-url';
 export default function ProjectDetail() {
   const {slug}=useParams();
-  const project=projects.find(item=>item.id===slug);
+  // Loads this project's own record and suspends while it arrives; an
+  // unknown slug comes back undefined without suspending. The route's
+  // <Suspense> boundary and the prerender's two passes are what make that
+  // safe — see the note at the top of lib/projects.
+  const project=readProject(slug);
   if(!project)return <NotFound />;
   // Each project names its own service in the data, so adding a project no
   // longer means remembering to extend a list of ids here.

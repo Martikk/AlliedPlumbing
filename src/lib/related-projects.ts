@@ -14,11 +14,10 @@
  *  nothing still spread their links instead of piling onto the first entry.
  *
  *  It takes the list rather than importing one, and that is the whole reason
- *  this file is separate (audit B-08). The case study has the full corpus in
- *  its bundle and the article beside it has only the index; a picker that
- *  imported either would put a second copy of thirty-five projects into one
- *  of those two routes. `lib/projects` and `lib/projects-index` each bind it
- *  to the list they already hold. */
+ *  this file is separate (audit B-08). A picker that imported the list itself
+ *  would pull it into every chunk that wanted to call the picker, including
+ *  the ones that have no other use for it. `lib/projects-index` binds it to
+ *  the list it already holds, and that binding is the only caller. */
 export type Pickable = {
   id: string;
   client: string;

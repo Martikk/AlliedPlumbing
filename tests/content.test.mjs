@@ -171,33 +171,82 @@ test('the posts index matches posts.json', async () => {
   }
 });
 
-/** Audit B-08 — the same guard for the project corpus.
+/** Audit B-08 — the same guard for the project corpus, in two halves.
  *
- *  projects.json carries every case study in full, and 98 KB of its 139 KB is
- *  prose that only `pages/ProjectDetail` renders. projects-index.json holds
- *  the fourteen fields a card, a count or an image preload reads.
+ *  projects.json is where a case study is written, and it carries all
+ *  thirty-five in full: 108 KB of its 133 KB is prose that only
+ *  `pages/ProjectDetail` renders. `generate-projects-data.mjs` splits it into
+ *  projects-index.json — the fourteen listing fields, which every page that
+ *  lists or counts projects loads — and one record per project under
+ *  src/data/projects/, of which a case-study route loads exactly one.
+ *
+ *  Both are committed, so dev and typecheck work without a build. This
+ *  regenerates them in memory and fails if either has drifted.
  *
  *  Edit projects.json, then run `npm run gen:projects`. */
-test('the projects index matches projects.json', async () => {
-  const { buildIndex, readProjects, serialise, INDEX_FIELDS } = await import(
-    '../src/scripts/generate-projects-index.mjs'
-  );
+test('the derived project data matches projects.json', async () => {
+  const { buildIndex, buildRecords, readProjects, serialise, INDEX_FIELDS, RECORD_DIR } =
+    await import('../src/scripts/generate-projects-data.mjs');
+  const corpus = readProjects();
+
   assert.equal(
-    serialise(buildIndex(readProjects())),
+    serialise(buildIndex(corpus)),
     readFileSync('src/data/projects-index.json', 'utf8'),
     'src/data/projects-index.json is stale — run `npm run gen:projects`',
   );
+
+  // One record per case study, and nothing left over: a project that leaves
+  // the corpus must not leave its prose behind for a route to serve.
+  const records = buildRecords(corpus);
+  assert.deepEqual(
+    readdirSync(RECORD_DIR).filter(name => name.endsWith('.json')).sort(),
+    records.map(record => `${record.id}.json`).sort(),
+    'src/data/projects/ does not match projects.json — run `npm run gen:projects`',
+  );
+  for (const record of records) {
+    assert.equal(
+      serialise(record),
+      readFileSync(`${RECORD_DIR}/${record.id}.json`, 'utf8'),
+      `src/data/projects/${record.id}.json is stale — run \`npm run gen:projects\``,
+    );
+  }
+
+  // The split has to be lossless and disjoint, because the page renders the
+  // two halves merged: every field in exactly one of them, and the pair adding
+  // back up to the project as written. A field that fell into neither would
+  // vanish from the page with nothing else failing.
+  const index = buildIndex(corpus);
+  for (const [position, project] of corpus.entries()) {
+    const listing = index[position];
+    const record = records[position];
+    assert.equal(record.id, project.id, 'the two halves must stay in corpus order');
+    const shared = Object.keys(listing).filter(field => field !== 'id' && field in record);
+    assert.deepEqual(shared, [], `${project.id}: ${shared.join(', ')} is in both halves`);
+    assert.deepEqual(
+      Object.fromEntries(Object.entries({ ...listing, ...record }).sort()),
+      Object.fromEntries(Object.entries(project).sort()),
+      `${project.id}: the index and the record do not add up to the project`,
+    );
+  }
 
   // The index exists to keep the case-study bodies off the listing pages. If a
   // body field ever appears here, it has stopped doing its job.
   for (const heavy of ['overview', 'scope', 'approach', 'planning', 'outcome', 'challenges']) {
     assert.ok(!INDEX_FIELDS.includes(heavy), `the index must not carry ${heavy}`);
   }
+});
 
-  // Only the page that renders a case study may import the full corpus, and it
-  // reaches it through lib/projects. Scanned across the whole tree rather than
-  // a list of today's importers: the home page picked the corpus up four times
-  // over, once through a module nobody would have thought to list.
+/** Audit B-08 — and the imports that would undo it.
+ *
+ *  Scanned across the whole tree rather than a list of today's importers: the
+ *  home page picked the corpus up four times over, once through a module
+ *  nobody would have thought to list (`lib/lcp-preload`, which `Home.tsx`
+ *  imports for the hero slides).
+ *
+ *  A bundler cannot tree-shake fields out of a JSON import, so one module
+ *  reaching past the derived data to the source corpus puts all thirty-five
+ *  case studies into every route that renders it. */
+test('nothing loads the project corpus at runtime', () => {
   const sources = [];
   const walk = directory => {
     for (const entry of readdirSync(directory, { withFileTypes: true })) {
@@ -207,20 +256,56 @@ test('the projects index matches projects.json', async () => {
     }
   };
   walk('src');
-  const allowed = new Set(['src/lib/projects.ts']);
+
+  // `lib/projects` still takes the case-study TYPE from projects.json, with a
+  // `typeof import(...)` query. That is a type-level construct — the compiler
+  // erases it and no module is imported — so it is stripped before the scan
+  // below, and it is the only way to the corpus that ships no bytes.
+  const runtimeCode = file =>
+    readFileSync(file, 'utf8').replace(/\btypeof\s+import\(\s*'[^']*'\s*\)/g, '');
+
   for (const file of sources) {
-    if (allowed.has(file)) continue;
+    const code = runtimeCode(file);
     assert.ok(
-      !/from '[^']*data\/projects\.json'/.test(readFileSync(file, 'utf8')),
-      `${file} must import lib/projects-index, not the full corpus`,
+      !/from '[^']*data\/projects\.json'/.test(code),
+      `${file} must read the derived data, not the full corpus`,
+    );
+    assert.ok(
+      !/import\(\s*'[^']*data\/projects\.json'\s*\)/.test(code),
+      `${file} must read the derived data, not the full corpus`,
     );
   }
 
-  // And lib/projects itself must stay out of anything a shared component
-  // imports, which is how the full corpus reached the home page through
-  // lib/lcp-preload.
+  // The per-project records reach the page through one glob in one module, so
+  // there is a single place to check that the loading stays lazy. `eager: true`
+  // would inline all thirty-five records into whatever imports it, which is
+  // the regression the split just removed.
+  const loader = 'src/lib/projects.ts';
+  const projectsLib = readFileSync(loader, 'utf8');
+  // The call itself, not the file: the note above it explains what `eager`
+  // would do, and a guard that read the prose would fail on the explanation.
+  const glob = projectsLib.match(
+    /import\.meta\.glob\('\.\.\/data\/projects\/\*\.json'([^)]*)\)/,
+  );
+  assert.ok(glob, `${loader} should load the records with a lazy import.meta.glob`);
+  assert.ok(
+    !/\beager\b/.test(glob[1]),
+    `${loader}: the record glob must stay lazy — eager bundles all thirty-five`,
+  );
   for (const file of sources) {
-    if (file === 'src/pages/ProjectDetail.tsx' || allowed.has(file)) continue;
+    if (file === loader) continue;
+    assert.ok(
+      !/(?:from|import\.meta\.glob\(|import\()\s*'[^']*data\/projects\//.test(runtimeCode(file)),
+      `${file} must go through lib/projects, not reach the records itself`,
+    );
+  }
+
+  // And lib/projects itself stays out of anything a shared component imports.
+  // It suspends, and a listing page that rendered it would load one record per
+  // card — which is how the full corpus reached the home page in the first
+  // place, through lib/lcp-preload.
+  for (const file of sources) {
+    if (file === 'src/pages/ProjectDetail.tsx' || file === loader) continue;
     assert.ok(
       !/from '[^']*lib\/projects'/.test(readFileSync(file, 'utf8')),
       `${file} must import lib/projects-index, not lib/projects`,

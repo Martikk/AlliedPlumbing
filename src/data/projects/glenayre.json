@@ -1,0 +1,46 @@
+{
+  "id": "glenayre",
+  "scope": [
+    "New boilers, pumps and hydronic equipment.",
+    "Variable frequency drives that run three-phase pump motors from a single-phase supply.",
+    "Building-wide DDC controls upgrade."
+  ],
+  "heading": "Modern controls on a single-phase site",
+  "overview": "The school has only 120/240V single-phase power, which limited the pump motors and drives that could be used. The upgrade needed to work within that supply.",
+  "approach": "Allied resolved equipment substitutions, emergency stop and CO detection requirements through RFIs with the engineer, and scheduled after-hours electrical shutdowns. Allied also coordinates boiler startup and inspections.",
+  "planning": [
+    "Boiler and controls upgrades for small schools.",
+    "Equipment selection for limited electrical service.",
+    "Startup, inspection and operator handover."
+  ],
+  "projectManager": "Alex Martishyn",
+  "outcome": "The school received its new boiler plant, pumps and hydronic equipment, and a building-wide direct digital control system, with the drives that let three-phase pump motors run from the single-phase supply the site actually has. That constraint is the whole story of this project: it changed the equipment selection rather than the schedule, and it is the kind of thing found by looking at the electrical room rather than at the drawings.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "",
+  "engineer": "",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "Single-phase power",
+      "text": "Drives were selected to take a 240V single-phase supply and run 208V three-phase pump motors, which avoided a costly service upgrade."
+    },
+    {
+      "title": "Equipment substitutions",
+      "text": "Expansion tank and water meter alternates were submitted through RFIs with data sheets and approved before ordering."
+    },
+    {
+      "title": "Code items",
+      "text": "Emergency stop and CO detection requirements were settled with the engineer before startup."
+    },
+    {
+      "title": "After-hours shutdowns",
+      "text": "Electrical work was planned around the school day."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "capilano-birch",
+  "scope": [
+    "Removal of two existing chillers and installation of two new chillers.",
+    "Rigging, structural supports, seismic restraints and vibration isolation.",
+    "Chilled-water piping, insulation, controls and electrical modifications."
+  ],
+  "heading": "Two chillers, changed over between two and six in the morning",
+  "overview": "The Birch Building’s two chillers had reached the end of their service life. On a working campus that is not primarily an equipment problem: the replacement had to fit around the academic timetable and around a main motor control centre that could only be shut down when nothing else depended on it.",
+  "approach": "The changeover ran inside 2–6 AM campus shutdowns, which is the detail that decided everything else. A four-hour window means the rigging route, the structural supports, the seismic restraint and the vibration isolation are all set up beforehand, so the window itself is used for the lift and the connection and nothing else.\n\nThe electrical shutdowns were the harder permit. Taking down a main motor control centre on a campus affects far more than the building being worked on, so those windows were booked with the university rather than requested from it, and the mechanical schedule was built around the dates that came back.\n\nChilled-water piping, insulation, controls and electrical modifications followed the units in. A control valve problem that showed up after start-up was resolved before handover rather than left on a list, which on a chiller is the difference between a plant that holds setpoint and one that hunts.",
+  "planning": [
+    "Like-for-like or upsized chiller replacements.",
+    "Night and weekend shutdown planning on campus.",
+    "Refrigeration permitting and commissioning."
+  ],
+  "projectManager": "Alex Martishyn",
+  "outcome": "Both chillers were installed, commissioned and handed over at substantial completion, with the academic timetable never interrupted. The structural supports, seismic restraint and vibration isolation were engineered rather than improvised, which on roof-mounted rotating equipment above occupied teaching space is not optional.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "",
+  "engineer": "",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "Power from the main motor control centre",
+      "text": "Shutdowns could only happen in the early morning. Allied planned 2–6 AM outages with campus facilities and had crews ready to restore power on time."
+    },
+    {
+      "title": "Working around the academic calendar",
+      "text": "Lifts and tie-ins were scheduled around term time and the holiday closure."
+    },
+    {
+      "title": "A coil valve that would not modulate at startup",
+      "text": "The issue was traced with the controls subcontractor, and pump setpoints were adjusted."
+    }
+  ]
+}

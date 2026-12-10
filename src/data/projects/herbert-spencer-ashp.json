@@ -1,0 +1,51 @@
+{
+  "id": "herbert-spencer-ashp",
+  "scope": [
+    "Installed two Aermec NYG05000XGJ air-to-water heat pumps on the roof, each 76 kW (258 MBH) heating at 0°C outdoor air and 106 kW (363 MBH) cooling, at 1,606 kg apiece.",
+    "Set them to make 54.4°C (130°F) leaving water from 48.9°C (120°F) entering — a low-temperature regime the existing distribution had to be checked against.",
+    "Tied them into the existing heating system through a hydronic buffer tank and a heat exchanger, with new pumps, piping, expansion and glycol fill.",
+    "Managed the crane lift from a city street, the electrical shutdowns, and the controls and electrical subtrades.",
+    "Delivered the controls upgrade, replaced exhaust fans and removed fan coils, priced as change orders.",
+    "Carried out seismic and vibration control, noise control, pipe and equipment insulation, firestopping and pipe cleaning and chemical treatment."
+  ],
+  "heading": "Heat pumps that have to make 54°C, and prove it twice",
+  "overview": "The district wanted primary heating moved from gas to electric heat pumps without the school getting cold while it happened. Phase 1 put two air-to-water heat pumps on the roof, tied them into the existing hydronic system through a buffer tank and a heat exchanger, and left the boilers in place as backup. The specification is worth reading closely, because it asks for two things most heat pump projects do not.",
+  "approach": "The first thing the specification asks for is temperature. These units are scheduled to take 120°F water and return it at 130°F, which is a different machine from a heat pump sized to make 180°F. It is also the number that decides whether the school’s existing radiators and coils can still heat the rooms, so the distribution was the question before the equipment was. Their rated heating capacity is quoted at 0°C outdoor air with a COP of 1.85 — an honest figure for a cold morning rather than a catalogue number taken at 7°C, and the reason the gas plant stays as backup rather than being removed.\n\nThe second is commissioning. The specification requires a five-year warranty with five years of labour, two manufacturer service visits in the first year on top of the start-up, and a commissioning process that runs across both winter and summer operation over a two-year warranty period, coordinated between the district, its balancing agent, the manufacturer’s representative and the controls contractor. A heat pump cannot be proved in one season, because half of what it does only happens in the other one.\n\nThe rest was logistics: 1.6 tonnes of equipment each, craned from a city street onto an occupied school, with the electrical shutdowns planned around the building rather than the crane.",
+  "planning": [
+    "Settle the water temperature before the equipment. A heat pump making 130°F is a different machine from one making 180°F, and whether your existing emitters can heat the rooms on 130°F is the question the whole project turns on.",
+    "Ask for the heating capacity at the outdoor temperature your building actually sees, not at 7°C. Here it is 76 kW and a COP of 1.85 at 0°C, which is why the boilers stayed.",
+    "Specify commissioning across both seasons. A heat pump heats and cools, and a single-season handover proves half the machine.",
+    "Keep the existing plant as backup on a first-phase conversion unless the electrical service and the emitters both say otherwise.",
+    "Plan the crane and the electrical shutdowns around the school, not the other way round: these units weigh 1.6 tonnes each and came off a city street."
+  ],
+  "projectManager": "Alex Martishyn",
+  "outcome": "The heat pump plant reached substantial performance and is the school’s primary heat source, with the boilers kept as backup for the coldest days and for redundancy. The O&M manuals and the operator training went to the district. The two-season commissioning means the record of how this plant actually performs is still being written, which is the point of specifying it that way.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "Prime contractor",
+  "engineer": "SMcN Consulting Inc.",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "Rooftop lift on a city street",
+      "text": "Street-use permits and traffic control were arranged for a single lift day."
+    },
+    {
+      "title": "System over-pressure after startup",
+      "text": "Allied worked with the engineer to adjust pump and valve operation until the system held its design pressure."
+    },
+    {
+      "title": "Scope added mid-project",
+      "text": "New exhaust fans and fan coil removals were priced with full backup and approved as change orders, so the schedule held."
+    },
+    {
+      "title": "Control sequences",
+      "text": "Humidity sensing and weather-based control were clarified through an RFI before programming started."
+    }
+  ]
+}

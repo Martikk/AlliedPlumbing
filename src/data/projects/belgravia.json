@@ -1,0 +1,25 @@
+{
+  "id": "belgravia",
+  "scope": [
+    "Installed two Viessmann Vitocrossal 200 CM2-400 condensing boilers with new venting, against a specification calling for fully condensing equipment at 94 per cent combustion efficiency or better at design conditions.",
+    "Replaced the air handler serving the ground floor mechanical room with a Klimor EVO-S 0480 unit and its pump, with a second air handler and the hallway grills and dampers as separate stages.",
+    "Replaced the domestic hot and cold water booster expansion tanks with Wessels FTX403 units, charged to 158 psi as the manufacturer’s manual requires, and re-used the serviceable heating expansion tank.",
+    "Brought the domestic water boosters onto BACnet, with setpoints, status and trends on the building graphics.",
+    "Changed the domestic hot water heat exchanger valves from on/off to modulating control, and set up the Legionella control schedule and tank stratification control on the building system.",
+    "Tagged the plant valves, produced record drawings, and worked a commissioning engineer’s deficiency list to closure."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "The deficiency list is the project",
+  "overview": "A staged mechanical upgrade in a thirty storey Burnaby tower from the mid nineties: two condensing boilers, air handling, domestic water booster expansion and a controls upgrade, delivered under an owner’s representative with an independent commissioning engineer checking the work. Most of what is interesting about this project happened after the equipment was running.",
+  "approach": "A tower this tall sets the mechanical problem before anyone chooses equipment. Domestic water reaches the top floors through boosters, and the expansion tanks on those circuits are charged to 158 psi — a number that tells you everything about the static pressure in the building and nothing anyone would guess from a fixture count. The specification asked for fully condensing boilers at 94 per cent or better at design conditions, which is the right thing to ask for and a figure that depends on return water temperature rather than on the boilers, so the plant was piped and controlled for it rather than selected and hoped for. The controls work carried the real substance. Domestic hot water is made through two heat exchangers whose motorised valves were originally on/off, which swings delivered temperature; they were changed to modulating, the control deadband was narrowed, and tank stratification control and a Legionella control schedule were set up and put where an operator can find them on the screen. The boosters, which had no presence on the building system at all, were brought onto BACnet with setpoints and status. A radiant pump that had been running through the summer was locked out above 20°C outdoor air.",
+  "outcome": "The tower received its boilers, air handling, booster expansion and controls, and — the part worth paying for — a deficiency list taken to closure item by item rather than a handover certificate. Each entry on a commissioning engineer’s list is a small argument about whether the building does what the specification said: a damper actuator missing from a fire alarm interlock, a booster that behaved correctly on generator power but not on the return to normal, graphics and trends that were not yet set up, valves that opened when the screen said closed. Those are the items that would otherwise become next winter’s service calls, and they are why an independent commissioning engineer is worth the fee on a project this size.",
+  "planning": [
+    "Budget for an independent commissioning engineer on any staged upgrade. The deficiency list is what converts working equipment into a building that performs, and it finds things a handover walk never will.",
+    "Ask for modulating control on domestic hot water heat exchanger valves rather than on/off, which is the cheapest fix for temperature complaints in a tall building.",
+    "Require the Legionella schedule and the stratification control to be visible and adjustable on the operator’s screen, not buried in a programmer’s configuration.",
+    "Put the domestic water boosters on the building system. Plant that reports nothing is plant nobody notices failing.",
+    "Check how equipment behaves on the return from emergency power, not only on the transfer to it.",
+    "Stage the work with separate pricing so a council can approve what it can fund this year without losing the sequence."
+  ],
+  "contractType": "Prime contractor"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "west-5th",
+  "scope": [
+    "Removal of the existing boilers and installation of new high-efficiency boilers.",
+    "Pressure-reducing valve and emergency stop upgrades.",
+    "Controls integration, startup and owner demonstration."
+  ],
+  "heading": "A building that cannot be cold, and cannot be entered freely",
+  "overview": "A Vancouver Police Department facility runs around the clock, which puts two constraints on a boiler replacement at once: the heat can only come off for short planned periods, and the people doing the work are inside a secured building where access is not a formality.",
+  "approach": "The security requirement is the one that changes how the job is planned rather than how it is priced. Access is scheduled rather than assumed, crews are cleared rather than sent, and a crane lift over an operating public-safety site is coordinated with the site before it is coordinated with the crane company. None of that is mechanical work and all of it sits on the critical path.\n\nThe short-outage constraint shaped the sequence the usual way: new plant built alongside the old one, with the cut-over inside a planned window rather than a gradual changeover. Two items came with the boilers — the pressure-reducing valve station and the emergency stop arrangement. Both are the kind of thing that gets found during a plant replacement and is cheaper to put right while the room is already open.\n\nControls integration, start-up and an owner demonstration closed it out. On a facility whose own staff will be the first to notice anything wrong at three in the morning, the demonstration is not a formality either.",
+  "planning": [
+    "Boiler replacements in facilities that cannot close.",
+    "Work planning for sites with access and security requirements.",
+    "Permits, inspection and closeout."
+  ],
+  "projectManager": "Alex Martishyn",
+  "outcome": "The facility has a new high-efficiency plant, an upgraded pressure-reducing valve station and emergency stop arrangement, integrated controls, and operators who were walked through it. The operation and maintenance documentation was handed over at substantial completion.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "",
+  "engineer": "",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "Round-the-clock operation",
+      "text": "Heating outages were kept short and planned in advance."
+    },
+    {
+      "title": "A secure site",
+      "text": "Crew access and the crane day were arranged ahead with the facility."
+    },
+    {
+      "title": "Safety requirements",
+      "text": "An emergency boiler stop and pressure-reducing valve upgrades were added through change orders."
+    }
+  ]
+}

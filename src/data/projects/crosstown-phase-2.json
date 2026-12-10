@@ -1,0 +1,41 @@
+{
+  "id": "crosstown-phase-2",
+  "scope": [
+    "Replacement heating and cooling coils in the air handling and heat recovery units.",
+    "New fan coil units and unit heaters, with chilled-water and condensate piping.",
+    "DDC controls integration with the new plant."
+  ],
+  "heading": "Building on Phase 1",
+  "overview": "With the new chilled-water plant under way, Phase 2 upgrades the air side so cooling reaches classrooms and shared spaces. The work runs in parallel with Phase 1 in the same occupied building.",
+  "approach": "Allied manages equipment procurement, including imported long-lead coils, shop drawings and RFIs with the engineer, as well as weekend electrical shutdowns. Condensate routing was simplified with the engineer’s approval, which avoided cutting into storm lines and finished ceilings.",
+  "planning": [
+    "Coil and terminal-unit replacements matched to an existing or new plant.",
+    "Long-lead equipment tracking from order to site.",
+    "Controls integration and commissioning with the school board’s operators."
+  ],
+  "outcome": "The work is under way. This page will be updated with the completed scope once the system has been commissioned and handed over.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "",
+  "engineer": "",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "Two phases in one building",
+      "text": "Phase 2 runs while Phase 1 is still active. Allied combined shutdowns and site access requests so the school deals with one schedule, not two."
+    },
+    {
+      "title": "Imported long-lead coils",
+      "text": "Shop drawings were submitted early, and the shipment was tracked through the freight forwarder up to site delivery."
+    },
+    {
+      "title": "Condensate drainage",
+      "text": "The drawings showed each drain tied separately into cast-iron storm lines hidden above finished ceilings, just before the rainy season. Allied proposed combining drains to nearby sinks, and the engineer accepted. The pump supplier confirmed built-in backflow protection, so extra check valves were not needed."
+    }
+  ]
+}

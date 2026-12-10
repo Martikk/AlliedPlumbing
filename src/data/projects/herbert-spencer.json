@@ -1,0 +1,32 @@
+{
+  "id": "herbert-spencer",
+  "scope": [
+    "Installed five condensing boilers with new chimneys, nine hydronic pumps and insulated heating-water piping.",
+    "Installed a low loss header to separate boiler flow from system flow, submitted and reviewed with the boilers and the water heaters.",
+    "Installed two instantaneous domestic hot water heaters with chimneys, tied into the existing domestic piping.",
+    "Ran the natural gas piping and the condensate drains for the new plant.",
+    "Completed pre-operational cleaning, chemical treatment and water-system balancing.",
+    "Upgraded direct digital controls and verified the HVAC system.",
+    "Removed redundant boilers, completed remediation and extended concrete housekeeping pads."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "Five boilers, nine pumps, and the header between them",
+  "overview": "Herbert Spencer Elementary’s boiler-room upgrade covered the heating source, circulation equipment and control system. The scope also included the removal of redundant plant and remediation within the existing mechanical space.",
+  "approach": "The equipment list explains itself once you know what each part is for.\n\nFive boilers rather than one or two is a staging decision. A school’s heating load collapses in July and peaks on one January morning, and a plant that can step down to a fifth of its capacity follows that curve instead of cycling against it. It also means the school keeps heat when one boiler is out for service, which in February is a different kind of value from efficiency.\n\nNine pumps follows from the five. Each boiler wants its own flow through its heat exchanger, the building wants a different flow altogether, and the low loss header between them is what lets both sides run at their own rate. Leave that header out and the boiler side either starves or pushes hot supply water straight back into its own return, which is one of the four reasons a new condensing boiler never condenses. It was submitted for review with the boilers themselves rather than treated as a fitting.\n\nTwo instantaneous domestic hot water heaters replaced stored hot water for a load-profile reason: a school draws almost nothing for most of the day and a great deal for twenty minutes, and a tank spends the rest of the day keeping water hot for nobody.\n\nThe project ran as a tendered job with a proper submittal cycle — the specification issued in April 2019, an addendum in May, then three equipment packages reviewed through June and July: pumps, air separator and expansion tank; boilers, water heaters and the header; and the direct digital controls. The district’s own hazardous materials assessment came with the tender, so the abatement was priced rather than discovered.",
+  "outcome": "The school received a five-boiler condensing plant with its own pumping and hydraulic separation, new chimneys, instantaneous domestic hot water, new gas piping and condensate drainage, and a direct digital control system. The redundant boilers came out, the plant room was remediated and the housekeeping pads extended to suit the new layout.\n\nCloseout carried the parts that decide whether a plant keeps working: pre-operational cleaning and chemical treatment of the system the new boilers inherited, water-system balancing, and a verification of HVAC operation. New equipment inherits the old system’s water, and that is the one thing no warranty covers.",
+  "planning": [
+    "Confirm the existing equipment, drawings and connection points before defining the replacement scope.",
+    "Agree access, work sequencing and any operational restrictions with the building team.",
+    "Include supporting trades, testing, documentation and turnover requirements in the project plan."
+  ],
+  "contractType": "Prime contractor",
+  "engineer": "SMcN Consulting Inc.",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": []
+}
