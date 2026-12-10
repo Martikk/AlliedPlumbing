@@ -13,15 +13,37 @@
 #  3. Нет шаблона '**/*.html': страницы отдаются как /about/, а не
 #     /about/index.html. HTML ловится общим правилом '/*'.
 #
+# Четыре источника в CSP пришли из PR #1 (ветка ux-security-fixes), который
+# правил мёртвый customHttp.yml. Каждый сверен с кодом, а не со списком:
+#
+#  - media-src res.cloudinary.com — в AboutCompany.tsx стоит .mp4 с Cloudinary.
+#    media-src отсутствовал, значит падал на default-src 'self': при переводе
+#    политики в enforcing видео на главной перестало бы играть.
+#  - connect-src script.googleusercontent.com — enquiry.ts делает fetch на
+#    Apps Script /exec, а тот отвечает редиректом на googleusercontent.
+#  - img-src google-analytics / googletagmanager / www.google.com — пиксели
+#    GA4, уходят только после согласия.
+#  - X-Frame-Options: SAMEORIGIN — дубль frame-ancestors 'self' для старых
+#    браузеров, которые frame-ancestors не понимают.
+#
+# Чего из PR #1 здесь нет, потому что в коде этого не нашлось: blob: в img-src,
+# data: в font-src (веб-шрифтов на сайте нет вообще), *.gstatic.com и
+# *.googleapis.com — их тянет сам iframe Google Maps, под своей политикой.
+#
+# Политика осталась Report-Only. Перевод в enforcing — отдельное решение после
+# прогулки по /, /quote/, /contact/, /careers/ и странице проекта с открытой
+# консолью, как и написано в customHttp.yml.
+#
 # Правила применяются в порядке следования, поэтому базовый блок идёт первым.
 
 # Базовый слой: заголовки безопасности на всё, плюс политика кеша для HTML.
 /*
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
-  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://formspree.io https://script.google.com; img-src 'self' data: https://res.cloudinary.com; script-src 'self' https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://formspree.io https://script.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://challenges.cloudflare.com; frame-src https://www.google.com https://script.google.com https://*.googleusercontent.com https://challenges.cloudflare.com; upgrade-insecure-requests
+  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://formspree.io https://script.google.com; img-src 'self' data: https://res.cloudinary.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com; script-src 'self' https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' https://res.cloudinary.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://challenges.cloudflare.com; frame-src https://www.google.com https://script.google.com https://*.googleusercontent.com https://challenges.cloudflare.com; upgrade-insecure-requests
   Cache-Control: public, max-age=0, must-revalidate
 
 # Сборка Vite: имя файла меняется вместе с байтами, значит кешируется навсегда.
