@@ -1,8 +1,9 @@
 import { responsiveImage, imageCandidates } from './images';
-import { projects } from './projects';
-// The teaser index, not the full corpus: Home.tsx imports HOME_SLIDES from
+// Teaser indexes, not the full corpora: Home.tsx imports HOME_SLIDES from
 // this file, so anything imported here lands in the home page's bundle
-// (B-08). The index carries every field the preloads need.
+// (B-08). Both indexes carry every field the preloads need — a cover URL and
+// an id, a hero URL and a slug.
+import { findProjectSummary } from './projects-index';
 import posts from '../data/posts-index.json';
 
 /** Audit B-02 — the LCP image preload, declared per route.
@@ -50,7 +51,7 @@ export function preloadsFor(path: string): Preload[] {
 
   if (path.startsWith('/projects/')) {
     // ProjectDetail renders `project.cover` untransformed.
-    const project = projects.find(item => item.id === path.slice('/projects/'.length));
+    const project = findProjectSummary(path.slice('/projects/'.length));
     return project ? [{ href: project.cover }] : [];
   }
 

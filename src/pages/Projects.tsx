@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from '../lib/navigation';
 import { responsiveImage, imageCandidates } from '../lib/images';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 import { LABEL } from '../config';
 
 export default function Projects() {

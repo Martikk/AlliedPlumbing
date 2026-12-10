@@ -1,4 +1,4 @@
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from './projects-index';
 import figures from '../data/company-figures.json';
 import { yearsInBusiness } from '../config';
 

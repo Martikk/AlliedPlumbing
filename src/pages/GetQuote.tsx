@@ -1,6 +1,42 @@
 import { useEffect, useRef, useState } from 'react';
 import EnquiryForm from '../components/EnquiryForm';
 import { LABEL, PHONE, PHONE_HREF } from '../config';
+import { cld } from '../lib/images';
+
+/** The four brand logos on this page.
+ *
+ *  Audit B-08 — `unsized-images` and `uses-responsive-images` both flagged
+ *  them. All four were hand-written Cloudinary URLs at `w_1200` with no
+ *  `width` or `height`, rendered into a 24 px row and a 40 px slot: 73 KB
+ *  downloaded for 96 px of logo, and four boxes the browser could not reserve
+ *  space for until the bytes arrived, which is a layout shift on the page a
+ *  visitor is trying to type into.
+ *
+ *  Hand-written Cloudinary URLs in a component are banned by `lib/images`, so
+ *  the width comes off its ladder through `cld()` — 320 is the smallest rung
+ *  and still covers a 24 px logo at the highest device pixel ratio Lighthouse
+ *  emulates. The intrinsic dimensions are the same ones `LogoMarquee` carries;
+ *  with only the height set in CSS they give the browser the aspect ratio
+ *  before the image loads, which is what reserves the space. */
+const LOGOS = {
+  rinnai: { src: 'https://res.cloudinary.com/dzytbkc5l/image/upload/v1760074745/Allied/Rinnai_Logo_Red_uqwftm.png', width: 360, height: 137, alt: 'Rinnai' },
+  daikin: { src: 'https://res.cloudinary.com/dzytbkc5l/image/upload/v1760075323/Allied/download_y9tiqd.png', width: 360, height: 99, alt: 'Daikin' },
+  ibc: { src: 'https://res.cloudinary.com/dzytbkc5l/image/upload/v1760074743/Allied/IBC-Logo-for-Gallery_hsklz0.webp', width: 360, height: 246, alt: 'IBC' },
+} as const;
+
+function BrandLogo({ logo, className }: { logo: (typeof LOGOS)[keyof typeof LOGOS]; className: string }) {
+  return (
+    <img
+      src={cld(logo.src, 320)}
+      alt={logo.alt}
+      width={logo.width}
+      height={logo.height}
+      loading="lazy"
+      decoding="async"
+      className={className}
+    />
+  );
+}
 
 /** The quote page in its original layout — photographic hero, the form card
  *  on the left, the sticky trust / contact / map column on the right.
@@ -82,11 +118,7 @@ function FormHeader() {
           The more specific the description, the faster we can price it: what is happening, where the equipment sits, and any access or scheduling restrictions. For an emergency, call 604-731-1000 rather than filling this in.
         </p>
       </div>
-      <img
-        src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760074743/Allied/IBC-Logo-for-Gallery_hsklz0.webp"
-        alt="IBC"
-        className="h-10 w-auto opacity-80 hidden sm:block"
-      />
+      <BrandLogo logo={LOGOS.ibc} className="h-10 w-auto opacity-80 hidden sm:block" />
     </div>
   );
 }
@@ -110,21 +142,9 @@ function TrustCard() {
         </li>
       </ul>
       <div className="mt-4 grid grid-cols-3 gap-3">
-        <img
-          src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760074745/Allied/Rinnai_Logo_Red_uqwftm.png"
-          alt="Rinnai"
-          className="h-6 object-contain opacity-70"
-        />
-        <img
-          src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760075323/Allied/download_y9tiqd.png"
-          alt="Daikin"
-          className="h-6 object-contain opacity-70"
-        />
-        <img
-          src="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760074743/Allied/IBC-Logo-for-Gallery_hsklz0.webp"
-          alt="IBC"
-          className="h-6 object-contain opacity-70"
-        />
+        <BrandLogo logo={LOGOS.rinnai} className="h-6 w-auto object-contain opacity-70" />
+        <BrandLogo logo={LOGOS.daikin} className="h-6 w-auto object-contain opacity-70" />
+        <BrandLogo logo={LOGOS.ibc} className="h-6 w-auto object-contain opacity-70" />
       </div>
     </div>
   );

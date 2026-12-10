@@ -1,7 +1,7 @@
 import { useSearchParams } from 'react-router-dom';
 import { Link } from '../lib/navigation';
 import { responsiveImage, imageCandidates } from '../lib/images';
-import projects from '../data/projects.json';
+import { featuredProjects } from '../lib/projects-index';
 import { PHONE } from '../config';
 
 /** Audit H-03, extended by section 10b of the November 2026 page-copy plan.
@@ -110,7 +110,7 @@ export default function Thanks({ type }: { type: LeadType }) {
   const [params] = useSearchParams();
   const reference = params.get('ref');
   const copy = COPY[type];
-  const related = projects.filter(project => project.featured).slice(0, 2);
+  const related = featuredProjects().slice(0, 2);
 
   return (
     <div className="page-shell py-8 md:py-12">

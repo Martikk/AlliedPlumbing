@@ -5,7 +5,7 @@ import FaqItem from '../components/FaqItem';
 import JsonLd from '../components/JsonLd';
 import { Link } from '../lib/navigation';
 import { canonicalURL } from '../lib/site-url';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 import { boilerPlantsReplaced } from '../lib/evidence';
 
 /** Section 4 of the November 2026 page-copy plan: the page with the most

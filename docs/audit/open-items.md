@@ -634,6 +634,70 @@ framer-motion" line that stood here was wrong on both counts. framer-motion
 tree-shook to 783 bytes gzipped, and the homepage measured 139.5 KB — already
 inside the budget — before this change.
 
+### The budget went red again — 10 December 2026
+
+`Quality` failed on `main` on four consecutive commits from 1 December. One
+error in the whole run, the same one each time: the home page transferred
+163 KB of script against the 150 KB budget.
+
+The 119 KB figure above was true when it was written. What changed is the
+content: on 22 November `projects.json` held nineteen case studies in 31 KB
+(6 KB gzipped); the write-ups of 30 November took it to thirty-five and 142 KB
+(36.5 KB gzipped). Nine components and pages imported the whole file to render
+a card, count a category or pick a cover image, and the home page picked it up
+through four separate paths — `ProjectsBanner`, `ClientTestimonials`,
+`WhoWeWorkFor`, and `lib/projects` by way of `lib/lcp-preload`, which `Home.tsx`
+imports for `HOME_SLIDES`. So the page shipped all thirty-five case studies, in
+full, to show four thumbnails and a count.
+
+The same fix as the blog corpus: `src/scripts/generate-projects-index.mjs`
+derives `projects-index.json` — the fourteen fields a card, a derived figure or
+an image preload reads, 5.6 KB gzipped against 36.5 KB. Only `ProjectDetail`
+loads the full corpus, in its own route chunk, and `tests/content.test.mjs`
+fails the build if anything else imports it or `lib/projects`. Edit
+`projects.json`, then `npm run gen:projects`.
+
+| Page | Before | After | Budget |
+|---|---|---|---|
+| Home | 159.6 KB | **129.7 KB** | 150 KB |
+| /projects/ridgeview/ | 142.9 KB | **141.7 KB** | 150 KB |
+| /services/hvac/ | 106.9 KB | **106.8 KB** | 150 KB |
+| /quote/ | 102.2 KB | 103.1 KB | 150 KB |
+
+`/quote/` is 0.9 KB heavier because it now imports `lib/images` for the logo
+fix below, and 9.3 KB lighter in image bytes for it.
+
+One thing the fix made visible rather than solved: **the project page sits at
+142 KB of the 150 KB**, because the case-study template carries all thirty-five
+projects to render one. Two or three more write-ups put it over, and it will
+read as a content failure when it is a template one. Splitting `projects.json`
+per project behind a dynamic import is the fix; it has to be done with the
+prerender step in view, since `entry-server` renders these routes
+synchronously. **Open.**
+
+### `unsized-images` and `uses-responsive-images` — one fixed, one open
+
+Both are `warn`, so neither fails the build, and both affect CLS or image
+weight.
+
+`unsized-images` was the four brand logos on `/quote/`: hand-written Cloudinary
+URLs at `w_1200`, no `width` or `height`, rendered into a 24 px row and a 40 px
+9.3 KB of image bytes for 96 px of logo, and four boxes the browser could not
+reserve space for until those bytes arrived — on the page a visitor is trying to
+type into. They now go through `cld()` at the ladder's 320 px rung and carry the
+intrinsic dimensions `LogoMarquee` already held. The audit scores 1 on all four
+baseline URLs. **Fixed.**
+
+`uses-responsive-images` is the photographic heroes and the project covers:
+191 KB of waste on the home page, 89 KB on a project page, 65 KB on `/quote/`,
+34 KB on a service page. These are rendered at one hard-coded width because the
+LCP preload in `lib/lcp-preload` has to match the rendered candidate set
+character for character — otherwise the browser downloads one image and
+displays another. So it is a measured pass over the image templates and the
+preload together, not a one-line change, and it overlaps D-01: the sources are
+the same upscaled AI PNGs, and real photography changes what the right ladder
+is. **Open.**
+
 ---
 
 ## 6. Deviations from the spec, and why

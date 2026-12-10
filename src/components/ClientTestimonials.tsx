@@ -1,6 +1,6 @@
 import { Link } from '../lib/navigation';
 import { cld } from '../lib/images';
-import projects from '../data/projects.json';
+import { projectSummaries as projects } from '../lib/projects-index';
 /** The three client thumbnails used to render `project.cover` untransformed:
  *  three w_1200 originals — 134 KB, 123 KB and 110 KB — into a 72px circle.
  *  367 KB, 8% of the homepage's weight, for three thumbnails, and the only
