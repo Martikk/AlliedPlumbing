@@ -1,0 +1,21 @@
+{
+  "id": "haro-1175",
+  "scope": [
+    "Commissioned a feasibility study and mechanical and electrical engineering design before the scope was fixed.",
+    "Installed two Viessmann Vitocrossal 200 CI2-1000 condensing boilers with MatriX cylinder premix burners, each rated 1,000,000 BTU/h at high fire and 100,000 BTU/h at low fire.",
+    "Added gas absorption heat pumps as a second stage, so the plant leads on the heat pumps and the boilers carry the peak.",
+    "Analysed and recorded combustion on both boilers at low and high fire, and filed the Technical Safety BC gas equipment and boiler commissioning form for each."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "A hybrid plant, designed before it was priced",
+  "overview": "An apartment building on Haro Street needed its heating plant replaced, and the owner wanted to know what electrification would cost before committing to another twenty years of gas. So the project started with a feasibility study and a mechanical and electrical engineering design rather than with equipment selection, and the answer it produced was a hybrid: two condensing boilers, and gas absorption heat pumps ahead of them.",
+  "approach": "Gas absorption heat pumps are uncommon in British Columbia, which is most of the reason the study came first. They extract heat from outdoor air like an electric heat pump but drive the cycle with gas rather than a compressor motor, so they raise seasonal efficiency without needing the electrical service upgrade a full electric conversion would have required in this building. The boilers carry the design-day load and the domestic hot water; the heat pumps carry the long mild shoulder seasons that make up most of a Vancouver heating year. The boilers themselves turn down ten to one, from 1,000,000 BTU/h to 100,000, which is what lets a plant this size follow a small load instead of short-cycling against it.",
+  "outcome": "Both boilers were started, combustion-tested at low and high fire and commissioned in February 2025, with the readings recorded on the Technical Safety BC commissioning form for each unit: carbon monoxide at 11 ppm, carbon dioxide at 8.2 per cent, oxygen at 6.1 per cent and combustion efficiency in the high eighties at high fire. That last figure is worth reading correctly — a condensing boiler measures in the high eighties when it is working hard, and the seasonal gain comes from the low-fire hours at low return-water temperature, which is exactly what the heat pumps and the ten-to-one turndown were specified to produce.",
+  "planning": [
+    "Fund the feasibility study and the engineering design as their own stage, before equipment is selected — utility incentive programmes often pay for this and it is the cheapest part of the project to get right.",
+    "Confirm the electrical service capacity early, because it decides whether a full electric conversion, a gas-driven heat pump or a hybrid is the realistic answer.",
+    "Agree how the two stages are sequenced, so the building has a working heating plant between them.",
+    "Record combustion readings on each unit at both fires at start-up, as the baseline every later service visit is compared against."
+  ],
+  "contractType": "Prime contractor"
+}

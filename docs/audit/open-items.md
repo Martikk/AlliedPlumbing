@@ -650,12 +650,10 @@ through four separate paths — `ProjectsBanner`, `ClientTestimonials`,
 imports for `HOME_SLIDES`. So the page shipped all thirty-five case studies, in
 full, to show four thumbnails and a count.
 
-The same fix as the blog corpus: `src/scripts/generate-projects-index.mjs`
+The same fix as the blog corpus: `src/scripts/generate-projects-data.mjs`
 derives `projects-index.json` — the fourteen fields a card, a derived figure or
-an image preload reads, 5.6 KB gzipped against 36.5 KB. Only `ProjectDetail`
-loads the full corpus, in its own route chunk, and `tests/content.test.mjs`
-fails the build if anything else imports it or `lib/projects`. Edit
-`projects.json`, then `npm run gen:projects`.
+an image preload reads, 5.6 KB gzipped against 36.5 KB. Edit `projects.json`,
+then `npm run gen:projects`.
 
 | Page | Before | After | Budget |
 |---|---|---|---|
@@ -667,13 +665,94 @@ fails the build if anything else imports it or `lib/projects`. Edit
 `/quote/` is 0.9 KB heavier because it now imports `lib/images` for the logo
 fix below, and 9.3 KB lighter in image bytes for it.
 
-One thing the fix made visible rather than solved: **the project page sits at
-142 KB of the 150 KB**, because the case-study template carries all thirty-five
-projects to render one. Two or three more write-ups put it over, and it will
-read as a content failure when it is a template one. Splitting `projects.json`
-per project behind a dynamic import is the fix; it has to be done with the
-prerender step in view, since `entry-server` renders these routes
-synchronously. **Open.**
+One thing that fix made visible rather than solved: **the project page sat at
+142 KB of the 150 KB**, because the case-study template carried all thirty-five
+projects to render one. That is now fixed too — see below.
+
+### The case-study page carries one case study — 10 December 2026
+
+The index took the corpus off the listing pages and left the template that
+actually renders a case study loading every one of them: `ProjectDetail` asked
+`lib/projects` for a slug, and `lib/projects` imported `projects.json` and
+searched the array. 142.8 KB of script against a 150 KB budget, 7 KB of room,
+and the six prose fields — `overview`, `scope`, `approach`, `planning`,
+`outcome`, `challenges` — are 108 KB of the corpus's 133 KB. Two or three more
+write-ups would have failed the build, and it would have read as a content
+problem when it was a template one.
+
+The same generator now writes the other half of the split: one record per
+project under `src/data/projects/`, holding `id` and every field the index does
+not carry. `lib/projects` reaches them through a lazy
+`import.meta.glob('../data/projects/*.json')` and imports exactly the one the
+route asks for — 0.8–2.3 KB gzipped, 1.8 KB for Ridgeview. The page merges the
+two halves: the facts box and the "More from our projects" picker read the
+index it already carries, the prose comes from the record. Nothing imports
+`projects.json` at runtime now; `lib/projects` still takes the case-study
+*type* from it, through a `typeof import(...)` query the compiler erases.
+
+| Page | Before | After | Budget |
+|---|---|---|---|
+| /projects/ridgeview/ | 142.8 KB | **116.8 KB** | 150 KB |
+| Home | 130.1 KB | **129.6 KB** | 150 KB |
+| /services/hvac/ | 108.1 KB | **108.2 KB** | 150 KB |
+| /quote/ | 103.4 KB | **103.5 KB** | 150 KB |
+
+Median of three runs, `transferSize` for `resourceType: "script"` in the
+`resource-summary` audit, both sides measured against `main` at `0e73050`.
+Transfer sizes were byte-identical across all three runs on every URL.
+
+The project page loses 26.0 KB: its route chunk drops from 42,659 to 8,156
+bytes, and it picks up the shared index at 6,264 and Ridgeview's record at
+2,277. The other three move by rounding. `related-projects` stopped being a
+chunk of its own — `lib/projects` no longer imports it, so Rollup folds its 752
+bytes into `projects-index`, which grows 175: that is the home page's 0.5 KB.
+Against it, the entry chunk measures 103 bytes more, which is the whole of what
+`/services/hvac/` and `/quote/` gain; nothing else on those two pages changed.
+
+What matters more than the figure is that it no longer moves with the content.
+A project page carries one record, so the thirty-sixth case study costs its own
+page ~2 KB and every other page about 160 bytes of index — not 4 KB on all of
+them. The sixteen write-ups of 30 November could not have produced a red budget
+through this path.
+
+**The prerender was the reason this had not been done.** `src/entry-server.tsx`
+renders each route twice: `renderToPipeableStream` first, which waits for
+`onAllReady`, then `renderToString`, which is synchronous. The first pass
+resolves and caches every suspended thing — the lazy route chunk, and now the
+record — so the second renders the loaded page from cache with no suspension.
+That is what makes the committed HTML the fully-loaded page, which it has to
+be: the client renders the same thing after hydration, and a difference is a
+hydration mismatch (React #418, the same class of problem that keeps the LCP
+`<link>` tags in `lib/lcp-preload` out of the component tree). `errors-in-console`
+is at `error` level in `lighthouserc.json`, so a mismatch fails the build; the
+four baseline URLs score 1 on it. On the client the record is a second chunk
+after the route chunk, inside the `<Suspense>` boundary that was already there
+for the first, and a boundary whose server HTML is complete keeps that HTML on
+screen while its children suspend — no fallback flash, no re-render.
+
+Moving between two case studies in the browser is the other suspension, and it
+behaves the same way for a different reason: React Router 7 wraps navigations
+in `startTransition`, so React holds the page you are on until the next
+project's record arrives rather than dropping to the fallback. Checked with the
+record chunk artificially stalled for two seconds — the Ridgeview page stayed
+up, the URL changed, and the West Vancouver Secondary page replaced it whole
+when the record landed. Nothing on the console, on first load or on navigation.
+
+If the cache were ever cold in the second pass, the route would render the
+Suspense fallback and `generate-sitemap.mjs` rejects any page whose HTML says
+"Loading…" or carries no `<h1>`. The failure mode is a failed build.
+
+Two guards in `tests/content.test.mjs`, both checked against deliberate
+breakage: the two halves must add back up to `projects.json` with every field
+in exactly one of them and no record left over for a project that has gone, and
+no module may reach the corpus or the records except `lib/projects`, whose glob
+must stay lazy — `eager: true` would inline all thirty-five again.
+
+Not done, and deliberately: the record is a second round trip after the route
+chunk, which a `modulepreload` written by the prerender would remove. It needs
+the built chunk's hashed filename out of the Vite manifest, and it buys
+interactivity a few hundred milliseconds on a page whose visible content is
+already prerendered and whose LCP image is already preloaded. **Fixed.**
 
 ### `unsized-images` and `uses-responsive-images` — both closed, one caveat
 

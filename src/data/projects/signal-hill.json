@@ -1,0 +1,23 @@
+{
+  "id": "signal-hill",
+  "scope": [
+    "Installed welded stainless steel schedule 40 distribution — 6-inch and 4-inch mains with welded elbows, tees, reducers and slip-on flanges.",
+    "Fitted eight 4-inch flanged gate valves so sections can be isolated without taking the school off water.",
+    "Added threaded outlets through the mains for instrumentation and smaller branches.",
+    "Installed seismic swivel supports, riser clamps, clevis hangers and deck brackets to carry and restrain the new pipe.",
+    "Insulated the distribution, and used schedule 80 PVC where the duty allowed it."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "A school that makes its own water",
+  "overview": "Signal Hill Elementary in Pemberton is supplied from wells rather than from a municipal main, which changes what a plumbing scope there has to be. A building on a city main inherits treated water and someone else’s responsibility for it. A building on its own wells owns the supply, the treatment and the pipe that carries it, and the pipe is where that difference shows.",
+  "approach": "The distribution is welded stainless steel, schedule 40, in 6-inch and 4-inch — not copper, not galvanised steel. Stainless gets specified on a well supply for a reason worth understanding even if you never see the pipe: groundwater is not treated municipal water, and depending on the aquifer it can carry iron, manganese, dissolved carbon dioxide or a low pH, any of which will work on copper or on the zinc in galvanised pipe over years rather than decades. Stainless is expensive at installation and indifferent to all of it. On a building that will be there for fifty years and cannot easily be re-piped around a timetable of school days, that trade is usually the right one.\n\nWelded joints follow from the same logic: fewer mechanical joints means fewer places to fail in a service nobody wants to shut down, and the slip-on flanges and gate valves are there so sections can be isolated for work without taking the school off water. The threaded outlets through the mains are for instrumentation and small branches — on a supply you own, you measure it.\n\nThe rest is what any pipe needs and a seismic zone insists on: swivel supports, riser clamps, clevis hangers and deck brackets, sized and placed rather than improvised. Pemberton is four hours up the corridor from the shop, so the material list was built and scheduled in advance instead of being ordered as the work found it.",
+  "outcome": "The school has welded stainless distribution carrying its own well water, isolatable in sections, instrumented, insulated and seismically restrained. It is the least glamorous kind of work on this site and among the longest-lived: pipe chosen for the water it will actually carry outlasts the people who specified it.",
+  "planning": [
+    "If your building is on a well rather than a main, have the water tested before the pipe is specified. The chemistry decides the material, and the material decides whether you are re-piping in fifteen years or in fifty.",
+    "Ask what a stainless distribution costs against copper over the building’s life rather than at installation. On a school the answer usually favours stainless; on a short-tenure building it may not.",
+    "Put isolation valves in by section, so a repair does not mean a building with no water on a school day.",
+    "Include the supports and seismic restraint in the scope and have them engineered. Pipe this size full of water is heavy, and improvised hangers are the part an inspector will find.",
+    "On a remote site, schedule the material list up front. There is no supply house down the road in Pemberton."
+  ],
+  "contractType": "Prime contractor"
+}

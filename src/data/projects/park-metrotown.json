@@ -1,0 +1,22 @@
+{
+  "id": "park-metrotown",
+  "scope": [
+    "Investigated a leaking domestic hot water storage heater in a 293-home high rise and established that the corrosion and the leak were inside the vessel rather than at the connections.",
+    "Reported that the installed model was discontinued and not compatible with an upgrade path, so a like-for-like replacement was not available.",
+    "Logged delivered domestic hot water temperature continuously for a week as part of the diagnosis rather than relying on a single reading.",
+    "Replaced the plant and reinstated domestic hot water for the building."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "A new building is not a safe building",
+  "overview": "A 293-home Burnaby high rise, not yet three years old, with two large storage water heaters in its mechanical room. One of them started leaking. By the time we were called the building had already had several short breakdowns across two winters, each one a night without hot water.",
+  "approach": "The first job was to find out where the water was coming from, because that answer decides everything after it. A leak at a connection is a repair. Corrosion through the vessel wall is not — it is the end of the tank, and no amount of work on the piping changes that. Here it was the second, and in a building that young.\n\nThe second finding mattered as much and was worse news: the installed model was no longer manufactured and had no upgrade path, so there was no like-for-like swap available. A council that expected to replace a tank discovered it was replacing an arrangement.\n\nWe logged delivered hot water temperature continuously for a week rather than taking a reading and forming a view. A week of data shows the overnight behaviour, the morning draw and whether the plant recovers between them, and none of that is visible in a spot check. On a domestic hot water complaint it is the cheapest diagnostic there is.\n\nWe do not publish the make, and that is deliberate. One building’s experience is not evidence about a manufacturer, the warranty discussion was the strata’s to have, and a contractor naming a manufacturer in a failure story is doing something other than reporting.",
+  "outcome": "The building has hot water and a plant that can be serviced and eventually replaced with parts that exist. The useful part of this story for any other council is the sequence rather than the outcome: find out whether the leak is in the vessel or at the connections, ask whether the installed model still has an upgrade path, and log a week of temperature before deciding anything.",
+  "planning": [
+    "When a tank leaks, establish first whether the water is coming from the vessel or from a connection. One is a repair and the other is a replacement, and the difference is not always visible from the puddle.",
+    "Ask whether your installed model is still manufactured and still has an upgrade path, before you need to know. A discontinued model turns a tank replacement into a plant replacement.",
+    "Log delivered temperature for a week rather than reading it once. The overnight behaviour and the morning recovery are where the answer usually is.",
+    "Do not assume a new building is a safe one. Vessel life is decided by water chemistry and treatment, not by the age of the certificate of occupancy.",
+    "Keep the warranty conversation separate from the engineering one, and have it in writing."
+  ],
+  "contractType": "Prime contractor"
+}

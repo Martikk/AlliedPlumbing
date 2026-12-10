@@ -1,0 +1,22 @@
+{
+  "id": "maple-creek",
+  "scope": [
+    "Replaced the heating plant with an IBC condensing boiler package.",
+    "Installed a Grundfos pumping package, a Caleffi low loss header for hydraulic separation, and new expansion and air separation.",
+    "Replaced the venting and the gas piping serving the plant, with new seismic restraint to current requirements.",
+    "Coordinated controls, electrical, insulation, sheet metal, welding and water treatment subtrades, and the district’s own hazardous materials work.",
+    "Closed out with testing and balancing, commissioning, record drawings and an operation and maintenance manual."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "Hydraulic separation is the part that decides whether it works",
+  "overview": "A boiler plant upgrade at a Coquitlam middle school: a condensing boiler package in place of the existing plant, with the pumping, separation, venting and gas supply that a condensing appliance needs and an older plant usually does not have.",
+  "approach": "The low loss header is the detail worth drawing attention to, because it is the one most often left out of a plant upgrade and the one that most often causes the complaints afterwards. A condensing boiler wants its own flow rate through its heat exchanger, and the building wants a different one; connect them directly and the boiler side either starves or pushes hot supply water back into its own return, which is one of the four reasons a new condensing boiler never condenses. A hydraulic separator lets the two sides run at their own flows, and it is cheap relative to the boilers it protects. Around it went the pumping package, expansion and air separation, new venting sized for a condensing appliance, seismic restraint, and the subtrades that a school plant always carries.",
+  "outcome": "The school received a condensing plant with its own pumping and hydraulic separation, new venting and gas supply, and a closeout package of balancing reports, commissioning records, record drawings and an operation and maintenance manual — which is the material the district’s own maintenance programme then runs from rather than starting with a fresh survey.",
+  "planning": [
+    "Decide where hydraulic separation goes before the boilers are selected, not after the pumps arrive.",
+    "Confirm which party holds the hazardous materials scope; on a school plant of this age it is rarely nothing.",
+    "Allow for seismic restraint to current requirements, which the plant being replaced will not have had.",
+    "Put testing, balancing, commissioning and the operation and maintenance manual in the contract rather than treating them as closeout paperwork."
+  ],
+  "contractType": "Prime contractor"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "halifax-7360",
+  "scope": [
+    "Removal of the failed boiler and installation of a new high-efficiency boiler.",
+    "New venting and valves.",
+    "Boiler integration and DDC reprogramming with the existing building management system."
+  ],
+  "heading": "A failed boiler, and a building system that had to recognise the new one",
+  "overview": "A heating boiler failed in an occupied rental building, which turns a capital decision into an emergency one: the owner needs heat back, and the choice of replacement is made in days rather than in a budget cycle.",
+  "approach": "The part of this job worth describing is the one that is invisible afterwards. The building already had a management system, and a new boiler dropped into it is a stranger — the staging, the outdoor reset, the alarms and the trends all have to be reprogrammed so the replacement behaves like the rest of the plant rather than like an appliance someone added.\n\nA boiler replaced without that work heats the building and reports nothing, which is how a second failure goes unnoticed until it is also an emergency. It is also why a like-for-like swap is rarely the cheapest option in a building that already has controls.\n\nNew venting and valves came with it, and the items found once the old boiler was out were priced as change orders as they arose rather than held to the end — on emergency work that is the only way an owner keeps sight of what the job will cost.",
+  "planning": [
+    "Emergency and planned boiler replacement.",
+    "Integration with an existing building management system.",
+    "Riser and valve renewal."
+  ],
+  "outcome": "The new high-efficiency boiler was commissioned and reprogrammed into the existing building management system, with new venting and valves, and the building had its heat back. The controls work means the plant reports on itself to the same system that watches everything else.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "",
+  "engineer": "",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "Loss of heat",
+      "text": "The failed boiler was replaced quickly to restore heat to residents."
+    },
+    {
+      "title": "An existing building management system",
+      "text": "The new boiler was programmed into the building management system and its points were commissioned."
+    },
+    {
+      "title": "Asbestos on related riser work",
+      "text": "On the separate riser valve project, materials were lab-tested before cutting, and hot and cold water shutdowns were announced to each building."
+    }
+  ]
+}

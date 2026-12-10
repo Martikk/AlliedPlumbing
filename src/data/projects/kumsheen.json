@@ -1,0 +1,23 @@
+{
+  "id": "kumsheen",
+  "scope": [
+    "Removed the existing rooftop units by crane and replaced them with a Samsung DVM S variable refrigerant flow heat pump system, with three outdoor units on a new concrete pad inside a chain link enclosure.",
+    "Installed refrigerant piping and insulation, new ductwork through the school including the gymnasium, and condensate drainage for the new equipment.",
+    "Rebuilt the electrical service to carry the new load, including a trench for electrical and telecommunications, removal of a pole, and concrete encasing of electrical through the crawlspace.",
+    "Carried out seismic restraint, roofing, architectural remediation, carpentry and ceiling work around the new services.",
+    "Closed out with testing and balancing, operation and maintenance manuals, record drawings and a manufacturer-witnessed start-up of the heat pump system."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "The heat pumps were the straightforward part",
+  "overview": "A school in Lytton, four hours up the Fraser Canyon from our shop, converted from rooftop gas-fired units to a variable refrigerant flow heat pump system. On paper it is an equipment swap. In practice the mechanical selection was the one part of this project that behaved predictably, and the two things that decided it were electrical capacity and distance.",
+  "approach": "Electrification is an electrical project wearing a mechanical hat, and this one shows what that means in a building that was never wired for it. Carrying the new heat pump load meant a trench for the electrical and telecommunications services, removing a pole, and encasing electrical in concrete through the crawlspace before a single fan coil could be energised — work with no mechanical content at all, on the critical path of a mechanical contract. The air side was substantial too: rooftop units craned off, new ductwork run through the school and the gymnasium, condensate drainage for equipment that now produces it, and the ceiling, carpentry and architectural remediation that follows ducting through an occupied school. Distance did the rest. A site this far out does not have a supply house or a second crew half an hour away, so the crew was accommodated on site for the duration, deliveries were planned rather than ordered, and the schedule carried its own contingency instead of borrowing from the next day.",
+  "outcome": "The school runs on heat pumps, with the electrical service that can carry them, new distribution through the building, and a closeout package of balancing reports, operation and maintenance manuals and record drawings. The start-up was run against Samsung’s own DVM S pre-start checklist and witnessed, which on a refrigerant system is what protects the warranty as much as it proves the installation. The district held the remediation and abatement scope, which is the normal division on a school project of this age and worth settling before a schedule is written rather than after.",
+  "planning": [
+    "Price the electrical scope before the mechanical one on any heat pump conversion — trenching, service capacity and distribution can exceed the equipment and they sit on the critical path.",
+    "Confirm what the new equipment needs that the old equipment did not: condensate drainage, pads, enclosures and structural support for outdoor units.",
+    "On a remote site, allow for crew accommodation, planned deliveries and a schedule contingency that does not depend on a nearby supply house.",
+    "Agree who holds remediation and abatement; on a school of this age it is rarely nobody.",
+    "Book the manufacturer-witnessed start-up into the programme, because on a refrigerant system it is a warranty condition rather than a formality."
+  ],
+  "contractType": "Prime contractor"
+}

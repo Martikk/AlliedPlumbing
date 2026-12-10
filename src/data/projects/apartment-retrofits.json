@@ -1,0 +1,26 @@
+{
+  "id": "apartment-retrofits",
+  "scope": [
+    "Lancaster House, 1320 Bute: a Viessmann Vitocrossal 300 CA3 at 2,500 MBH with a condensate neutralisation tank and a 150 psi pressure relief valve, quoted against a competing make so the owner could choose on more than price.",
+    "Peppertree, 320 Royal Avenue, New Westminster: a Viessmann CA3 plant with the chimney and flue venting run drawn before it was priced, a hazardous materials inspection, and the FortisBC rebate filed on the owner’s behalf.",
+    "Westcliff Arms: two Viessmann boilers with a new expansion tank, started up individually and declared to Technical Safety BC, with a written shutdown notice to residents.",
+    "1265 Beach Avenue: a three-boiler plant, each boiler commissioned and recorded on its own gas commissioning form.",
+    "1005 Jervis Street: a boiler retrofit with new pumps and boiler room pipe insulation.",
+    "Dover House, 5562 Balsam Street: a boiler retrofit with condensate handling submitted for review.",
+    "Essex House: a boiler replacement taken through permit, inspection and a manufacturer start-up checklist.",
+    "737 Carnarvon: a short-form mechanical contract with its change orders priced as they arose and a commissioning approval at the end."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "The same job, eight times, and what repeats",
+  "overview": "These eight are the ordinary work: apartment buildings in Vancouver’s West End and in New Westminster swapping atmospheric plant for condensing plant. They are on one page rather than eight because the engineering repeats, and what repeats is the useful part.",
+  "approach": "Four things come up in almost every one of them, and an owner who knows that in advance prices the job properly the first time.\n\n**The venting is the hard part, not the boiler.** A condensing appliance cannot use the chimney the old one used. At Peppertree the chimney and flue venting run was drawn before the work was priced, which is the right order: on a mid-rise with an existing masonry chimney, the route is what decides whether the job is straightforward.\n\n**Condensate has to go somewhere, and it is acidic.** A neutralisation tank went in at Lancaster House and condensate handling was submitted for review at Dover House. It is a small line item that gets left out of cheap quotes and then appears as a corroded drain three years later.\n\n**Residents have to be told.** Westcliff Arms had a written shutdown notice, which is not a courtesy — it is the difference between a planned outage and a building full of people phoning the manager.\n\n**Each boiler is commissioned on its own.** At 1265 Beach that meant three gas commissioning forms for three boilers rather than one form for a plant. The records are per appliance because the inspections are.\n\nOne more thing worth copying from Lancaster House: the retrofit was quoted with two different makes priced side by side, so the owner chose on service support and fit rather than on the number alone. Several of these ran through an energy consultancy acting for the building, which is a good sign in a strata — it means somebody independent wrote the scope.",
+  "outcome": "Eight buildings on condensing plant, each with venting designed rather than adapted, condensate handled, residents told in writing and every appliance commissioned and recorded on its own. Two of them collected a FortisBC rebate filed on the owner’s behalf.",
+  "planning": [
+    "Draw the venting route before the boiler is chosen. On an existing building it is the item most likely to change the price and the only one that cannot be worked around later.",
+    "Put condensate neutralisation in the scope. It is cheap now and a corroded drain later.",
+    "Ask for two makes priced side by side on a retrofit. The cheaper unit is not always the one with parts available in this province in five years.",
+    "Budget written notice to residents and a planned shutdown window, and treat them as part of the work rather than as overhead.",
+    "Expect a commissioning record per appliance, not per plant — that is how the inspections work, and it is what a future contractor will read."
+  ],
+  "contractType": "Prime contractor"
+}

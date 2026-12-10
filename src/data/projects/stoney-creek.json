@@ -1,0 +1,22 @@
+{
+  "id": "stoney-creek",
+  "scope": [
+    "Replaced the heating plant with four boilers on a new boiler rack, the boilers pre-purchased by the district.",
+    "Installed Grundfos boiler circulators and five Armstrong system pumps, with a 400 litre expansion tank.",
+    "Built a new concrete equipment pad, new venting, a new chimney cap and new gas piping to the plant.",
+    "Carried out asbestos abatement and seismic restraint, and coordinated controls, electrical, insulation and water treatment subtrades.",
+    "Closed out with testing and balancing, record drawings and commissioning."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "Four boilers, and everything around them",
+  "overview": "A heating plant replacement at a Burnaby community school. The district pre-purchased the four boilers, which is common on a school capital project and which changes a contractor’s job rather than shrinking it: everything the boilers connect to still has to be designed, built and proved.",
+  "approach": "Four smaller boilers rather than one or two large ones is a deliberate choice in a school. The building’s heating load swings between an empty summer, a mild shoulder season and a design-day morning, and a plant that can stage down to a quarter of its capacity follows that curve instead of cycling against it. What follows from the choice is work: a rack to carry them, circulators on each boiler and five system pumps, expansion control sized for the new volume, a new concrete pad, and venting and a chimney cap suited to the new appliances. Asbestos abatement came first, as it usually does in a plant of this age, and grooved couplings were accepted in place of welded joints, which shortens hot work inside an occupied school.",
+  "outcome": "The school received a four boiler plant with its own pumping, expansion, venting and gas supply, abated and seismically restrained, with balancing and commissioning records and record drawings at handover. Each boiler can be isolated for service without the building losing heat, which on a four boiler plant is the practical return on having chosen four.",
+  "planning": [
+    "Settle who buys the boilers early — a district purchase changes lead times, warranty administration and who carries a delivery delay.",
+    "Survey for hazardous materials before the schedule is written; abatement in a plant room of this age is the normal case.",
+    "Allow for a new pad, new venting and a new chimney cap: four condensing appliances rarely reuse the old plant’s flue.",
+    "Agree whether grooved couplings are acceptable, because hot work inside an occupied school is a scheduling constraint as much as a technical one."
+  ],
+  "contractType": "Prime contractor"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ridgeview",
+  "scope": [
+    "Converted 12 classrooms from convectors and radiators to unit ventilators.",
+    "Upgraded the boiler plant with six IBC boilers, and installed rooftop equipment and new hydronic piping.",
+    "Added air handling for the gymnasium, with reheat coils, fluid coils, pumps and expansion tanks.",
+    "Installed the grilles, registers, diffusers, louvers, motorised dampers, relief hood and fan for the new distribution.",
+    "Integrated the work with the school’s Trane controls.",
+    "Handed over a complete mechanical operations and maintenance manual, indexed and sectioned."
+  ],
+  "imageCaption": "From the Allied mechanical services media library.",
+  "heading": "Two phases, and the turnover package that closed them",
+  "overview": "Ridgeview Elementary’s HVAC upgrade ran in two phases. One brought a six-boiler plant and converted 12 classrooms from convectors and radiators to unit ventilators. The other added air handling for the gymnasium, reheat coils, pumps and expansion tanks, and the grilles, diffusers, louvers, motorised dampers and relief hood that go with new air distribution.",
+  "approach": "Converting classrooms from convectors and radiators to unit ventilators changes what the room gets, not just how it is heated. A convector moves room air past a hot surface; a unit ventilator brings outdoor air in, filters it and tempers it. In a classroom that is the difference between warm stale air and warm fresh air, and it is why this kind of conversion keeps appearing in school capital plans. It also changes the plant: 12 new ventilators drawing outdoor air is a different load profile from twelve radiators, which is part of why the heating plant was renewed in the same programme.\n\nThe gymnasium is its own problem. A gym is a single large volume with an occupancy that goes from nobody to a full assembly and back inside an hour, which is a load no classroom unit is built for, so it gets its own air handling and its own reheat.",
+  "outcome": "The school received its plant, its classroom ventilation, its gymnasium air handling and a turnover package that is worth listing, because it is what a district is actually buying when it asks for closeout documents: the letter of warranty and the WorkSafeBC clearance letter; the list of the design team, contractors and suppliers; maintenance and lubrication guidelines and a written description of the mechanical systems; the air and water balance report, the commissioning reports, the controls report, the hydrostatic test reports and the start-up reports; the valve schedule and the seismic schedules; approved shop drawings for the air handling units, unit ventilators, fans, sheet metal, reheat coils, pumps and expansion tanks; and the equipment manuals. A building with that on a shelf can be maintained and re-tendered from records. A building without it gets surveyed again by whoever comes next, and pays for it.",
+  "planning": [
+    "Treat a convector-to-unit-ventilator conversion as a ventilation project, not a heating one. The room gains outdoor air, and the plant sees a different load because of it.",
+    "Give the gymnasium its own air handling and reheat. Its occupancy swing is nothing like a classroom’s and no classroom unit will hold it.",
+    "Specify the turnover package by its index, section by section, before the work starts. Asking for “O&M manuals” at the end produces a binder; asking for an index produces records.",
+    "Require the valve schedule and the seismic schedules in that package. They are the two documents a later contractor cannot reconstruct without opening ceilings.",
+    "Name the controls platform the school already runs in the contract, so integration is a point list rather than a negotiation."
+  ],
+  "contractType": "Prime contractor",
+  "engineer": "SMcN Consulting Inc.",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [],
+  "crew": "6–10 Allied, 15–20 subtrade"
+}

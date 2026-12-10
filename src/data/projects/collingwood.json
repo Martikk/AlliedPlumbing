@@ -1,0 +1,46 @@
+{
+  "id": "collingwood",
+  "scope": [
+    "New air-cooled chiller set by crane, with chilled-water piping and pumps.",
+    "New cooling coils in two air handling units.",
+    "DDC controls integration of the chiller with the building automation system."
+  ],
+  "heading": "Cooling for the Parent Wing",
+  "overview": "The Parent Wing needed reliable summer cooling without disrupting a busy campus. The work was phased so that the main installation and startup landed in the summer break.",
+  "approach": "Allied coordinated structural and architectural work, insulation, electrical and controls subtrades, and planned boiler and electrical shutdowns with the school. Controls components were expedited by air freight to protect the startup date. Allied obtained the refrigeration permit and completed testing, adjusting and balancing before startup.",
+  "planning": [
+    "Summer-break scheduling for chiller installations.",
+    "Crane, shutdown and permit planning on an active campus.",
+    "Commissioning and operator training at handover."
+  ],
+  "projectManager": "Alex Martishyn",
+  "outcome": "The chiller was started and commissioned, the system was balanced, and school operations staff received an owner demonstration and a seasonal shutdown procedure.",
+  "imageCaption": "Illustrative image from the Allied mechanical services media library; project-specific photography to follow.",
+  "contractType": "",
+  "engineer": "",
+  "valueRange": "",
+  "duration": "",
+  "challenge": "",
+  "result": "",
+  "gallery": [],
+  "quote": null,
+  "imageAlt": "",
+  "challenges": [
+    {
+      "title": "A fixed summer startup date",
+      "text": "Allied closed every pre-startup item and booked balancing in advance, so the chiller started on schedule."
+    },
+    {
+      "title": "Late controls components",
+      "text": "Parts were moved to air freight under an agreed change order to protect the startup."
+    },
+    {
+      "title": "Welding near a live heating system",
+      "text": "A planned boiler shutdown was arranged with the school before tie-ins."
+    },
+    {
+      "title": "Envelope details at pipe penetrations",
+      "text": "After the envelope consultant’s review, membrane details behind the cladding were corrected and documented with photographs."
+    }
+  ]
+}
