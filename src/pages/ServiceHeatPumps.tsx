@@ -31,7 +31,7 @@ export default function ServiceHeatPumps() {
       // The photography plan earmarks a heat pump array (prompts H4 and PC3)
       // for this page. Until it exists this reuses the rooftop frame the HVAC
       // page carries, rather than adding a seventh image to replace later.
-      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760065876/Allied/3_gk4dl8.png"
+      heroImg="https://res.cloudinary.com/dzytbkc5l/image/upload/v1760065876/Allied/3_gk4dl8.png"
       highlights={[]}
       bullets={[
         'Feasibility walkthrough, with a budget estimate for a hybrid and a full-electric option side by side',

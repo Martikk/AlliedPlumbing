@@ -1,4 +1,4 @@
-import { responsiveImage, imageCandidates } from './images';
+import { responsiveImage, imageCandidates, projectCover } from './images';
 // Teaser indexes, not the full corpora: Home.tsx imports HOME_SLIDES from
 // this file, so anything imported here lands in the home page's bundle
 // (B-08). Both indexes carry every field the preloads need — a cover URL and
@@ -50,9 +50,14 @@ export function preloadsFor(path: string): Preload[] {
   }
 
   if (path.startsWith('/projects/')) {
-    // ProjectDetail renders `project.cover` untransformed.
+    // Both this and the <img> in ProjectDetail come out of `projectCover`, so
+    // the preloaded candidate set is the rendered one by construction. It used
+    // to be `{ href: project.cover }` against an <img> rendering the same raw
+    // URL — they agreed, but only because neither was sized.
     const project = findProjectSummary(path.slice('/projects/'.length));
-    return project ? [{ href: project.cover }] : [];
+    if (!project) return [];
+    const cover = projectCover(project.cover);
+    return [{ srcset: cover.srcSet, sizes: cover.sizes }];
   }
 
   if (path.startsWith('/blog/')) {
