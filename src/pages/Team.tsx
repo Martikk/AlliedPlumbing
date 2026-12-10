@@ -48,7 +48,7 @@ export default function Team() {
       </div>
     </div>
 
-    <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">{withPhoto.map(member => <article key={member.name} className="border-t border-slate-300 pt-6">{member.image ? <img src={responsiveImage(member.image, 768)} srcSet={imageCandidates(member.image)} sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 100vw" alt={member.name} width={600} height={600} loading="lazy" className="aspect-[4/5] w-full object-cover object-top rounded-2xl clip-tilt mb-6" /> : null}
+    <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">{withPhoto.map(member => <article key={member.name} className="border-t border-slate-300 pt-6">{member.image ? <img src={responsiveImage(member.image, 768)} srcSet={imageCandidates(member.image)} sizes="(min-width: 1024px) 360px, (min-width: 768px) 45vw, 100vw" alt={member.name} width={600} height={750} loading="lazy" className="aspect-[4/5] w-full object-cover object-top rounded-2xl clip-tilt mb-6" /> : null}
       <h2 className="text-2xl font-bold">{member.name}</h2><p className="mt-2 font-semibold text-slate-800">{member.role}</p><p className="mt-4 max-w-prose leading-relaxed text-slate-700">{member.bio}</p><h3 className="mt-5 text-sm font-bold text-slate-900">Areas of responsibility</h3><p className="mt-2 text-sm leading-relaxed text-slate-700">{member.focus}</p>{member.credentials.length > 0 && <ul className="mt-4 list-disc pl-5 space-y-1 text-sm text-slate-700">{member.credentials.map(credential => <li key={credential}>{credential}</li>)}</ul>}</article>)}</div>
 
     <div className="mt-14 max-w-3xl border-t border-slate-200 pt-8">

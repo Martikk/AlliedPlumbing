@@ -16,6 +16,18 @@ The plan below is a complete replacement set: **45 prompts, one per slot**, at
 the aspect ratio the code actually renders. Two of them (PC9, PC10) were added
 on 30 November for work the original list did not anticipate.
 
+**Superseded in part, 7 December 2026.** This page assumed the project covers
+had to be generated because no photographs existed. They do exist. The Allied
+Dropbox archive holds **27,291 photographs across 300 project folders** under
+`7 - PROJECTS/`, and **30 of the 35 projects on the site have their own
+folder** — Crosstown 369, Collingwood 329, Capilano Birch 297, Halifax 403,
+Signal Hill 266, Jervis 275. The per-project map, with the folder path and
+photo count for each, is in `docs/image-sources-and-prompts-2026-12-07.md`.
+Section 3.5 below therefore applies only to the five projects with no folder.
+Everything else on this page — services, home hero, approach cards, page
+heroes, article headers — still stands. The team portraits are in
+`docs/team-photos-2026-12-07.md`.
+
 ---
 
 ## 1. What may be generated, and what may not
@@ -217,6 +229,12 @@ Two subjects are added below for work the original eight did not anticipate:
 a repipe and a stainless well-water distribution. Every project on the site is
 assigned.
 
+**7 December 2026:** thirty of these thirty-five now have real photographs in
+the archive, so the assignments below are a fallback, not the plan. Only
+`apartment-retrofits`, `chesterfield`, `sd48-office`, `capilano-alder` and
+`howe-sound` have nothing to draw on. `apartment-retrofits` is correctly
+generic — the page is about a group of buildings rather than one job.
+
 | Prompt | Projects |
 |---|---|
 | PC1 school boiler plant | `glenayre`, `herbert-spencer`, `nestor`, `ridgeview`, `maple-creek`, `stoney-creek` |
@@ -392,7 +410,10 @@ set lands.
 ## 5. For real photographs, when they exist
 
 A real photograph of a real project beats every prompt on this page, and the
-nineteen project covers are the slots where it actually matters. Minimum
+thirty-five project covers are the slots where it actually matters. **They
+exist** — see the note at the top of this page and the per-project map in
+`docs/image-sources-and-prompts-2026-12-07.md`. What follows applies to
+selecting from that archive as much as to shooting anew. Minimum
 useful set per case: **one wide establishing frame, two details, one building
 context, one work-in-progress frame.** Before-and-after only with a genuine
 pair from the same position.
@@ -408,8 +429,11 @@ attached. Never use it to invent an object:
 
 > Edit the supplied documentary photograph for the Allied Plumbing website. Preserve the exact equipment, quantities, piping routes, labels, building geometry and visible installation condition. Correct white balance, exposure, lens distortion and vertical perspective. Reduce sensor noise without removing technical detail. Do not add, remove, replace or finish any equipment. Do not change safety conditions or make unfinished work appear complete. Produce a natural editorial photograph, not a cinematic render. Crop to 4:5 with room around the equipment for the angled website mask. No added text, badges or logos.
 
-**Portraits** — the same, with the real portrait attached. Three of the six
-team members have no photograph at all:
+**Portraits** — the same, with the real portrait attached. Seven of the ten
+team members have no photograph at all, and the archive holds none: the
+résumés saved as JPG in `Corporate Organization and Management Structure/CV/`
+are not photographs of anybody. All seven have to be taken. The shoot brief is
+in `docs/team-photos-2026-12-07.md`:
 
 > Create a polished editorial crop of the supplied real portrait of [NAME] for Allied Plumbing. Preserve the person's identity, facial structure, age, skin texture and expression. Natural soft daylight, neutral charcoal or softly blurred workshop background, realistic colour. Head and shoulders fully visible with generous space above the hair and at both sides. Vertical 4:5 composition, eye level, professional and approachable. Do not change the person's face, invent credentials, add a uniform or generate a different person. No text or logo.
 
@@ -424,8 +448,12 @@ team members have no photograph at all:
 3. The four home hero slides. H1 is the LCP image of the site.
 4. The twelve article headers, which replace a visible placeholder and a
    caption admitting it.
-5. The eight project covers, captions left in place.
+5. The project covers. **Changed 7 December 2026:** select from the archive
+   for the thirty that have a folder; generate only the four that do not, with
+   the caption left in place.
 6. The page heroes and the call-to-action band.
-7. Three real team portraits and one real team photograph — the only items on
-   this page that cannot be generated at all, and the reason to book a
-   photographer rather than only prompt.
+7. Seven real team portraits — the only items on this page that cannot be
+   generated at all. One twenty-minute session with a phone covers all seven;
+   see `docs/team-photos-2026-12-07.md`. Replacing Nick Fedele's photograph,
+   which is a holiday snapshot and sits on the home page, comes before
+   everything else on this list.
