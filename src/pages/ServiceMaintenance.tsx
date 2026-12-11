@@ -203,10 +203,11 @@ export default function ServiceMaintenance() {
             </a>
             . Send the equipment list if you have one and the building&rsquo;s age if you do
             not, and the first conversation is about what is in the building rather than
-            about us. The scope behind the price comes from the division manager for the
-            trade &mdash; Kyle Ellis for plumbing, heating and boiler plant, Liam Dillon for
-            HVAC and refrigeration &mdash; because the person who replaces a plant is the
-            person who knows what it needs looking at.
+            about us. The scope behind the price comes from the service manager for the
+            trade &mdash; Cory Kessler for plumbing, heating and boiler plant, Samuel Mason
+            for HVAC and refrigeration, and Kyle Ellis for anything on Vancouver Island
+            &mdash; because the person who replaces a plant is the person who knows what it
+            needs looking at.
           </p>
           <h3 className="pt-2 text-xl font-bold">The records belong to the building</h3>
           <p className="text-slate-700 leading-relaxed">

@@ -8,10 +8,20 @@ export const EMAIL_QUOTE = 'quote@allied-plumbing.ca';
 /** The named estimating contact for bidders lists, given by Allied on
  *  30 November 2026. A prequalification administrator wants a person, not a
  *  shared inbox, and this is the one place that name and address are written
- *  down, so a change of estimator is one edit rather than a search. */
+ *  down, so a change of estimator is one edit rather than a search.
+ *
+ *  The title was 'HVAC/R Manager', taken from a commissioning report in the
+ *  project folder. Allied's organisational chart of 9 December 2026 makes him
+ *  Senior Project Manager, and an org chart the company maintains outranks a
+ *  title typed into one report, so this now matches `data/team.json`. A reader
+ *  who meets him on /rfp and on /team must meet the same job both times.
+ *
+ *  Who the contact should be is a separate question from what his title is:
+ *  Allied named Liam on 30 November 2026 and that stands until Allied says
+ *  otherwise. */
 export const ESTIMATING = {
   name: 'Liam Dillon',
-  role: 'HVAC/R Manager',
+  role: 'Senior Project Manager',
   email: 'l.dillon@allied-plumbing.ca',
 } as const;
 
@@ -22,7 +32,7 @@ export const ESTIMATING = {
  *  accounting function is Arshia Khoshkoo's, and the two titles are one letter
  *  and a whole different job apart. Account Manager here means sales: Nick
  *  brings in the work and prices the programme, and the scope behind the price
- *  is the division manager's, which is why the maintenance page now says the
+ *  is the service manager's, which is why the maintenance page now says the
  *  programme is priced and set up by Nick rather than written by Nick.
  *  `data/team.json` carries the same title and a test holds the two together.
  *  Liam carries a title because a commissioning report in the project folder

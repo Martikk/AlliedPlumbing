@@ -22,24 +22,45 @@
   },
   {
     "name": "Liam Dillon",
-    "role": "Projects Division Manager",
-    "bio": "Leads project planning, estimating and delivery, with experience in HVAC/R service, VRF installations and commercial mechanical systems.",
+    "role": "Senior Project Manager",
+    "bio": "Oversees every Allied project and the staff who run them — the projects division manager and the project foremen — carrying delivery, budgets, schedules, quality and safety across all of them. Came up through HVAC/R service, VRF installations and commercial mechanical plant.",
     "credentials": [
       "HVAC/R Red Seal endorsement",
       "Gasfitter Class B"
     ],
-    "focus": "Project planning, estimating and HVAC/R delivery.",
+    "focus": "Project delivery, budgets, schedules and quality across all projects.",
     "image": "https://res.cloudinary.com/dzytbkc5l/image/upload/f_auto,q_auto,c_limit,w_1200/v1760077510/Allied/Screenshot_2025-10-09_at_11.24.44_PM_vxwyr2.png"
   },
   {
     "name": "Kyle Ellis",
-    "role": "Plumbing Division Manager",
-    "bio": "Oversees plumbing installations, service and upgrades, including boiler plants, domestic hot water systems, permits and subcontractor coordination.",
+    "role": "Island Manager",
+    "bio": "Runs Allied's Vancouver Island operations: service and project work, field personnel and resources. Came to it from boiler plant replacements on the mainland — Gilmore, Brackendale and Herbert Spencer among them — and from plumbing and gasfitting in buildings up to 28 storeys before Allied.",
     "credentials": [
       "Red Seal Plumber",
       "Gasfitter Class B"
     ],
-    "focus": "Plumbing installations, service and plant upgrades.",
+    "focus": "Island service and project operations, field crews and resources.",
+    "image": null
+  },
+  {
+    "name": "Cory Kessler",
+    "role": "Plumbing and Heating Service Manager (Mainland)",
+    "bio": "Twenty-five years in commercial plumbing, gas fitting and service, and a department head before joining Allied in 2026. Runs mainland plumbing and heating service: technician workloads, the technical calls that come back up the line, and the quotes for repairs and equipment replacement.",
+    "credentials": [
+      "Red Seal Plumber",
+      "Gasfitter Class B"
+    ],
+    "focus": "Mainland plumbing and heating service, technician workloads and replacement quotes.",
+    "image": null
+  },
+  {
+    "name": "Samuel Mason",
+    "role": "HVAC Service Manager (Mainland)",
+    "bio": "Ten years in technical trades, five of them on commercial and industrial HVAC/R — VRF systems, chillers, and the diagnostics that decide whether a unit is repaired or replaced. Joined Allied in 2026 to run mainland HVAC service alongside the dispatchers and project managers.",
+    "credentials": [
+      "Red Seal Refrigeration and Air Conditioning Mechanic"
+    ],
+    "focus": "Mainland HVAC and refrigeration service, diagnostics and replacement quotes.",
     "image": null
   },
   {
@@ -54,31 +75,19 @@
     "image": null
   },
   {
-    "name": "Hugh Petticrew",
-    "role": "Site Foreperson, HVAC",
-    "bio": "Leads HVAC and refrigeration work on site, from equipment setting and refrigerant piping through to commissioning — and holds the gas tickets to permit and fire the plant without calling anyone in.",
-    "credentials": [
-      "Red Seal Refrigeration and Air Conditioning Mechanic",
-      "Gasfitter Class A",
-      "Gasfitter Class B"
-    ],
-    "focus": "HVAC and refrigeration installation, permitting and commissioning.",
-    "image": null
-  },
-  {
-    "name": "George Tsigov",
+    "name": "Damian Tylewski",
     "role": "Project Foreman",
-    "bio": "Runs site supervision on plant replacements: daily crew supervision, trade coordination, shutdowns and tie-ins, pressure testing and start-up.",
+    "bio": "With Allied since 2025, lead hand from April 2026 and project foreman since. Supervises field technicians on mechanical retrofit and construction work, trains new technicians on company procedures and inspection requirements, and coordinates material and task allocation on site.",
     "credentials": [
-      "Red Seal Plumber",
-      "Gasfitter Class B"
+      "Gasfitter Class B",
+      "Cross connection control ticket"
     ],
-    "focus": "Site supervision, shutdowns, tie-ins and start-up.",
+    "focus": "Site supervision, technician training and task coordination on retrofit projects.",
     "image": null
   },
   {
     "name": "Alex Martishyn",
-    "role": "Project Manager and Estimator",
+    "role": "Projects Division Manager",
     "bio": "Fourteen years in mechanical and plumbing work, eight of them on the tools as a plumber before moving into project management. Runs retrofits from estimate and tender through procurement, RFIs and change orders to startup, commissioning and O&M — mostly occupied schools and campus buildings, where the sequence matters as much as the scope.",
     "credentials": [
       "Red Seal Plumber",

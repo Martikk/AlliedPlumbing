@@ -80,6 +80,13 @@ no headshot folder, no marketing folder, nothing under OneDrive.
 So all seven have to be taken. The good news is that the bar is low and you can clear it in
 one session.
 
+> **Updated 10 December 2026 — five, not seven.** Hugh Petticrew and George Tsigov have come
+> off the team page. Allied's organisational chart of 9 December 2026 does not carry either
+> of them, and Allied confirmed they should go, so nobody should be booked for a portrait on
+> the strength of the table above. Three of the remaining titles changed the same day: Kyle
+> Ellis is Island Manager, Liam Dillon is Senior Project Manager, Alex Martishyn is Projects
+> Division Manager. The table is left as the 7 December record rather than rewritten over.
+
 ### The shoot — twenty minutes, one phone
 
 **Setup.** One wall, one light source, everybody in front of it. A north-facing window, an
