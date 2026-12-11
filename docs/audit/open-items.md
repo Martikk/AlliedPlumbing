@@ -27,7 +27,7 @@ Source: *alliedplumbing.ca — Full Website Audit & Developer Spec*, 2026-11-22.
 | Q6 | Can Allied state an emergency response time or coverage radius? | Nowhere states one today, deliberately | H-06 |
 | Q7 | Is `allied-plumbing.ca` owned and staying as the email domain? Does it redirect? | DNS — the site is `alliedplumbing.ca`, emails are `allied-plumbing.ca` | I-08 |
 | Q8 | Budget for a half-day photo shoot and for call tracking | — | D-01, J-03 |
-| Q9 | Who has DNS and GA4 admin access? | Hosting is **AWS Amplify**, not Vercel or Netlify — the audit assumed otherwise | A-01, J-01 |
+| Q9 | Who has DNS and GA4 admin access? | Hosting, DNS and mail are all **Cloudflare** since December 2026 — not Vercel or Netlify as the audit assumed, and no longer AWS Amplify as the November answer read. Still open: who holds the Cloudflare and GA4 admin accounts | A-01, J-01 |
 | Q10 | 1501 Haro Street (Paul Plaza): ~~who was the client~~, what boiler went in, and when? **Partly answered, 30 November 2026** — the work agreement in `5-Projects - Complete/6-2025/1501 Haro` names **Starlight Investments CDN AM Group GP LP** as the manager acting for the owner, dated **6 April 2026**, for a heating boiler replacement. Still unknown: the equipment, which sits in the contract documents (Schedule A) rather than the project folder, and the completion date — the agreement is dated 2026 while the folder files it under 2025, so the folder year is not reliable evidence of completion here. **Still held back, and now for a second reason**: Starlight is the same owner whose name was withheld for `jervis` and `halifax-7360`, so naming them on a new page would contradict that decision. Needs consent to name plus the equipment. | A new entry in `src/data/projects.json`, plus `/projects/<id>` in `src/data/seo.json` | the 1501 Haro project story, still held back |
 | Q11 | Is École Glenayre in Port Moody? | `src/data/projects.json` → `glenayre.location`, which still reads the published "British Columbia" | nothing; it is vague rather than wrong |
 | Q12 | Is ICBC a client on some other building? | `/clients` description in `src/data/seo.json`, which named them for 456 West 5th | nothing; the name was removed, not replaced |
@@ -209,7 +209,11 @@ Both are small. It needs Allied's answer on who the site is for.
      `npm run deploy:backend`.
   It fails open: if Cloudflare is unreachable the enquiry still goes through,
   because a CAPTCHA provider being down is not a reason to drop a real lead.
-- **customHttp.yml** — Amplify reads it on the next deploy. Verify with
+- **Response headers — closed, December 2026.** This item waited on Amplify
+  reading `customHttp.yml` on its next deploy. The move to Cloudflare Pages
+  settled it: the policy now lives in `public/_headers`, which the build copies
+  into `dist/`, and it was checked against the live responses on 2026-12-10.
+  `customHttp.yml` is deleted. Re-verify the same way:
   `curl -sI https://www.alliedplumbing.ca/assets/<hashed>.js | grep -i cache`.
 
 ---
@@ -220,7 +224,7 @@ Both are small. It needs Allied's answer on who the site is for.
 
 | Ticket | What shipped |
 |---|---|
-| **A-01** | *Verified, no change needed*: the apex already 301s to `www`, and a missing trailing slash already 301s once. The audit's finding was stale. |
+| **A-01** | *Verified, no change needed*: the apex already 301s to `www`, and a missing trailing slash already 301s once. The audit's finding was stale. Since December 2026 the apex 301 is a Cloudflare Dynamic Redirect rule, set in the dashboard — there is no file in this repository to look for. |
 | **A-02** | One `Head` owns the tags; the canonical is built from the route, never from `window.location`. All 51 routes: title ≤ 60, description 120–155, both unique. `npm run check:head` enforces it in CI. |
 | **A-03** | Sitemap `lastmod` from each content file's last commit, not the build clock. `priority` and `changefreq` dropped. |
 | **A-04** | The two Herbert Spencer pages are different scopes, so each has a distinct title and they cross-link. |
@@ -229,7 +233,7 @@ Both are small. It needs Allied's answer on who the site is for.
 | **B-01** | The 539 KB Cloudinary favicon is replaced by a local set — **589 B** on first load, ~16 KB in total. *An `icon.svg` still needs the vector logo (Q1).* |
 | **B-03** | One Cloudinary helper; `q_auto` for photos and `q_auto:eco` only under 400 px. |
 | **B-06** | gtag loads after consent **and** on idle. The careers iframe mounts within 600 px of the viewport. The map on `/quote/` mounts within 400 px — it used to pull ~187 KB of Maps JavaScript on first paint. |
-| **B-07** | `customHttp.yml`: immutable caching for hashed assets, revalidated HTML, HSTS, nosniff, Referrer-Policy, Permissions-Policy. |
+| **B-07** | Immutable caching for hashed assets, revalidated HTML, HSTS, nosniff, Referrer-Policy, Permissions-Policy. Shipped in `customHttp.yml` on Amplify; carried over to `public/_headers` on Cloudflare Pages in December 2026. |
 | **B-08** | `lighthouserc.json` plus a GitHub workflow running lint, build, tests, the head check and Lighthouse. |
 | **E-07** | Every phone link is `tel:+16047311000`; the visible text stays `604-731-1000`. Several were dash-formatted, which is not valid E.164. |
 | **H-01** | The cross-origin Apps Script iframe is replaced by one native form with branching fields, inline and summarised errors, honeypot, minimum fill time, `?type=` / `?service=` prefill and a `generate_lead` event. `apps-script/Code.gs` gained a matching `doPost`. |
@@ -576,7 +580,8 @@ article has been through a named technical reviewer.
 ## 5. Measured result
 
 Lighthouse 12, headless Chrome. **Before** is the live site over the Amplify
-CDN on 2026-11-22. **After** is the current build — original design, non-visual
+CDN on 2026-11-22 — the host at the time; the site moved to Cloudflare Pages in
+December 2026. **After** is the current build — original design, non-visual
 audit work kept — on a local static server, so the network path is *slower*
 than production and these figures understate what the CDN will give. Images
 come from Cloudinary in both.
@@ -846,10 +851,11 @@ makes D-01 a sharpness item on desktop as well as the LCP item it already was.
   server, with the same rules, and `tests/enquiry.test.mjs` locks the field
   matrix to the audit's own table.
 - **Serverless endpoint (H-01 step 3)** — the spec assumes Vercel or Netlify.
-  Hosting is AWS Amplify, which serves static files only, and the Apps Script
-  backend already does validation, dedupe, reference numbers, private Drive
-  storage with retention, and mail. So the form POSTs to a new `doPost` there
-  rather than to a new Lambda.
+  Hosting is Cloudflare Pages, which serves static files only, and the Apps
+  Script backend already does validation, dedupe, reference numbers, private
+  Drive storage with retention, and mail. So the form POSTs to a new `doPost`
+  there rather than to a new serverless function. (The same held on AWS
+  Amplify, where this was decided in November 2026.)
 - **Organisation `@id`** — kept as `#business`, not the spec's `#org`, so the
   `publisher` references already in the build keep resolving.
 - **Careers form** — still the Apps Script iframe. It owns the résumé upload
