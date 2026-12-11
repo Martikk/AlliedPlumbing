@@ -994,25 +994,37 @@ test('the engineer credit renders where there is one and nowhere else', () => {
   }
 });
 
-/** The tenth school district, and the three kinds of evidence behind the
+/** The eleventh school district, and the three kinds of evidence behind the
  *  published figure.
  *
  *  Allied confirmed on 30 November 2026 that the SD63 project was theirs and
- *  the folder is simply lost, so the figure goes from nine to ten. Saanich is
- *  the only entry resting on Allied's word alone, and it is marked that way
- *  in the data rather than being quietly mixed in with the ones a reader can
- *  check. */
-test('the school district figure is ten, and says what each one rests on', () => {
+ *  the folder is simply lost, so the figure went from nine to ten. SD44 North
+ *  Vancouver is the eleventh, and it arrives from Allied's own Attachment B
+ *  prequalification questionnaire of 9 December 2026: the Capilano and
+ *  Queensbury Elementary ventilation upgrades, $378,694, November 2021. There
+ *  is no folder and no project page behind it either, so like Saanich it is
+ *  marked 'stated' in the data rather than being quietly mixed in with the
+ *  ones a reader can check.
+ *
+ *  Two of the eleven now rest on Allied's word. If that count keeps growing
+ *  the honest fix is a folder or a page for one of them, not another
+ *  'stated'. */
+test('the school district figure is eleven, and says what each one rests on', () => {
   const figures = JSON.parse(readFileSync('src/data/company-figures.json', 'utf8'));
-  assert.equal(figures.schoolDistricts.length, 10);
+  assert.equal(figures.schoolDistricts.length, 11);
   const saanich = figures.schoolDistricts.find(district => district.no === 63);
   assert.ok(saanich, 'SD63 Saanich is the tenth');
   assert.equal(saanich.evidence, 'stated', 'its folder is lost, so it rests on Allied’s word');
+  const northVancouver = figures.schoolDistricts.find(district => district.no === 44);
+  assert.ok(northVancouver, 'SD44 North Vancouver is the eleventh');
+  assert.equal(northVancouver.evidence, 'stated',
+    'Capilano and Queensbury are in the questionnaire, not in a folder or a page here');
   for (const district of figures.schoolDistricts) {
     assert.ok(['folder', 'project page', 'stated'].includes(district.evidence));
   }
   const about = readFileSync('dist/about/index.html', 'utf8');
   assert.ok(about.includes('63'), 'the district list on /about includes No. 63');
+  assert.ok(about.includes('44'), 'the district list on /about includes No. 44');
 });
 
 /** A licence whose renewal Allied has stated keeps its place.
@@ -1270,12 +1282,12 @@ test('the 2026 document currency and the two named contacts are published', () =
  *  This is the test that matters on a counting animation over credentials:
  *  the prerendered page must carry the real numbers, not zeroes waiting for
  *  JavaScript. A reader with scripting off, and a crawler, see 26+, 250+,
- *  150+, 21, 10 and 3 exactly as a reader with it on sees them at rest. */
+ *  150+, 21, 11 and 3 exactly as a reader with it on sees them at rest. */
 test('every trust strip figure is in the prerendered HTML, not filled in by script', () => {
   const html = readFileSync('dist/about/index.html', 'utf8').replace(/<!-- -->/g, '');
   const strip = html.slice(html.indexOf('project-metrics trust-strip'));
   const figures = [...strip.matchAll(/<strong>(?:<span[^>]*>)?([^<]+)/g)].map(m => m[1].trim());
-  assert.deepEqual(figures.slice(0, 6), ['26+', '250+', '150+', '21', '10', '3']);
+  assert.deepEqual(figures.slice(0, 6), ['26+', '250+', '150+', '21', '11', '3']);
   // The count is an enhancement on top, so the span carries tabular numerals
   // and the figure text sits inside it rather than being written by script.
   assert.ok(strip.includes('class="tabular-nums"'), 'digits do not change width as they climb');

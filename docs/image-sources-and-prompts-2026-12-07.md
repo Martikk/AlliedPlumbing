@@ -130,6 +130,12 @@ I checked the archive for existing portraits. The folder
 are résumé pages rendered as JPG, not portraits.** There are no staff photographs in the
 archive.
 
+> **Updated 10 December 2026.** Hugh Petticrew and George Tsigov are no longer on the team
+> page — Allied's organisational chart of 9 December 2026 does not carry them — so two of the
+> seven ❌ rows above no longer need a photograph. Kyle Ellis is now Island Manager, Liam
+> Dillon Senior Project Manager and Alex Martishyn Projects Division Manager; the table keeps
+> the titles as they stood on 7 December.
+
 So all seven need to be taken. They do not need a studio: a phone, a north-facing window
 or an overcast doorway, and the shop wall or a plant room behind. One session, seven
 people, twenty minutes.
